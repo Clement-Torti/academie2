@@ -1,0 +1,92 @@
+{
+  "id": "kendji-girac-drame-soraya",
+  "title": "Kendji Girac et Soraya : du drame de Biscarrosse aux rumeurs de rupture",
+  "date": "2026-11-30",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kendji_Girac_2024.jpg",
+    "alt": "Le chanteur Kendji Girac photographié en 2024"
+  },
+  "vocabulary": [
+    { "fr": "blessé par balle", "es": "herido de bala" },
+    { "fr": "se disputer avec quelqu'un", "es": "pelearse con alguien" },
+    { "fr": "faire semblant de", "es": "fingir, hacer como si" },
+    { "fr": "s'excuser", "es": "disculparse, pedir perdón" },
+    { "fr": "la presse people", "es": "la prensa rosa, la prensa del corazón" },
+    { "fr": "fouiller dans la vie privée", "es": "hurgar en la vida privada" },
+    { "fr": "pardonner à quelqu'un", "es": "perdonar a alguien" }
+  ],
+  "article": "Le 22 avril 2024, les secours retrouvent Kendji Girac blessé par balle à la poitrine. Le drame se passe à Biscarrosse, dans les Landes, sur une aire d'accueil des gens du voyage. Le chanteur, vainqueur de The Voice en 2014, est transporté en urgence à l'hôpital de Bordeaux. Pendant quelques heures, toute la France a peur pour sa vie.\n\nTrès vite, l'enquête révèle une autre histoire. Ce soir-là, Kendji se dispute avec sa compagne Soraya, la mère de sa fille. Il veut lui faire peur et fait semblant de se suicider avec une arme. Mais le coup part tout seul. Les analyses montrent aussi des traces d'alcool et de cocaïne. Quelques jours plus tard, il s'excuse dans une vidéo et promet qu'il n'est pas un homme violent.\n\nDepuis, le couple a choisi de rester ensemble. Leur deuxième enfant est né en mai 2025, et le chanteur raconte ses erreurs dans son autobiographie, Mi vida. Pourtant, la presse people continue de parler de rupture. En juin 2026, un magazine a annoncé leur séparation. En réalité, la famille quittait simplement l'Essonne pour s'installer dans le Sud-Ouest.\n\nCette affaire pose des questions difficiles. Faut-il pardonner à un artiste qui a mis sa famille en danger ? Les journalistes ont-ils le droit de fouiller dans la vie privée d'un couple ? Et Soraya, qui ne parle jamais aux médias, a-t-elle vraiment le choix ?",
+  "dictation": {
+    "form": "E-mail professionnel",
+    "focus": "accord du participe passé avec avoir et un COD placé avant (la lettre que j'ai envoyée, je les ai reçus)",
+    "text": "Bonjour Madame, nous avons reçu la demande que vous nous avez envoyée hier. Le chanteur a reporté les deux soirées que nous avons organisées en avril. Les places que vous avez achetées restent valables pour le concert. Je les ai vérifiées dans notre système. Si vous préférez un remboursement, il faut que vous remplissiez le formulaire joint. Pourriez-vous nous le renvoyer avant la fin du mois ? Je vous souhaite une bonne journée. Cordialement, Julie",
+    "units": [
+      "Bonjour Madame, nous avons reçu la demande",
+      "que vous nous avez envoyée hier.",
+      "Le chanteur a reporté les deux soirées",
+      "que nous avons organisées en avril.",
+      "Les places que vous avez achetées",
+      "restent valables pour le concert.",
+      "Je les ai vérifiées dans notre système.",
+      "Si vous préférez un remboursement,",
+      "il faut que vous remplissiez le formulaire joint.",
+      "Pourriez-vous nous le renvoyer avant la fin du mois ?",
+      "Je vous souhaite une bonne journée. Cordialement, Julie"
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Le drame de Biscarrosse",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui est arrivé à Kendji Girac en avril 2024 ?",
+      "relances": [
+        "Comment l'histoire a-t-elle changé pendant l'enquête ?",
+        "Quel rôle joue Soraya dans cette affaire ?",
+        "Que s'est-il passé pour le couple depuis ce drame ?",
+        "Pourquoi les magazines parlent-ils encore de rupture aujourd'hui ?"
+      ]
+    },
+    {
+      "title": "Pardonner à une star",
+      "prompt": "Que penses-tu du fait que le public continue d'aimer Kendji Girac après ce drame ?",
+      "relances": [
+        "Quelle erreur serait impardonnable pour toi chez un artiste ?",
+        "En quoi des excuses en vidéo peuvent-elles suffire, ou pas ?",
+        "Compare son cas avec celui d'une autre célébrité que tu connais.",
+        "Qu'aurais-tu conseillé à Soraya à ce moment-là ?"
+      ]
+    },
+    {
+      "title": "Rumeurs et réseaux sociaux",
+      "prompt": "Raconte-moi une rumeur que tu as vue circuler sur TikTok ou autour de toi.",
+      "relances": [
+        "Comment as-tu découvert que c'était vrai ou faux ?",
+        "Pourquoi, selon toi, les gens partagent-ils les rumeurs si vite ?",
+        "Comment réagirais-tu si une rumeur circulait sur toi ?",
+        "Quels comptes ou médias suis-tu pour t'informer sur les stars ?"
+      ]
+    },
+    {
+      "title": "Presse people, ici et là-bas",
+      "prompt": "Comment la vie privée des célébrités est-elle traitée en République dominicaine par rapport à la France ?",
+      "relances": [
+        "Quelles émissions ou pages people regardes-tu à Saint-Domingue ?",
+        "Quels chanteurs français aimerais-tu aller voir en concert à Strasbourg ?",
+        "Quelle limite les journalistes ne devraient-ils jamais franchir ?",
+        "En mercadeo, comment utiliserais-tu un scandale pour une marque ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "PasDupeDuTout_33",
+      "comment": "Désolée mais on parle d'un mec qui sort une ARME pendant une dispute avec la mère de sa fille !!! Une petite vidéo d'excuses et hop, tout le monde l'adore à nouveau ? Si c'était un inconnu, personne ne lui pardonnerait. Ça me dépasse complètement.",
+      "likes": 412
+    },
+    {
+      "username": "MamieAndalouse",
+      "comment": "J'avais des places pour un de ses concerts en 2024, juste après l'accident. Je ne savais pas s'il allait monter sur scène, mais j'y suis allée avec ma petite-fille. Il a chanté Andalouse les larmes aux yeux, toute la salle était debout. Je ne juge pas, je souhaite juste que cette famille aille bien.",
+      "likes": 87
+    }
+  ]
+}

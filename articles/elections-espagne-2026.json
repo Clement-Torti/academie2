@@ -1,0 +1,92 @@
+{
+  "id": "elections-espagne-2026",
+  "title": "Élections en Espagne : la droite gagne, Vox devient indispensable",
+  "date": "2026-11-30",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Congreso_de_los_Diputados_-_Madrid_01.jpg",
+    "alt": "La façade du Congrès des députés, le Parlement espagnol, à Madrid"
+  },
+  "vocabulary": [
+    { "fr": "des élections anticipées", "es": "unas elecciones anticipadas" },
+    { "fr": "arriver en tête", "es": "quedar en primer lugar" },
+    { "fr": "la majorité absolue", "es": "la mayoría absoluta" },
+    { "fr": "reconnaître sa défaite", "es": "reconocer su derrota" },
+    { "fr": "durcir", "es": "endurecer" },
+    { "fr": "le bureau de vote", "es": "el colegio electoral" },
+    { "fr": "le titre de séjour", "es": "el permiso de residencia" }
+  ],
+  "article": "Dimanche 29 novembre, les Espagnols ont voté pour élire leurs députés. Ces élections étaient anticipées : le chef du gouvernement socialiste, Pedro Sánchez, les a annoncées début octobre. Le Parti populaire (PP), à droite, arrive en tête avec environ 133 sièges sur 350. Les socialistes du PSOE obtiennent environ 115 sièges. Le parti d'extrême droite Vox progresse fortement et dépasse les 50 députés. La participation a été élevée, avec plus de 78 % de votants.\n\nPour gouverner, il faut une majorité absolue de 176 députés. Le PP ne l'a pas seul. Son chef, Alberto Núñez Feijóo, aura donc besoin du soutien de Vox. Ensemble, les deux partis dépassent cette majorité, d'après les résultats provisoires. Les chiffres définitifs seront connus début décembre.\n\nCette alliance divise le pays. Pour beaucoup d'électeurs de droite, c'est un vrai changement après plus de huit ans de gouvernement socialiste. En revanche, la gauche s'inquiète. Vox veut durcir la politique d'immigration et critique l'autonomie des régions comme la Catalogne. Pedro Sánchez a reconnu sa défaite, et son parti va passer dans l'opposition.\n\nLe nouveau Parlement se réunira fin décembre. Les négociations entre le PP et Vox commencent déjà. Vox demandera-t-il des ministères ? Feijóo acceptera-t-il un gouvernement commun, ou seulement un accord au Parlement ? Pour les nombreux immigrés latino-américains qui vivent en Espagne, ces questions ne sont pas abstraites. La future politique migratoire touchera directement leur vie quotidienne.",
+  "dictation": {
+    "form": "Message personnel : SMS ou message vocal retranscrit à un ami ou à quelqu'un de la famille (tutoiement)",
+    "focus": "Homophones a/à, ou/où, et/est",
+    "text": "Salut, tu as vu les résultats des élections espagnoles ? Ta voisine m'a dit que tu es allée voter à Madrid. Où est ton bureau de vote, à l'école ou à la mairie ? Ici, tout le monde en parle au travail et à la cantine. Mon collègue espagnol a peur pour son titre de séjour. Il cherche un avocat ou une association qui connaît bien la loi. Appelle-moi ce soir, je t'embrasse.",
+    "units": [
+      "Salut, tu as vu les résultats des élections espagnoles ?",
+      "Ta voisine m'a dit que tu es allée voter à Madrid.",
+      "Où est ton bureau de vote,",
+      "à l'école ou à la mairie ?",
+      "Ici, tout le monde en parle",
+      "au travail et à la cantine.",
+      "Mon collègue espagnol a peur",
+      "pour son titre de séjour.",
+      "Il cherche un avocat ou une association",
+      "qui connaît bien la loi.",
+      "Appelle-moi ce soir, je t'embrasse."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte les élections",
+      "prompt": "Peux-tu m'expliquer avec tes mots ce qui s'est passé aux élections espagnoles ?",
+      "relances": [
+        "Quels sont les principaux partis et leurs résultats ?",
+        "Pourquoi le PP a-t-il besoin de Vox pour gouverner ?",
+        "Que va-t-il se passer dans les prochaines semaines ?",
+        "Quel chiffre de l'article t'a le plus surprise ?"
+      ]
+    },
+    {
+      "title": "Alliance avec l'extrême droite",
+      "prompt": "Que penses-tu d'un parti qui s'allie avec l'extrême droite pour arriver au pouvoir ?",
+      "relances": [
+        "Quels seraient les risques de cette alliance, selon toi ?",
+        "Comment expliques-tu la progression de Vox ?",
+        "Que répondrais-tu à un électeur de Vox ?",
+        "Où mettrais-tu la limite entre compromis et trahison ?"
+      ]
+    },
+    {
+      "title": "Ton expérience du vote",
+      "prompt": "Raconte-moi comment se passe une journée d'élection en République dominicaine.",
+      "relances": [
+        "Comment as-tu choisi pour qui voter la première fois ?",
+        "De quoi parle ta famille pendant une campagne électorale ?",
+        "Quelle élection t'a le plus marquée, et pourquoi ?",
+        "Comment s'informent les jeunes Dominicains sur la politique ?"
+      ]
+    },
+    {
+      "title": "Immigrée et citoyenne en France",
+      "prompt": "Comment imagines-tu ta place dans la vie politique française une fois installée à Strasbourg ?",
+      "relances": [
+        "Quels sujets politiques français t'intéressent déjà ?",
+        "Comment comptes-tu suivre l'actualité politique en France ?",
+        "Quelles différences vois-tu entre la politique française et dominicaine ?",
+        "Si tu pouvais voter en France, qu'est-ce qui guiderait ton choix ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "MadrilenaEnColere_88",
+      "comment": "Franchement le PP qui va gouverner AVEC Vox, c'est une honte !!! Feijóo nous jurait pendant toute la campagne qu'il voulait gouverner seul. Résultat : il va donner des ministères à des gens qui veulent revenir cinquante ans en arrière. Bravo l'Espagne...",
+      "likes": 387
+    },
+    {
+      "username": "ExpatValencia2019",
+      "comment": "Je vis à Valence depuis sept ans et je ne peux toujours pas voter aux législatives. Dimanche, j'ai juste accompagné mes voisins au bureau de vote et attendu dehors avec le chien. Bizarre de suivre une élection qui change ta vie sans avoir le droit de choisir !",
+      "likes": 46
+    }
+  ]
+}

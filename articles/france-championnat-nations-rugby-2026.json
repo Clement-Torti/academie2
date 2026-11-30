@@ -1,0 +1,116 @@
+{
+  "id": "france-championnat-nations-rugby-2026",
+  "title": "Rugby : la France gagne le premier Championnat des nations",
+  "date": "2026-11-30",
+  "category": "Sport",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Rugby_World_Cup_France_vs_South_Africa_(1)_117.jpg",
+    "alt": "Joueurs français et sud-africains autour d'un regroupement pendant un match de rugby, devant un stade plein"
+  },
+  "vocabulary": [
+    {
+      "fr": "remporter",
+      "es": "ganar, llevarse (un título)"
+    },
+    {
+      "fr": "la mi-temps",
+      "es": "el medio tiempo, el descanso"
+    },
+    {
+      "fr": "mener (au score)",
+      "es": "ir ganando"
+    },
+    {
+      "fr": "un essai",
+      "es": "un try, un ensayo (en rugby)"
+    },
+    {
+      "fr": "un carton",
+      "es": "una tarjeta (amarilla o roja)"
+    },
+    {
+      "fr": "une mêlée",
+      "es": "un scrum, una melé"
+    },
+    {
+      "fr": "un adversaire",
+      "es": "un rival, un adversario"
+    },
+    {
+      "fr": "être en jeu",
+      "es": "estar en juego"
+    }
+  ],
+  "article": "Dimanche 29 novembre, le XV de France a remporté la première édition du Championnat des nations. À Twickenham, près de Londres, les Bleus ont battu l'Afrique du Sud 40 à 34. Le dernier essai est arrivé après la sirène finale. « C'était complètement fou », a résumé le capitaine Antoine Dupont.\n\nPourtant, tout semblait facile au début. À la mi-temps, la France menait 20 à 3. Mais les Springboks ont marqué quatre essais en quinze minutes. Ensuite, les deux équipes ont joué à quatorze, à cause de plusieurs cartons. À deux minutes de la fin, une pénalité a donné l'avantage aux Sud-Africains, 34 à 33. Les Bleus ont alors obtenu une mêlée au milieu du terrain. Après plusieurs actions, Théo Attissogbe a marqué l'essai de la victoire. Thomas Ramos a réussi ses huit tirs au but.\n\nCette nouvelle compétition réunit douze nations : six de l'hémisphère Nord et six de l'hémisphère Sud. Chaque équipe affronte les six adversaires de l'autre groupe, en juillet puis en novembre. Les meilleurs disputent ensuite une finale à Londres. Avec six victoires de suite, la France devient numéro un mondial. En revanche, le camp sud-africain reste en colère. Selon son entraîneur adjoint, l'arbitre a oublié une pénalité importante.\n\nCe tournoi plaît aux télévisions et aux sponsors, car il remplace des matchs amicaux sans enjeu. Cependant, les joueurs disputent déjà plus de trente matchs par an. Faut-il ajouter des voyages et des finales ? Les syndicats de joueurs posent la question, et la santé des athlètes est en jeu.",
+  "dictation": {
+    "form": "Message personnel : SMS ou message vocal retranscrit à un ami ou à quelqu'un de la famille (tutoiement)",
+    "focus": "terminaisons -é / -er / -ez / -ais / -ait",
+    "text": "Salut Karim, tu as vu la fin du match ? J'étais au bar de la place avec mes voisins. Pendant la dernière mêlée, personne ne voulait regarder l'écran. Puis notre ailier a marqué et toute la salle a crié. Alors je me suis couché très tard et j'ai mal dormi cette nuit. Pourrais-tu prévenir le chef que j'arriverai vers dix heures ? Demande-lui aussi de décaler la réunion. Merci, je t'appelle à midi.",
+    "units": [
+      "Salut Karim, tu as vu la fin du match ?",
+      "J'étais au bar de la place avec mes voisins.",
+      "Pendant la dernière mêlée, personne ne voulait regarder l'écran.",
+      "Puis notre ailier a marqué",
+      "et toute la salle a crié.",
+      "Alors je me suis couché très tard",
+      "et j'ai mal dormi cette nuit.",
+      "Pourrais-tu prévenir le chef que j'arriverai vers dix heures ?",
+      "Demande-lui aussi de décaler la réunion.",
+      "Merci, je t'appelle à midi."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte la finale",
+      "prompt": "Peux-tu me raconter comment la France a gagné cette finale contre l'Afrique du Sud ?",
+      "relances": [
+        "Que s'est-il passé pendant la deuxième mi-temps ?",
+        "Pourquoi dit-on que ce match était complètement fou ?",
+        "Comment fonctionne ce nouveau Championnat des nations ?",
+        "Pourquoi les Sud-Africains sont-ils en colère ?"
+      ]
+    },
+    {
+      "title": "Trop de matchs ?",
+      "prompt": "Que penses-tu de l'idée d'ajouter toujours plus de compétitions pour les sportifs professionnels ?",
+      "relances": [
+        "Qui gagne vraiment de l'argent avec ces nouveaux tournois ?",
+        "Comment protégerais-tu la santé des joueurs ?",
+        "Quelle limite fixerais-tu pour le nombre de matchs par an ?",
+        "Que répondrais-tu à un supporter qui veut plus de matchs ?"
+      ]
+    },
+    {
+      "title": "Un match inoubliable",
+      "prompt": "Raconte-moi un match ou un moment sportif que tu n'as jamais oublié.",
+      "relances": [
+        "Avec qui étais-tu, et où l'as-tu regardé ?",
+        "Qu'est-ce qui rendait ce moment si spécial ?",
+        "Comment les gens autour de toi ont-ils réagi ?",
+        "Quel sport te passionne le plus, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Le sport à Strasbourg",
+      "prompt": "Comment imagines-tu la place du sport dans ta future vie à Strasbourg ?",
+      "relances": [
+        "Quelles différences vois-tu entre le baseball dominicain et le rugby français ?",
+        "Où aimerais-tu regarder un grand match pour rencontrer des gens ?",
+        "Quel sport pourrais-tu essayer une fois installée en France ?",
+        "Comment expliquerais-tu le baseball à un ami français ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "PiliersDuSudOuest_82",
+      "comment": "Franchement ce Championnat des nations, c'est une machine à fric et RIEN d'autre !!! On fait voler des joueurs au Japon en juillet, on rajoute une finale fin novembre, et après on s'étonne qu'il y ait des blessés partout. Bielle-Biarrey sur une civière, ça ne vous suffit pas ?",
+      "likes": 347
+    },
+    {
+      "username": "MamieRugby_Albi",
+      "comment": "J'avais promis à mon petit-fils de ne pas crier devant les voisins. À la dernière mêlée, j'ai renversé ma tisane sur le chat, et à l'essai d'Attissogbe j'ai hurlé si fort que le voisin du dessus est descendu… pour fêter ça avec nous 😂",
+      "likes": 58
+    }
+  ]
+}

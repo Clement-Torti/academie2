@@ -1,0 +1,113 @@
+{
+  "id": "marches-noel-alsace-2026",
+  "title": "Les marchés de Noël d'Alsace ouvrent : magie, foule et vin chaud",
+  "date": "2026-11-30",
+  "category": "Voyage",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strasbourg,_Christkindelsm%C3%A4rik_(11201299404).jpg",
+    "alt": "Les chalets illuminés du marché de Noël de Strasbourg, le Christkindelsmärik"
+  },
+  "vocabulary": [
+    {
+      "fr": "ouvrir ses portes",
+      "es": "abrir sus puertas"
+    },
+    {
+      "fr": "un chalet",
+      "es": "una caseta de madera"
+    },
+    {
+      "fr": "le vin chaud",
+      "es": "el vino caliente con especias"
+    },
+    {
+      "fr": "la foule",
+      "es": "la multitud"
+    },
+    {
+      "fr": "un artisan local",
+      "es": "un artesano local"
+    },
+    {
+      "fr": "être disponible",
+      "es": "estar disponible"
+    },
+    {
+      "fr": "envoyer sa candidature",
+      "es": "enviar su candidatura"
+    }
+  ],
+  "article": "Les marchés de Noël d'Alsace ont ouvert leurs portes fin novembre. À Strasbourg, le Christkindelsmärik a commencé le vendredi 27 novembre et restera ouvert jusqu'au 24 décembre. Près de 300 chalets s'installent sur une dizaine de places du centre historique. À Colmar, six marchés accueillent les visiteurs depuis le 23 novembre, jusqu'à la fin du mois de décembre. Mulhouse, Kaysersberg et Riquewihr proposent aussi leurs propres marchés.\n\nStrasbourg organise son marché depuis 1570. C'est l'un des plus anciens d'Europe, et la ville se présente comme la « capitale de Noël ». On y vend des décorations, des bredele, ces petits biscuits alsaciens, et beaucoup de vin chaud. Chaque année, environ deux millions de personnes viennent s'y promener. Pour les commerçants, les hôtels et les restaurants, c'est la période la plus importante de l'année.\n\nPourtant, ce succès a un prix. Le week-end, les rues sont si pleines qu'on avance avec difficulté. Depuis l'attentat de décembre 2018, le centre est aussi protégé par des contrôles de sécurité. Certains habitants évitent le centre-ville pendant tout le mois. D'autres critiquent les prix élevés et les produits fabriqués très loin de l'Alsace.\n\nLes villes cherchent donc un équilibre. Elles conseillent de venir en semaine et donnent plus de place aux artisans locaux. Mais une question reste ouverte. Faut-il limiter le nombre de visiteurs pour garder la magie de Noël ? Ou faut-il accepter la foule comme le prix de la fête ?",
+  "dictation": {
+    "form": "Annonce : offre d'emploi, logement, recherche de bénévoles, invitation à un événement",
+    "focus": "Subjonctif présent courant (il faut que je fasse, pour que vous puissiez, avant qu'il soit trop tard)",
+    "text": "Notre chalet de vin chaud cherche deux vendeurs pour le marché de Noël. Le contrat commence le premier décembre et se termine la veille de Noël. Il faut que vous soyez disponibles le soir et le week-end. Il faut que vous parliez anglais ou allemand. Nous fournissons une veste chaude pour que vous puissiez travailler dehors sans avoir froid. Envoyez votre candidature avant que nous fassions notre choix, à la fin de la semaine.",
+    "units": [
+      "Notre chalet de vin chaud cherche deux vendeurs",
+      "pour le marché de Noël.",
+      "Le contrat commence le premier décembre",
+      "et se termine la veille de Noël.",
+      "Il faut que vous soyez disponibles",
+      "le soir et le week-end.",
+      "Il faut que vous parliez anglais ou allemand.",
+      "Nous fournissons une veste chaude",
+      "pour que vous puissiez travailler dehors sans avoir froid.",
+      "Envoyez votre candidature avant que nous fassions",
+      "notre choix, à la fin de la semaine."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Les marchés d'Alsace",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui se passe en ce moment en Alsace ?",
+      "relances": [
+        "Qu'est-ce qu'on trouve dans un marché de Noël ?",
+        "Pourquoi Strasbourg se présente-t-elle comme la capitale de Noël ?",
+        "Quels problèmes la foule pose-t-elle aux habitants ?",
+        "Comment les villes essaient-elles de trouver un équilibre ?"
+      ]
+    },
+    {
+      "title": "Limiter les visiteurs",
+      "prompt": "Que penses-tu de l'idée de limiter le nombre de visiteurs sur les marchés de Noël ?",
+      "relances": [
+        "Comment pourrait-on limiter la foule concrètement ?",
+        "Qui perdrait de l'argent si on limitait les visiteurs ?",
+        "Que penses-tu des produits fabriqués loin de l'Alsace ?",
+        "Qu'est-ce qui rend une fête vraiment magique, selon toi ?"
+      ]
+    },
+    {
+      "title": "Noël à Saint-Domingue",
+      "prompt": "Comment est-ce qu'on prépare et fête Noël dans ta famille à Saint-Domingue ?",
+      "relances": [
+        "Quels plats ne doivent jamais manquer sur la table ?",
+        "Raconte-moi ton meilleur souvenir de Noël.",
+        "Où vont les gens pour faire leurs achats de Noël ?",
+        "Quelle musique entend-on partout pendant les fêtes ?"
+      ]
+    },
+    {
+      "title": "Mon premier Noël alsacien",
+      "prompt": "Comment imagines-tu ton premier mois de décembre à Strasbourg, au milieu des chalets ?",
+      "relances": [
+        "Quelle tradition dominicaine voudrais-tu faire découvrir à tes amis français ?",
+        "Comment ferais-tu la promotion d'un chalet avec ton diplôme de mercadeo ?",
+        "Que penses-tu d'un travail saisonnier au marché de Noël ?",
+        "Comment vas-tu t'habituer au froid de l'hiver alsacien ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "StrasbourgeoisRaleur67",
+      "comment": "La « capitale de Noël », mon œil !!! C'est surtout la capitale des bouchons et des chalets qui vendent des bonnets fabriqués en Chine. Moi j'habite à côté de la cathédrale et pendant un mois je ne peux plus sortir de chez moi. Qu'on limite les cars de touristes, VITE !",
+      "likes": 387
+    },
+    {
+      "username": "BredeleAddict_Colmar",
+      "comment": "L'an dernier j'ai voulu acheter un seul bredele à Colmar. J'ai fait la queue vingt minutes, j'ai renversé mon vin chaud sur un touriste japonais, on a fini par discuter une heure et maintenant on s'écrit chaque semaine. La magie de Noël, quoi 😂",
+      "likes": 64
+    }
+  ]
+}

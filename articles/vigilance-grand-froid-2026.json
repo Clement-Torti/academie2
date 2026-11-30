@@ -1,0 +1,112 @@
+{
+  "id": "vigilance-grand-froid-2026",
+  "title": "Vigilance grand froid : jusqu'à 28 départements en alerte jaune",
+  "date": "2026-11-30",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tuileries_Garden,_Paris_Winter_2009.jpg",
+    "alt": "Le jardin des Tuileries à Paris, couvert de neige en hiver"
+  },
+  "vocabulary": [
+    {
+      "fr": "la vigilance (météo)",
+      "es": "el aviso / la alerta meteorológica"
+    },
+    {
+      "fr": "une vague de froid",
+      "es": "una ola de frío"
+    },
+    {
+      "fr": "un chauffage d'appoint",
+      "es": "un calefactor / una estufa auxiliar"
+    },
+    {
+      "fr": "les sans-abri",
+      "es": "las personas sin hogar"
+    },
+    {
+      "fr": "la chaudière",
+      "es": "la caldera"
+    },
+    {
+      "fr": "tomber en panne",
+      "es": "averiarse, dejar de funcionar"
+    },
+    {
+      "fr": "le locataire",
+      "es": "el inquilino"
+    }
+  ],
+  "article": "C'est le premier coup de froid de l'hiver. Jeudi 26 novembre, Météo-France a placé dix départements du Nord et de l'Est en vigilance jaune « grand froid ». Vendredi, ils étaient dix-neuf, dont toute l'Île-de-France. Samedi, la liste comptait vingt-huit départements, de la Normandie jusqu'à l'Alsace. Vendredi matin, le thermomètre est descendu à -11,3 °C à Mourmelon-le-Grand, dans la Marne. Dans certaines vallées des Alpes, les prévisions annonçaient jusqu'à -20 °C.\n\nLe jaune est le premier niveau d'alerte. Il signale un phénomène habituel en hiver, mais qui peut devenir dangereux. Les personnes âgées, les bébés, les malades et les sans-abri sont les plus exposés. Les autorités conseillent de garder au moins 19 °C dans le logement. Elles demandent aussi d'éviter les chauffages d'appoint, car ils peuvent provoquer une intoxication au monoxyde de carbone. Pour signaler une personne à la rue en difficulté, on peut appeler le 115, gratuit jour et nuit.\n\nLe froid pose aussi des questions au travail. En effet, le Code du travail ne fixe aucune température minimale. L'employeur doit cependant protéger les salariés qui travaillent dehors et chauffer les bureaux.\n\nDimanche, la pluie venue de l'Atlantique a fait remonter les températures, et l'alerte a pris fin. Pourtant, l'hiver commence à peine. Les vagues de froid sont devenues plus rares et plus courtes en France. Alors, sommes-nous encore bien préparés quand elles reviennent ?",
+  "dictation": {
+    "form": "Avis argumenté : avis client laissé sur un site d'avis à propos d'un dépanneur en chauffage",
+    "focus": "accord du participe passé avec avoir et un COD placé avant (la technicienne que nous avons appelée, je les ai notés)",
+    "text": "Je recommande cette entreprise de chauffage, parce qu'elle travaille bien. Notre chaudière est tombée en panne pendant la vague de froid. La technicienne que nous avons appelée est arrivée très vite. Elle a changé les pièces qu'elle a trouvées usées. La facture qu'elle nous a laissée est honnête, et je l'ai payée. Elle nous a donné des conseils, et je les ai notés. Je pense que tous les locataires devraient les connaître.",
+    "units": [
+      "Je recommande cette entreprise de chauffage, parce qu'elle travaille bien.",
+      "Notre chaudière est tombée en panne",
+      "pendant la vague de froid.",
+      "La technicienne que nous avons appelée est arrivée très vite.",
+      "Elle a changé les pièces qu'elle a trouvées usées.",
+      "La facture qu'elle nous a laissée",
+      "est honnête, et je l'ai payée.",
+      "Elle nous a donné des conseils,",
+      "et je les ai notés.",
+      "Je pense que tous les locataires devraient les connaître."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte l'alerte",
+      "prompt": "Peux-tu m'expliquer ce qui s'est passé en France pendant cette vague de froid ?",
+      "relances": [
+        "Quelles régions ont été les plus touchées, d'après l'article ?",
+        "Que signifie exactement la vigilance jaune ?",
+        "Quels conseils donnent les autorités pendant le grand froid ?",
+        "Comment l'épisode de froid s'est-il terminé ?"
+      ]
+    },
+    {
+      "title": "Qui doit protéger qui",
+      "prompt": "À ton avis, qui devrait protéger les personnes fragiles quand il fait très froid ?",
+      "relances": [
+        "Que pourrait faire l'État de plus pour les sans-abri ?",
+        "Quel rôle les voisins devraient-ils jouer, selon toi ?",
+        "Pourquoi la loi ne fixe-t-elle pas de température minimale au travail, d'après toi ?",
+        "Comment réagirais-tu si tu voyais quelqu'un dormir dehors l'hiver ?"
+      ]
+    },
+    {
+      "title": "Ton rapport au froid",
+      "prompt": "Raconte-moi la fois où tu as eu le plus froid de ta vie.",
+      "relances": [
+        "Où étais-tu et comment étais-tu habillée ?",
+        "Comment fait-on pour se protéger de la chaleur à Saint-Domingue ?",
+        "Quelle est la température idéale pour toi, et pourquoi ?",
+        "Qu'est-ce qui t'étonne le plus quand tu vois des images de neige ?"
+      ]
+    },
+    {
+      "title": "Premier hiver à Strasbourg",
+      "prompt": "Comment imagines-tu ton premier hiver à Strasbourg, et comment vas-tu t'y préparer ?",
+      "relances": [
+        "Quels vêtements devras-tu acheter en arrivant ?",
+        "Quelles questions poserais-tu au propriétaire sur le chauffage ?",
+        "Quelles activités d'hiver as-tu envie de découvrir en Alsace ?",
+        "Quel plat dominicain cuisinerais-tu pour te réchauffer un soir d'hiver ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "BeaufDuGrandEst_57",
+      "comment": "Vigilance jaune pour -5°C ??? Sérieusement ?! Dans les années 80 on avait -20 tout l'hiver en Moselle et personne n'en faisait un drame. On infantilise les gens avec ces alertes pour TOUT. Mettez plutôt l'argent dans les places d'hébergement au lieu de colorier des cartes !!!",
+      "likes": 341
+    },
+    {
+      "username": "LocataireGelee_Reims",
+      "comment": "Vendredi matin, -9 chez moi près de Reims et bien sûr c'est CE jour-là que ma chaudière a lâché 🥶 J'ai télétravaillé avec un bonnet, des mitaines et le chat sur les genoux comme bouillotte. Le dépanneur est venu le soir, je l'aurais embrassé.",
+      "likes": 58
+    }
+  ]
+}

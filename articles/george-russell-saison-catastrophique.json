@@ -1,0 +1,92 @@
+{
+  "id": "george-russell-saison-catastrophique",
+  "title": "George Russell, une saison catastrophique",
+  "date": "2026-11-30",
+  "category": "Sport",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Russell_2025_Italian_Grand_Prix_qualifying.jpg",
+    "alt": "Le pilote George Russell au volant de sa Mercedes pendant les qualifications du Grand Prix d'Italie"
+  },
+  "vocabulary": [
+    { "fr": "le grand favori", "es": "el gran favorito" },
+    { "fr": "le coéquipier", "es": "el compañero de equipo" },
+    { "fr": "la malchance", "es": "la mala suerte" },
+    { "fr": "reconnaître", "es": "reconocer, admitir" },
+    { "fr": "féliciter quelqu'un", "es": "felicitar a alguien" },
+    { "fr": "laisser passer l'occasion", "es": "dejar pasar la oportunidad" },
+    { "fr": "une déception", "es": "una decepción" },
+    { "fr": "rembourser", "es": "reembolsar" }
+  ],
+  "article": "La saison 2026 de Formule 1 se termine début décembre à Abou Dhabi. Pour George Russell, elle ressemble à un cauchemar. En mars, le pilote anglais de Mercedes était pourtant le grand favori. Il a même gagné la première course, en Australie. Mais c'est son jeune coéquipier, l'Italien Kimi Antonelli, qui est devenu champion du monde au Mexique, début novembre.\n\nQue s'est-il passé ? D'abord, Russell a eu beaucoup de malchance. Au Canada, par exemple, son moteur a cassé pendant la course. Ensuite, il a fait plusieurs erreurs, alors qu'Antonelli, à seulement vingt ans, restait calme et régulier. Russell l'a reconnu lui-même : « Mon coéquipier a fait un meilleur travail que moi. »\n\nPourtant, l'équipe Mercedes a gagné le titre des constructeurs, une première depuis 2021. Russell a donc participé à ce succès collectif. Après le sacre de son coéquipier, il a publié un message émouvant : « Ce n'était pas mon année. » Il a aussi félicité Antonelli, qui mérite ce titre selon lui.\n\nÀ vingt-huit ans, Russell reste un excellent pilote. Les deux hommes seront encore ensemble chez Mercedes en 2027. Mais la situation sera délicate. Peut-on rester le leader d'une équipe quand son coéquipier, plus jeune, est champion du monde ? Russell aura-t-il une autre chance, ou a-t-il laissé passer l'occasion de sa vie ?",
+  "dictation": {
+    "form": "Courrier administratif ou réclamation",
+    "focus": "homophones ce/se, ces/ses, c'est/s'est, on/ont, son/sont, leur/leurs",
+    "text": "Madame, Monsieur, je vous écris au sujet de la soirée Formule un à la salle des fêtes. Les habitants ont payé leur place, mais l'écran géant ne s'est jamais allumé. C'est une grande déception pour ces familles. Mon voisin et ses deux fils sont venus pour rien. On a attendu une heure sans aucune explication. Je vous demande de rembourser ces places avant la fin du mois. Merci de me répondre rapidement. Cordialement, Julie",
+    "units": [
+      "Madame, Monsieur, je vous écris au sujet",
+      "de la soirée Formule un à la salle des fêtes.",
+      "Les habitants ont payé leur place,",
+      "mais l'écran géant ne s'est jamais allumé.",
+      "C'est une grande déception pour ces familles.",
+      "Mon voisin et ses deux fils sont venus pour rien.",
+      "On a attendu une heure sans aucune explication.",
+      "Je vous demande de rembourser ces places",
+      "avant la fin du mois.",
+      "Merci de me répondre rapidement. Cordialement, Julie"
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "La saison de Russell",
+      "prompt": "Peux-tu me raconter avec tes mots pourquoi la saison de George Russell a été si difficile ?",
+      "relances": [
+        "Comment la saison avait-elle commencé pour lui ?",
+        "Quel rôle a joué son coéquipier Antonelli ?",
+        "Comment Russell a-t-il réagi après le titre d'Antonelli ?",
+        "Pourquoi peut-on dire que Mercedes a quand même réussi sa saison ?"
+      ]
+    },
+    {
+      "title": "Talent ou malchance",
+      "prompt": "Selon toi, qu'est-ce qui compte le plus pour gagner : le talent, le travail ou la chance ?",
+      "relances": [
+        "Peux-tu donner l'exemple d'un sportif qui a manqué de chance ?",
+        "Comment expliques-tu qu'un jeune de vingt ans batte un pilote expérimenté ?",
+        "Que penses-tu de la façon dont Russell a accepté sa défaite ?",
+        "Que conseillerais-tu à Russell pour la saison prochaine ?"
+      ]
+    },
+    {
+      "title": "Une année qui déçoit",
+      "prompt": "Raconte-moi une période de ta vie où les choses ne se sont pas passées comme prévu.",
+      "relances": [
+        "Qu'est-ce que tu attendais au départ ?",
+        "Comment as-tu réagi sur le moment ?",
+        "Qui t'a aidée à rebondir à ce moment-là ?",
+        "Qu'est-ce que cette expérience t'a appris pour la suite ?"
+      ]
+    },
+    {
+      "title": "Collègues et rivalité",
+      "prompt": "Comment imagines-tu tes relations avec tes futurs collègues dans une entreprise à Strasbourg ?",
+      "relances": [
+        "Comment réagirais-tu si un collègue plus jeune avançait plus vite ?",
+        "Quelles différences imagines-tu avec le travail en République dominicaine ?",
+        "Comment ton diplôme de mercadeo peut-il t'aider à te démarquer ?",
+        "Quelle est pour toi la qualité d'un bon coéquipier au travail ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "SilverArrows_Forever44",
+      "comment": "Arrêtez de parler de malchance !!! Russell avait la MEILLEURE voiture du plateau et il s'est fait battre par un gamin de vingt ans. Un moteur cassé au Canada, ça n'explique pas une saison entière. Mercedes devrait sérieusement penser à le remplacer.",
+      "likes": 387
+    },
+    {
+      "username": "MamieGrandPrix_67",
+      "comment": "J'avais acheté une casquette Russell en mars, toute fière, pour la première course en Australie. Mon petit-fils m'a offert celle d'Antonelli pour mon anniversaire en octobre... Maintenant je porte les deux, comme ça je gagne à tous les coups 😄",
+      "likes": 64
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "miss-univers-2026-polemique",
+  "title": "Miss Univers 2026 : la Dominicaine deuxième, une victoire contestée",
+  "date": "2026-11-30",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Top_2_semifinalists_of_Miss_Universe_20226.jpg",
+    "alt": "Les deux finalistes de Miss Univers 2026, Miss Porto Rico et Miss République dominicaine, sur scène"
+  },
+  "vocabulary": [
+    {
+      "fr": "remporter",
+      "es": "ganar, llevarse"
+    },
+    {
+      "fr": "une candidate",
+      "es": "una candidata"
+    },
+    {
+      "fr": "le parcours",
+      "es": "la trayectoria"
+    },
+    {
+      "fr": "faire l'unanimité",
+      "es": "poner a todos de acuerdo"
+    },
+    {
+      "fr": "un internaute",
+      "es": "un internauta"
+    },
+    {
+      "fr": "une polémique",
+      "es": "una polémica"
+    },
+    {
+      "fr": "le jury",
+      "es": "el jurado"
+    },
+    {
+      "fr": "blessant",
+      "es": "hiriente"
+    }
+  ],
+  "article": "Le 24 novembre, à San Juan, la Portoricaine Jennifer Barreto a remporté le concours Miss Univers 2026. Elle a 27 ans et elle est la première mère de famille à gagner ce titre. Juste derrière elle, la Dominicaine Melissa Núñez a terminé deuxième sur 116 candidates. C'est le meilleur résultat de la République dominicaine depuis 2009.\n\nLe parcours de Melissa Núñez a touché beaucoup de spectateurs. Originaire de La Vega, elle a étudié la médecine, puis la psychologie à New York. La veille de son départ pour Porto Rico, elle a eu un grave accident de voiture. Pourtant, elle a participé au concours et elle est arrivée jusqu'en finale.\n\nCependant, la victoire de Porto Rico ne fait pas l'unanimité. En effet, le concours avait lieu sur l'île de la gagnante. Sur les réseaux sociaux, beaucoup d'internautes ont critiqué les réponses de Jennifer Barreto pendant la finale. Par ailleurs, Osmel Sousa, une figure célèbre des concours de beauté, a lancé une comparaison blessante entre les deux finalistes. Selon lui, Miss Porto Rico était tout simplement plus belle.\n\nCette polémique arrive au mauvais moment pour l'organisation. L'an dernier, la victoire de la Mexicaine Fátima Bosch a déjà provoqué un scandale, avec la démission d'un membre du jury. Cette année, Miss France a même refusé de participer. Alors, Miss Univers peut-elle encore être un concours juste ? Et faut-il juger les candidates sur autre chose que leur beauté ?",
+  "dictation": {
+    "form": "Annonce : invitation à un événement",
+    "focus": "homophones a/à, ou/où, et/est",
+    "text": "Notre association vous invite à une soirée dominicaine. Notre candidate a fini deuxième au concours de beauté, et nous voulons fêter ça. La fête a lieu le six décembre à vingt heures, à la salle du quartier. Chacun apporte un plat salé ou sucré à partager. Il y a un débat où chacun donne son avis sur la finale. Vous pouvez vous inscrire par téléphone ou à la mairie avant le trois décembre.",
+    "units": [
+      "Notre association vous invite à une soirée dominicaine.",
+      "Notre candidate a fini deuxième au concours de beauté,",
+      "et nous voulons fêter ça.",
+      "La fête a lieu le six décembre à vingt heures,",
+      "à la salle du quartier.",
+      "Chacun apporte un plat salé ou sucré à partager.",
+      "Il y a un débat",
+      "où chacun donne son avis sur la finale.",
+      "Vous pouvez vous inscrire par téléphone",
+      "ou à la mairie avant le trois décembre."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "La finale racontée",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui s'est passé à Miss Univers cette année ?",
+      "relances": [
+        "Qui est Melissa Núñez, et quel est son parcours ?",
+        "Pourquoi la victoire de Porto Rico ne fait-elle pas l'unanimité ?",
+        "Qu'est-ce qu'Osmel Sousa a dit exactement sur les finalistes ?",
+        "Que s'est-il passé l'an dernier avec Fátima Bosch ?"
+      ]
+    },
+    {
+      "title": "Un concours encore juste",
+      "prompt": "À ton avis, comment un jury devrait-il choisir la gagnante d'un concours comme Miss Univers ?",
+      "relances": [
+        "Quels critères comptent le plus pour toi : beauté, réponses ou parcours ?",
+        "Comment expliques-tu qu'un pays hôte gagne son propre concours ?",
+        "Que réponds-tu aux gens qui trouvent ces concours dépassés ?",
+        "Qu'est-ce que tu changerais dans les règles si tu dirigeais Miss Univers ?"
+      ]
+    },
+    {
+      "title": "Miss Univers à la maison",
+      "prompt": "Comment as-tu vécu cette finale, et comment les Dominicains autour de toi ont-ils réagi ?",
+      "relances": [
+        "Avec qui as-tu regardé la finale, et où étais-tu ?",
+        "Quels messages as-tu vus sur TikTok après le résultat ?",
+        "Quelle place les concours de beauté ont-ils dans ta famille ?",
+        "Quelle Miss dominicaine du passé t'a le plus marquée, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Les Miss en France",
+      "prompt": "Que sais-tu de Miss France, et en quoi la France semble-t-elle différente de la République dominicaine ?",
+      "relances": [
+        "Pourquoi Miss France a-t-elle refusé de participer cette année, selon toi ?",
+        "Comment parlerais-tu de Melissa Núñez à des collègues français ?",
+        "Quelles qualités de Melissa pourrais-tu mettre en avant dans ta recherche d'emploi ?",
+        "Comment imagines-tu regarder la prochaine finale depuis Strasbourg ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "QuisqueyaForever_809",
+      "comment": "Non mais SÉRIEUSEMENT ?! Le concours se passe à Porto Rico et c'est Porto Rico qui gagne... Melissa a fait un parcours incroyable après son accident, elle méritait cette couronne !!! Après le scandale de l'an dernier, plus personne ne croit à ce jury. Arrêtez de nous prendre pour des idiots.",
+      "likes": 487
+    },
+    {
+      "username": "TontonPaillettes_67",
+      "comment": "Moi j'ai regardé la finale avec ma voisine dominicaine, elle avait préparé du sancocho pour quinze personnes. À l'annonce du résultat, elle a crié si fort que le chien du troisième étage a aboyé jusqu'à minuit. Franchement, deuxième sur 116, c'est déjà énorme !",
+      "likes": 63
+    }
+  ]
+}

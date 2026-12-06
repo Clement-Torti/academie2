@@ -1,0 +1,117 @@
+{
+  "id": "leon-marchand-records-petit-bassin-2026",
+  "title": "Léon Marchand, record après record aux Mondiaux de Pékin",
+  "date": "2026-12-06",
+  "category": "Sport",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on_Marchand_-_JO_2024.jpg",
+    "alt": "Le nageur français Léon Marchand pendant les Jeux olympiques de Paris en 2024"
+  },
+  "vocabulary": [
+    {
+      "fr": "battre un record",
+      "es": "batir un récord"
+    },
+    {
+      "fr": "remporter un titre",
+      "es": "ganar un título"
+    },
+    {
+      "fr": "le petit bassin",
+      "es": "la piscina corta (de 25 metros)"
+    },
+    {
+      "fr": "améliorer",
+      "es": "mejorar"
+    },
+    {
+      "fr": "attirer les foules",
+      "es": "atraer a las multitudes"
+    },
+    {
+      "fr": "une liste d'attente",
+      "es": "una lista de espera"
+    },
+    {
+      "fr": "un défi",
+      "es": "un reto, un desafío"
+    },
+    {
+      "fr": "s'inscrire à un club",
+      "es": "inscribirse en un club"
+    }
+  ],
+  "article": "Léon Marchand a encore marqué l'histoire de la natation. Aux championnats du monde en petit bassin, à Pékin, le nageur toulousain a remporté trois titres en une semaine. À chaque fois, il a battu un record du monde. Le 1er décembre, il a gagné le 200 m quatre nages en 1 min 46 s 98. Il a amélioré son propre record de presque deux secondes, ce qui est énorme.\n\nDeux jours plus tard, il a dominé le 200 m papillon et pris le record du Japonais Tomoru Honda. Enfin, il a terminé la compétition par le 400 m quatre nages, en 3 min 52 s 23. Il a aussi gagné une médaille d'argent avec le relais français. Pourtant, c'étaient ses premiers Mondiaux en petit bassin.\n\nCes résultats confirment son statut de star mondiale. Depuis ses quatre médailles d'or aux Jeux de Paris, en 2024, Léon Marchand attire les foules et les sponsors. En France, les clubs de natation reçoivent beaucoup plus de demandes d'inscription. Tous les enfants veulent nager comme Léon.\n\nCependant, tout le monde ne partage pas cet enthousiasme. Certains rappellent que le petit bassin est moins prestigieux que les Jeux olympiques. D'autres regrettent le manque de piscines publiques : beaucoup sont anciennes et les listes d'attente sont longues. Le vrai défi arrivera en 2028, aux Jeux de Los Angeles. Léon Marchand pourra-t-il garder ce niveau pendant encore deux ans ?",
+  "dictation": {
+    "form": "Consignes : règlement ou affiche d'un club de natation (impératif, vous devez)",
+    "focus": "conditionnel présent de politesse ou d'hypothèse, et la différence entre futur et conditionnel (je voudrais / je voudrai, j'aimerais / j'aimerai)",
+    "text": "Depuis les records du champion olympique, notre club reçoit trop de demandes. Si vous voulez inscrire votre enfant, remplissez le formulaire sur notre site. N'oubliez pas le certificat médical. Nous vous répondrons avant la fin du mois. Les places libres iront d'abord aux enfants du quartier. Vous voudriez nager après le travail ? Nous aimerions ouvrir un cours pour les adultes, mais il faudrait un maître-nageur de plus. Pourriez-vous nous aider à en trouver un ?",
+    "units": [
+      "Depuis les records du champion olympique,",
+      "notre club reçoit trop de demandes.",
+      "Si vous voulez inscrire votre enfant,",
+      "remplissez le formulaire sur notre site.",
+      "N'oubliez pas le certificat médical.",
+      "Nous vous répondrons avant la fin du mois.",
+      "Les places libres iront d'abord aux enfants du quartier.",
+      "Vous voudriez nager après le travail ?",
+      "Nous aimerions ouvrir un cours pour les adultes,",
+      "mais il faudrait un maître-nageur de plus.",
+      "Pourriez-vous nous aider à en trouver un ?"
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "La semaine de Léon Marchand",
+      "prompt": "Raconte-moi avec tes mots ce que Léon Marchand a réussi à Pékin cette semaine.",
+      "relances": [
+        "Quel record te semble le plus impressionnant, et pourquoi ?",
+        "Comment expliques-tu qu'il progresse encore autant ?",
+        "Que représente-t-il pour les Français depuis les Jeux de Paris ?",
+        "Comment résumerais-tu cet article à une amie qui n'aime pas le sport ?"
+      ]
+    },
+    {
+      "title": "Les champions, des modèles ?",
+      "prompt": "Selon toi, quel rôle un grand champion comme Léon Marchand doit-il jouer dans la société ?",
+      "relances": [
+        "Pourquoi les enfants ont-ils besoin de modèles sportifs ?",
+        "Quels risques vois-tu quand un sportif devient une star ?",
+        "Que penses-tu de l'argent des sponsors dans le sport ?",
+        "Quel autre modèle choisirais-tu pour un enfant, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Ton histoire avec l'eau",
+      "prompt": "Raconte-moi comment tu as appris à nager, ou quel souvenir tu as de la mer.",
+      "relances": [
+        "Qui t'a appris, et comment ça s'est passé ?",
+        "Quelle plage de la République dominicaine préfères-tu, et pourquoi ?",
+        "Quel sport pratiquais-tu à l'école ou avec tes amis ?",
+        "Quel sport aimerais-tu essayer un jour ?"
+      ]
+    },
+    {
+      "title": "Le sport à Strasbourg",
+      "prompt": "Comment imagines-tu ta vie sportive à Strasbourg, entre le travail et les cours ?",
+      "relances": [
+        "Quelle activité voudrais-tu pratiquer là-bas, et pourquoi ?",
+        "Comment le sport pourrait-il t'aider à rencontrer des gens ?",
+        "Quelles différences imagines-tu avec le sport à Saint-Domingue ?",
+        "Que ferais-tu pour rester motivée pendant l'hiver alsacien ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "NageurDuDimanche_31",
+      "comment": "Bravo Léon, mais ARRÊTEZ de nous vendre le petit bassin comme les JO !!! Ces Mondiaux, personne ne les regarde. Pendant ce temps, la piscine de mon quartier est fermée depuis deux ans et on a 80 gamins en liste d'attente. Les records, c'est bien, des bassins, c'est mieux.",
+      "likes": 347
+    },
+    {
+      "username": "MamanPoisson_Lyon",
+      "comment": "Mon fils de 9 ans s'entraîne dans la baignoire avec un chrono depuis mardi. Il fait \"le 200 papillon\" et il y a de l'eau jusque dans le couloir 😅 J'ai fini par l'inscrire au club, au moins là-bas c'est eux qui épongent.",
+      "likes": 58
+    }
+  ]
+}

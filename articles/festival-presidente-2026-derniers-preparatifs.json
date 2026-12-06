@@ -1,0 +1,110 @@
+{
+  "id": "festival-presidente-2026-derniers-preparatifs",
+  "title": "Festival Presidente : Saint-Domingue se prépare pour deux nuits de fête",
+  "date": "2026-12-06",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Olimpico_Drone.jpg",
+    "alt": "Vue aérienne du stade olympique Félix Sánchez à Saint-Domingue"
+  },
+  "vocabulary": [
+    {
+      "fr": "la tête d'affiche",
+      "es": "el artista principal, el cabeza de cartel"
+    },
+    {
+      "fr": "une inquiétude",
+      "es": "una preocupación"
+    },
+    {
+      "fr": "garantir",
+      "es": "garantizar, asegurar"
+    },
+    {
+      "fr": "la circulation",
+      "es": "el tráfico"
+    },
+    {
+      "fr": "une navette",
+      "es": "un autobús de enlace, un shuttle"
+    },
+    {
+      "fr": "accueillir",
+      "es": "acoger, recibir"
+    },
+    {
+      "fr": "éviter",
+      "es": "evitar"
+    }
+  ],
+  "article": "Dans cinq jours, le Festival Presidente ouvre ses portes à Saint-Domingue. Les concerts auront lieu le vendredi 11 et le samedi 12 décembre, au stade olympique Félix Sánchez. C'est la première édition depuis 2017. Environ 60 000 personnes sont attendues chaque soir. Juan Luis Guerra et Calvin Harris ouvrent le festival le vendredi. Le samedi, Katy Perry et Don Omar seront les têtes d'affiche.\n\nCette année, la formule change. Le public ne restera pas toute la soirée devant une seule scène. Plusieurs espaces sont installés dans le Centre olympique. On y trouve un spectacle d'acrobaties, un bar sur le baseball et un colmado dominicain. Les portes ouvriront à 14 heures.\n\nPourtant, une inquiétude demeure. Don Omar souffre d'une forte infection respiratoire et il a annulé plusieurs concerts en novembre. Le producteur Saymon Díaz affirme que sa présence est garantie. Par ailleurs, la circulation risque d'être très difficile autour du stade. Les autorités demandent aux habitants d'éviter le quartier. C'est pourquoi le métro sera gratuit dans trois stations pour les spectateurs qui montrent leur billet. Les organisateurs proposent aussi plus de 1 000 places de parking et des navettes.\n\nLe festival est une fête, mais c'est aussi un test pour le pays. La République dominicaine veut prouver qu'elle peut accueillir de grandes stars internationales. Cependant, les billets commencent à 3 900 pesos par jour, un prix élevé pour beaucoup de familles. Un festival peut-il être vraiment national si une partie du pays ne peut pas y aller ?",
+  "dictation": {
+    "form": "Message personnel",
+    "focus": "Subjonctif présent courant (il faut que je fasse, pour que vous puissiez, avant qu'il soit trop tard)",
+    "text": "Coucou ma belle, j'ai acheté nos billets pour vendredi. Il faut que tu gardes ton billet dans ton téléphone. Avec lui, le métro est gratuit jusqu'au stade. Je voudrais que nous partions vers midi, car la circulation sera difficile. Viens chez moi avant pour que nous puissions manger ensemble. Il faut que tu restes avec moi à la sortie. Il y aura beaucoup de monde. Bisous, Ana",
+    "units": [
+      "Coucou ma belle, j'ai acheté nos billets pour vendredi.",
+      "Il faut que tu gardes ton billet dans ton téléphone.",
+      "Avec lui, le métro est gratuit jusqu'au stade.",
+      "Je voudrais que nous partions vers midi,",
+      "car la circulation sera difficile.",
+      "Viens chez moi avant pour que nous puissions manger ensemble.",
+      "Il faut que tu restes avec moi à la sortie.",
+      "Il y aura beaucoup de monde. Bisous, Ana"
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Le festival en bref",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui se prépare à Saint-Domingue cette semaine ?",
+      "relances": [
+        "Quels artistes jouent le vendredi, et lesquels le samedi ?",
+        "Qu'est-ce qui change dans la formule de cette année ?",
+        "Pourquoi les gens s'inquiètent-ils pour Don Omar ?",
+        "Comment la ville organise-t-elle les transports autour du stade ?"
+      ]
+    },
+    {
+      "title": "Un festival pour qui",
+      "prompt": "À ton avis, un festival à 3 900 pesos la journée est-il vraiment fait pour les Dominicains ?",
+      "relances": [
+        "Quel serait pour toi un prix juste pour une journée ?",
+        "Pourquoi les organisateurs invitent-ils des stars comme Katy Perry ?",
+        "Que gagne la ville avec un événement pareil ?",
+        "Comment pourrait-on rendre le festival plus accessible aux familles ?"
+      ]
+    },
+    {
+      "title": "Mon plus beau concert",
+      "prompt": "Raconte-moi le meilleur concert ou la meilleure fête que tu as vécus en République dominicaine.",
+      "relances": [
+        "Avec qui y étais-tu, et comment y êtes-vous allés ?",
+        "Quel moment te reste le plus en mémoire, et pourquoi ?",
+        "Qu'est-ce qui rend une fête dominicaine différente des autres ?",
+        "Quel artiste dominicain rêverais-tu de voir en concert ?"
+      ]
+    },
+    {
+      "title": "Les festivals en Alsace",
+      "prompt": "Quand tu vivras à Strasbourg, quel genre de sorties musicales aimerais-tu découvrir ?",
+      "relances": [
+        "Comment comptes-tu trouver des concerts ou des fêtes près de chez toi ?",
+        "Quelle musique dominicaine aimerais-tu faire écouter à tes futurs collègues ?",
+        "Comment imagines-tu un festival en été en France ?",
+        "Que mettrais-tu dans un TikTok pour présenter le Festival Presidente aux Français ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "CapitalenoSinPaciencia",
+      "comment": "Fermer la moitié de la ville pendant deux jours pour un concert de bière, sérieusement ?! Moi j'habite derrière la Máximo Gómez, je vais mettre deux heures pour rentrer du travail. Et tout ça pour des billets que mes voisins ne peuvent même pas se payer. Super la fête nationale...",
+      "likes": 187
+    },
+    {
+      "username": "AbuelaDeLaBachata_809",
+      "comment": "J'avais vingt ans au premier Festival Presidente. J'ai perdu une sandale dans la foule pendant Juan Luis Guerra et je l'ai jamais retrouvée !! Cette fois je mets des baskets et je laisse ma petite-fille me guider dans le métro. Katy Perry, j'ai pas compris qui c'est, mais on verra 😂",
+      "likes": 412
+    }
+  ]
+}

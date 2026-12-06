@@ -1,0 +1,93 @@
+{
+  "id": "mort-michel-dumas-youtubeur-cuisine",
+  "title": "Mort de Michel Dumas, le chef français star de YouTube",
+  "date": "2026-12-06",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chef_Michel_Dumas.jpg",
+    "alt": "Portrait du chef cuisinier et youtubeur Michel Dumas en 2019"
+  },
+  "vocabulary": [
+    { "fr": "prendre sa retraite", "es": "jubilarse" },
+    { "fr": "une maison de retraite", "es": "una residencia de ancianos" },
+    { "fr": "laisser sa place à quelqu'un", "es": "cederle el puesto a alguien" },
+    { "fr": "attachant", "es": "entrañable" },
+    { "fr": "rendre hommage à quelqu'un", "es": "rendir homenaje a alguien" },
+    { "fr": "un bénévole", "es": "un voluntario" },
+    { "fr": "éplucher les légumes", "es": "pelar las verduras" }
+  ],
+  "article": "Le chef Michel Dumas est mort le vendredi 20 novembre à Montréal, à l'âge de 72 ans. Il souffrait d'un cancer de la prostate. Son fils Jean-Pierre a annoncé la nouvelle trois jours plus tard sur Facebook. Sur YouTube, plus de 1,3 million de personnes suivaient sa chaîne de cuisine.\n\nMichel Dumas est né à Poitiers en 1954. À 22 ans, il est parti au Québec, car un grand hôtel de Montréal cherchait des cuisiniers pour les Jeux olympiques. Plus tard, il est devenu le cuisinier des studios de jeux vidéo Ubisoft. Mais sa vie a changé en 2013. Il a filmé une recette de rillettes pour sa mère, qui vivait dans une maison de retraite. C'est elle qui lui a conseillé de publier la vidéo.\n\nPendant treize ans, il a proposé deux recettes par semaine, avec sa veste blanche, son foulard bleu et ses petits couteaux de couleur. Ses plats étaient simples : pâtes, blanquette, poutine ou wrap façon kebab. Grâce à son humour et à ses expressions, comme « super nickel », il est devenu une star d'Internet, en France comme au Québec.\n\nDébut octobre, Michel Dumas avait annoncé qu'il prenait sa retraite. Il voulait laisser sa place à son fils, qui filmait déjà toutes ses vidéos. Aujourd'hui, les fans se demandent si la chaîne peut continuer sans lui. Peut-on remplacer une personnalité aussi attachante ? Et pourquoi ces cuisiniers simples nous touchent-ils parfois plus que les grands chefs de la télévision ?",
+  "dictation": {
+    "form": "annonce",
+    "focus": "conditionnel présent de politesse ou d'hypothèse, et la différence entre futur et conditionnel",
+    "text": "Notre centre social cherche des bénévoles pour un atelier de cuisine. Nous aimerions rendre hommage à un cuisinier qui vient de nous quitter. Chaque semaine, nous préparerons une de ses recettes avec les habitants du quartier. Si vous aviez un peu de temps le mardi soir, vous pourriez nous aider. Il faudrait éplucher les légumes et ranger la salle après le repas. Ce serait l'occasion de rencontrer vos voisins. Appelez-nous ou passez à l'accueil.",
+    "units": [
+      "Notre centre social cherche des bénévoles",
+      "pour un atelier de cuisine.",
+      "Nous aimerions rendre hommage à un cuisinier",
+      "qui vient de nous quitter.",
+      "Chaque semaine, nous préparerons une de ses recettes",
+      "avec les habitants du quartier.",
+      "Si vous aviez un peu de temps",
+      "le mardi soir, vous pourriez nous aider.",
+      "Il faudrait éplucher les légumes",
+      "et ranger la salle après le repas.",
+      "Ce serait l'occasion de rencontrer vos voisins.",
+      "Appelez-nous ou passez à l'accueil."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Qui était Michel Dumas",
+      "prompt": "Peux-tu me raconter avec tes mots la vie de Michel Dumas, de Poitiers à YouTube ?",
+      "relances": [
+        "Pourquoi est-il parti vivre au Québec ?",
+        "Comment sa chaîne YouTube a-t-elle commencé ?",
+        "Qu'est-ce qui rendait ses vidéos si reconnaissables ?",
+        "Que va devenir sa chaîne, d'après l'article ?"
+      ]
+    },
+    {
+      "title": "Chefs amateurs ou grands chefs",
+      "prompt": "À ton avis, pourquoi un cuisinier simple sur YouTube touche-t-il parfois plus qu'un grand chef ?",
+      "relances": [
+        "Qu'est-ce qu'on cherche vraiment quand on regarde une vidéo de cuisine ?",
+        "Quel est le rôle de l'humour dans ce genre de vidéo ?",
+        "Comment expliquer qu'on soit triste pour quelqu'un qu'on n'a jamais rencontré ?",
+        "Que penses-tu de l'idée que son fils continue la chaîne ?"
+      ]
+    },
+    {
+      "title": "La cuisine en famille",
+      "prompt": "Qui t'a appris à cuisiner, et quelle recette de famille aimerais-tu transmettre un jour ?",
+      "relances": [
+        "Comment prépare-t-on ce plat chez toi, étape par étape ?",
+        "Quel souvenir est lié à cette recette ?",
+        "Quelles vidéos ou comptes de cuisine suis-tu sur TikTok ?",
+        "Quelle recette as-tu apprise grâce à internet ?"
+      ]
+    },
+    {
+      "title": "Cuisiner à Strasbourg",
+      "prompt": "Comment imagines-tu ta cuisine à Strasbourg, entre plats dominicains et recettes françaises ?",
+      "relances": [
+        "Quels ingrédients dominicains risquent d'être difficiles à trouver ?",
+        "Quel plat alsacien aimerais-tu apprendre à préparer ?",
+        "Si tu lançais une chaîne de cuisine, quel serait ton concept ?",
+        "Comment la cuisine pourrait-elle t'aider à rencontrer des gens en France ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "PasDeTablierPourLesBuzz",
+      "comment": "Franchement, tout le monde pleure un youtubeur, mais des milliers de cuisiniers bossent dans l'ombre toute leur vie et personne n'en parle !!! Un wrap kebab filmé dans sa cuisine, ce n'est pas de la gastronomie. On mélange tout, ça m'énerve.",
+      "likes": 318
+    },
+    {
+      "username": "RillettesEtPoutine_514",
+      "comment": "J'ai appris à faire ma première blanquette grâce à lui, en coloc, avec une seule casserole et zéro talent. Résultat pas parfait, mais mes colocs ont tout mangé. Depuis, chaque fois que je range mes couteaux, je dis « au repos » dans ma tête. Merci chef.",
+      "likes": 41
+    }
+  ]
+}

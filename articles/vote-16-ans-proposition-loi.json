@@ -1,0 +1,117 @@
+{
+  "id": "vote-16-ans-proposition-loi",
+  "title": "Voter à 16 ans : la gauche dépose une proposition de loi",
+  "date": "2026-12-06",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Urne_%C3%A9lectorale_J1.jpg",
+    "alt": "Une urne électorale transparente dans un bureau de vote en France"
+  },
+  "vocabulary": [
+    {
+      "fr": "abaisser",
+      "es": "rebajar, bajar"
+    },
+    {
+      "fr": "le droit de vote",
+      "es": "el derecho al voto"
+    },
+    {
+      "fr": "une proposition de loi",
+      "es": "una proposición de ley"
+    },
+    {
+      "fr": "les listes électorales",
+      "es": "el padrón electoral"
+    },
+    {
+      "fr": "être majeur",
+      "es": "ser mayor de edad"
+    },
+    {
+      "fr": "payer des impôts",
+      "es": "pagar impuestos"
+    },
+    {
+      "fr": "influençable",
+      "es": "influenciable"
+    },
+    {
+      "fr": "être mûr",
+      "es": "ser maduro"
+    }
+  ],
+  "article": "La France insoumise veut abaisser l'âge du droit de vote de 18 à 16 ans. Le député Louis Boyard a annoncé une proposition de loi le jeudi 3 décembre. Le texte prévoit aussi l'inscription automatique des jeunes de 16 ans sur les listes électorales. Selon le parti, près de deux millions de jeunes sont concernés.\n\nCette annonce arrive après un échange tendu à l'Assemblée nationale. Le 1er décembre, Mathilde Panot a demandé au Premier ministre de proposer cette réforme. Sébastien Lecornu a parlé d'un débat « noble ». Pourtant, il juge l'idée absurde à quelques mois de l'élection présidentielle. Selon lui, on devient majeur à 18 ans, et le droit de vote doit suivre cette règle.\n\nLa réforme ne sera pas simple. En effet, la Constitution réserve le vote aux Français « majeurs ». Beaucoup de juristes pensent donc qu'il faut modifier la Constitution. C'est une procédure longue, qui demande l'accord du Sénat. Or, en 2021, les sénateurs ont déjà refusé une proposition similaire. Ailleurs en Europe, l'Autriche et Malte permettent déjà aux jeunes de 16 ans de voter.\n\nLes partisans de la réforme parlent de justice. À 16 ans, on peut travailler, payer des impôts et manifester pour le climat. En revanche, les opposants pensent que les adolescents sont trop influençables. Ils rappellent aussi que les jeunes votent peu. Alors, à 16 ans, est-on assez mûr pour choisir son président ?",
+  "dictation": {
+    "form": "avis argumenté",
+    "focus": "homophones ce/se, ces/ses, c'est/s'est, on/ont, son/sont, leur/leurs",
+    "text": "Je pense que c'est une bonne idée de voter à seize ans. À cet âge, on peut déjà travailler et on paie parfois des impôts. Mes voisins ont deux adolescents qui suivent l'actualité tous les jours. Ces jeunes connaissent leurs droits et se posent des questions sérieuses. Pourtant, beaucoup d'adultes disent qu'ils sont trop jeunes. Je crois au contraire que leur avis compte. Ce sont eux qui vivront avec nos décisions.",
+    "units": [
+      "Je pense que c'est une bonne idée",
+      "de voter à seize ans.",
+      "À cet âge, on peut déjà travailler",
+      "et on paie parfois des impôts.",
+      "Mes voisins ont deux adolescents",
+      "qui suivent l'actualité tous les jours.",
+      "Ces jeunes connaissent leurs droits",
+      "et se posent des questions sérieuses.",
+      "Pourtant, beaucoup d'adultes disent qu'ils sont trop jeunes.",
+      "Je crois au contraire que leur avis compte.",
+      "Ce sont eux qui vivront avec nos décisions."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte la proposition",
+      "prompt": "Peux-tu m'expliquer avec tes mots ce que La France insoumise propose pour le droit de vote ?",
+      "relances": [
+        "Qui a annoncé cette proposition, et à quel moment ?",
+        "Qu'est-ce que le Premier ministre a répondu, d'après l'article ?",
+        "Pourquoi est-ce que la Constitution pose un problème ?",
+        "Quels pays européens laissent déjà voter les jeunes de seize ans ?"
+      ]
+    },
+    {
+      "title": "Assez mûr à seize ans",
+      "prompt": "À ton avis, est-ce qu'un adolescent de seize ans est capable de choisir un président ? Pourquoi ?",
+      "relances": [
+        "Quel argument des opposants te paraît le plus solide ?",
+        "Qu'est-ce qui rend une personne assez mûre pour voter ?",
+        "Pourquoi certains jeunes ne votent pas, selon toi ?",
+        "Et toi, que réponds-tu au premier commentaire sous l'article ?"
+      ]
+    },
+    {
+      "title": "Ton premier vote",
+      "prompt": "Raconte-moi la première fois que tu as voté, ou ce que tu ressentais avant d'avoir le droit.",
+      "relances": [
+        "Comment se passe une journée d'élection à Saint-Domingue ?",
+        "Qui t'a parlé de politique quand tu étais adolescente ?",
+        "Quel sujet comptait le plus pour toi à seize ans ?",
+        "Comment tes amis et ta famille choisissent-ils leur candidat ?"
+      ]
+    },
+    {
+      "title": "Citoyenne en France",
+      "prompt": "Comment imagines-tu ta participation à la vie de ta ville quand tu habiteras à Strasbourg ?",
+      "relances": [
+        "Comment participer à la vie locale sans avoir le droit de voter ?",
+        "Quelles différences vois-tu entre les élections dominicaines et françaises ?",
+        "Quelle question politique française aimerais-tu mieux comprendre ?",
+        "Si tu pouvais voter en France, quel thème regarderais-tu en premier ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "PapyRaleur_1958",
+      "comment": "N'importe quoi !!! À 16 ans on ne sait même pas remplir sa déclaration d'impôts et on voudrait leur faire choisir le président ?? Tout le monde sait pourquoi LFI veut ça : les lycéens votent pour eux. C'est du calcul électoral, rien d'autre.",
+      "likes": 347
+    },
+    {
+      "username": "Lea_SVT_Strasbourg",
+      "comment": "Je suis prof en lycée. La semaine dernière, mes élèves de seconde ont débattu de cette proposition pendant une heure entière, avec des arguments solides des deux côtés. Franchement, j'ai vu des débats télé bien moins sérieux que ça. Ils m'ont tous demandé quand ils pourraient voter.",
+      "likes": 58
+    }
+  ]
+}

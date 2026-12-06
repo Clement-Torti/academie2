@@ -1,0 +1,115 @@
+{
+  "id": "annee-2026-plus-chaude-france",
+  "title": "2026, l'année la plus chaude jamais mesurée en France",
+  "date": "2026-12-06",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canicule_19_juin_2026_avant_orage.jpg",
+    "alt": "Ciel orange au-dessus de Lille avant un orage, pendant la canicule du 19 juin 2026"
+  },
+  "vocabulary": [
+    {
+      "fr": "une vague de chaleur",
+      "es": "una ola de calor"
+    },
+    {
+      "fr": "battre un record",
+      "es": "batir un récord"
+    },
+    {
+      "fr": "la sécheresse",
+      "es": "la sequía"
+    },
+    {
+      "fr": "un incendie",
+      "es": "un incendio"
+    },
+    {
+      "fr": "la vigilance rouge",
+      "es": "la alerta roja"
+    },
+    {
+      "fr": "le réchauffement climatique",
+      "es": "el calentamiento global"
+    },
+    {
+      "fr": "la climatisation",
+      "es": "el aire acondicionado"
+    },
+    {
+      "fr": "supporter la chaleur",
+      "es": "aguantar el calor"
+    }
+  ],
+  "article": "C'est officiel : 2026 est l'année la plus chaude jamais mesurée en France. Météo-France a publié son bilan le 3 décembre. La température moyenne de l'année atteint 15 degrés, soit 2 degrés de plus que la normale. L'ancien record datait de 2022, avec 14,5 degrés. Les relevés ont commencé en 1900.\n\nC'est l'été qui a fait la différence. Avec une moyenne de 24 degrés, il dépasse celui de 2003, qui reste dans toutes les mémoires. Juin et juillet ont chacun battu leur record. Trois vagues de chaleur ont touché le pays. Au total, 73 départements ont connu au moins une fois la vigilance rouge canicule. Le printemps était déjà le plus chaud depuis 1900.\n\nCette chaleur a eu des conséquences graves. La sécheresse a été extrême : les sols n'ont jamais été aussi secs qu'à la fin du mois de septembre. Les incendies ont détruit plus de 100 000 hectares, un record depuis 1976. En Gironde, un seul feu a obligé plus de 220 000 personnes à quitter leur logement. La Méditerranée, elle, était 2,1 degrés plus chaude que la normale.\n\nPour Météo-France, une telle année serait presque impossible sans le réchauffement climatique. Pourtant, le plus inquiétant est ailleurs. Si la France gagne 4 degrés d'ici 2100, une année comme 2026 deviendra normale, voire plutôt fraîche. Faut-il donc adapter nos villes, nos logements et nos horaires de travail ? Ou faut-il surtout agir plus vite contre le réchauffement ?",
+  "dictation": {
+    "form": "Récit : une petite histoire racontée au passé",
+    "focus": "homophones ce/se, ces/ses, c'est/s'est, on/ont, son/sont, leur/leurs",
+    "text": "Au bureau, en juillet, la chaleur est devenue impossible à supporter. Nous n'avions pas de climatisation et les fenêtres restaient fermées à cause du bruit. Notre directrice s'est inquiétée pour ses employés. Elle a changé leurs horaires : on commençait à sept heures et on partait à midi. Ces nouvelles habitudes ont plu à tout le monde. Les clients ont accepté ces changements sans se plaindre. Depuis, c'est devenu une règle pour chaque été.",
+    "units": [
+      "Au bureau, en juillet, la chaleur est devenue",
+      "impossible à supporter. Nous n'avions pas de climatisation",
+      "et les fenêtres restaient fermées à cause du bruit.",
+      "Notre directrice s'est inquiétée pour ses employés.",
+      "Elle a changé leurs horaires :",
+      "on commençait à sept heures et on partait à midi.",
+      "Ces nouvelles habitudes ont plu à tout le monde.",
+      "Les clients ont accepté ces changements sans se plaindre.",
+      "Depuis, c'est devenu une règle pour chaque été."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Une année record",
+      "prompt": "Peux-tu me raconter avec tes mots ce que Météo-France a annoncé sur l'année 2026 ?",
+      "relances": [
+        "Quel chiffre de l'article t'a le plus frappée, et pourquoi ?",
+        "Comment expliquerais-tu la différence entre 2003 et 2026 ?",
+        "Quelles conséquences de la chaleur l'article décrit-il ?",
+        "Que veut dire Météo-France avec une année « plutôt fraîche » en 2100 ?"
+      ]
+    },
+    {
+      "title": "S'adapter ou agir",
+      "prompt": "D'après toi, faut-il d'abord adapter nos villes ou réduire nos émissions de gaz à effet de serre ?",
+      "relances": [
+        "Qu'est-ce qu'une ville bien adaptée à la chaleur, selon toi ?",
+        "Qui devrait faire le plus d'efforts : les États, les entreprises ou les citoyens ?",
+        "Que penses-tu de la climatisation partout, dans les bureaux et les écoles ?",
+        "Quel geste du quotidien serais-tu prête à changer, et lequel jamais ?"
+      ]
+    },
+    {
+      "title": "Vivre sous la chaleur",
+      "prompt": "Comment vis-tu la chaleur à Saint-Domingue, à la maison, dans la rue et au travail ?",
+      "relances": [
+        "Raconte-moi la journée la plus chaude dont tu te souviens.",
+        "Quelles astuces ta famille utilise-t-elle pour rester au frais ?",
+        "Comment la chaleur change-t-elle les horaires ou les habitudes là-bas ?",
+        "As-tu remarqué des changements du climat depuis ton enfance ?"
+      ]
+    },
+    {
+      "title": "Un été à Strasbourg",
+      "prompt": "À ton avis, comment vas-tu vivre les étés de plus en plus chauds à Strasbourg ?",
+      "relances": [
+        "Qu'est-ce qui te semble plus facile ou plus difficile qu'à Saint-Domingue ?",
+        "Quels conseils donnerais-tu à des Français pendant une canicule ?",
+        "Quels critères regarderas-tu pour choisir ton appartement, avec la chaleur ?",
+        "Comment imagines-tu une entreprise française qui s'adapte bien à l'été ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "GerardDu63_Pasdupe",
+      "comment": "On nous ressort les records tous les ans pour nous faire peur !!! En 1976 aussi il faisait chaud et personne ne paniquait. Pendant ce temps on interdit les voitures et on taxe tout. Ce n'est pas avec des bilans alarmistes qu'on va payer nos factures.",
+      "likes": 312
+    },
+    {
+      "username": "BordelaiseSansClim",
+      "comment": "En juillet j'étais à vingt kilomètres du feu de Saumos. Les cendres tombaient sur ma terrasse, on a gardé les valises prêtes dans l'entrée pendant trois jours. Alors quand je lis que c'est l'année la plus chaude, honnêtement, je n'ai pas eu besoin de Météo-France pour le savoir.",
+      "likes": 87
+    }
+  ]
+}

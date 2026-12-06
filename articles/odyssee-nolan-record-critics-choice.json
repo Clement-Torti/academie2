@@ -1,0 +1,92 @@
+{
+  "id": "odyssee-nolan-record-critics-choice",
+  "title": "L'Odyssée de Nolan bat le record de nominations aux Critics Choice Awards",
+  "date": "2026-12-06",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DamonNolanThomasHathaway-byPhilipRomano.jpg",
+    "alt": "Matt Damon, Christopher Nolan, Emma Thomas et Anne Hathaway, l'équipe du film L'Odyssée"
+  },
+  "vocabulary": [
+    { "fr": "battre un record", "es": "batir un récord" },
+    { "fr": "une nomination", "es": "una nominación" },
+    { "fr": "le réalisateur", "es": "el director (de cine)" },
+    { "fr": "un second rôle", "es": "un papel secundario" },
+    { "fr": "tourner un film", "es": "rodar una película" },
+    { "fr": "remporter un prix", "es": "llevarse un premio" },
+    { "fr": "prévenir quelqu'un", "es": "avisar a alguien" }
+  ],
+  "article": "Le film L'Odyssée, de Christopher Nolan, vient de battre un record. Vendredi 4 décembre, il a reçu 19 nominations aux Critics Choice Awards, des prix choisis par des critiques de cinéma américains. Jusqu'ici, aucun film n'a fait mieux. Le précédent record appartenait à Barbie, avec 18 nominations en 2023.\n\nLe film adapte le célèbre poème d'Homère. Matt Damon y joue Ulysse, un héros qui essaie de rentrer chez lui après la guerre de Troie. Il est nommé dans la catégorie du meilleur acteur. Nolan, de son côté, peut gagner les prix du meilleur film, du meilleur réalisateur et du meilleur scénario. Il est même nommé pour une chanson, qu'il a écrite avec d'autres artistes.\n\nComment expliquer un tel chiffre ? D'abord, quatre acteurs du film sont en compétition pour les seconds rôles : Robert Pattinson, John Leguizamo, Anne Hathaway et Samantha Morton. Ensuite, le film impressionne par sa technique. Nolan a tourné en Grèce, en Italie et en Islande, souvent en pleine mer. Il a utilisé de vraies caméras IMAX et presque aucun effet numérique. Loin derrière, Dune : troisième partie et La Bola Negra obtiennent 11 nominations chacun.\n\nLes gagnants seront connus le 3 janvier, lors d'une cérémonie à Santa Monica, en Californie. Ces prix annoncent souvent les résultats des Oscars. Pourtant, un record de nominations ne garantit pas les trophées. En 2024, Barbie n'a pas remporté le prix du meilleur film. Ce prix est allé à Oppenheimer… de Christopher Nolan ! Cette fois, le réalisateur pourra-t-il tout gagner ?",
+  "dictation": {
+    "form": "Consignes : règlement, mode d'emploi, affiche, recommandations",
+    "focus": "Subjonctif présent courant (il faut que je fasse, pour que vous puissiez, avant qu'il soit trop tard)",
+    "text": "Chers collègues, notre sortie au cinéma approche. Il faut que vous arriviez en avance. Le responsable va distribuer les billets avant que la séance commence. Pendant la projection, éteignez vos téléphones pour que tout le monde puisse profiter du spectacle. Le film dure trois heures, alors il faut que chacun prenne une bouteille d'eau. Si vous ne pouvez pas venir, il faut que vous préveniez le secrétariat avant jeudi. Merci à tous et bon film.",
+    "units": [
+      "Chers collègues, notre sortie au cinéma approche.",
+      "Il faut que vous arriviez en avance.",
+      "Le responsable va distribuer les billets",
+      "avant que la séance commence.",
+      "Pendant la projection, éteignez vos téléphones",
+      "pour que tout le monde puisse profiter du spectacle.",
+      "Le film dure trois heures,",
+      "alors il faut que chacun prenne une bouteille d'eau.",
+      "Si vous ne pouvez pas venir,",
+      "il faut que vous préveniez le secrétariat avant jeudi.",
+      "Merci à tous et bon film."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconter la nouvelle",
+      "prompt": "Peux-tu m'expliquer avec tes mots quel record L'Odyssée vient de battre, et pourquoi ?",
+      "relances": [
+        "Qui sont les acteurs principaux cités dans l'article ?",
+        "Quel film avait le record avant, et avec combien de nominations ?",
+        "Qu'est-ce qui rend la technique de Nolan si particulière ?",
+        "Que va-t-il se passer le trois janvier, d'après toi ?"
+      ]
+    },
+    {
+      "title": "Les prix, ça compte ?",
+      "prompt": "À ton avis, est-ce que les prix et les nominations disent vraiment si un film est bon ?",
+      "relances": [
+        "Quel film primé t'a déçue, et pourquoi ?",
+        "Qui devrait choisir les meilleurs films : les critiques ou le public ?",
+        "Pourquoi un studio dépense-t-il autant d'argent pour gagner des prix ?",
+        "Que penses-tu des films de trois heures au cinéma ?"
+      ]
+    },
+    {
+      "title": "Mes souvenirs de cinéma",
+      "prompt": "Raconte-moi le film ou la série qui t'a le plus marquée ces dernières années.",
+      "relances": [
+        "Avec qui l'as-tu regardé, et dans quelles conditions ?",
+        "Qu'est-ce qui t'a plu dans l'histoire ou les personnages ?",
+        "Comment vas-tu au cinéma à Saint-Domingue, et avec qui ?",
+        "Quel film dominicain conseillerais-tu à un Français, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Le cinéma à Strasbourg",
+      "prompt": "Comment imagines-tu tes sorties culturelles une fois installée à Strasbourg ?",
+      "relances": [
+        "Comment regarderais-tu des films en français, avec ou sans sous-titres ?",
+        "Quelles différences imagines-tu entre un cinéma français et dominicain ?",
+        "Comment le cinéma pourrait-il t'aider à progresser en français ?",
+        "Quelle sortie organiserais-tu avec de futurs collègues français ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "CinephileRaleur_75",
+      "comment": "19 nominations pour un film de TROIS heures où on voit surtout des vagues ?! Sérieusement… Les critiques sont juste fascinés par le nom de Nolan. Dune méritait autant, voire plus. Et une nomination pour une chanson ?? On marche sur la tête !!!",
+      "likes": 412
+    },
+    {
+      "username": "PopcornEtPatience",
+      "comment": "Je l'ai vu en IMAX à la Géode cet été. Au moment de la tempête, mon voisin a littéralement attrapé mon bras sans me connaître 😅 On s'est excusés à la sortie, puis on a débattu du film pendant quarante minutes sur le trottoir. Meilleure séance de ma vie.",
+      "likes": 87
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "fete-lumieres-lyon-2026",
+  "title": "Fête des Lumières : Lyon s'illumine pendant quatre soirs",
+  "date": "2026-12-06",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_fete_des_Lumieres_2013.jpg",
+    "alt": "Lyon illuminée la nuit pendant la Fête des Lumières"
+  },
+  "vocabulary": [
+    {
+      "fr": "briller de mille feux",
+      "es": "brillar con todo su esplendor"
+    },
+    {
+      "fr": "une bougie",
+      "es": "una vela"
+    },
+    {
+      "fr": "une œuvre",
+      "es": "una obra"
+    },
+    {
+      "fr": "la foule",
+      "es": "la multitud"
+    },
+    {
+      "fr": "être saturé",
+      "es": "estar saturado / colapsado"
+    },
+    {
+      "fr": "héberger quelqu'un",
+      "es": "alojar a alguien"
+    },
+    {
+      "fr": "faire des économies",
+      "es": "ahorrar"
+    },
+    {
+      "fr": "faire vivre les commerces",
+      "es": "mantener vivo el comercio local"
+    }
+  ],
+  "article": "Depuis samedi, Lyon brille de mille feux. La Fête des Lumières a commencé le 5 décembre et dure jusqu'au 8 décembre. Cette année, 27 œuvres lumineuses transforment 20 lieux de la ville. Les artistes viennent de 14 pays, et dix équipes sont lyonnaises. Comme toujours, toutes les installations sont gratuites.\n\nLa fête a une longue histoire. Le 8 décembre 1852, une nouvelle statue de la Vierge arrive sur la colline de Fourvière. Pour fêter l'événement, les Lyonnais posent des bougies sur leurs fenêtres. Depuis, cette tradition continue. Beaucoup d'habitants allument encore des lumignons, ces petites bougies dans un verre. Avec l'opération des Lumignons du Cœur, on peut en acheter un pour deux euros et aider une association.\n\nPourtant, la fête ne plaît pas à tout le monde. En effet, près de deux millions de visiteurs sont attendus en quatre soirs. Les rues sont pleines, les transports sont saturés et la sécurité coûte cher. Par ailleurs, les prix des hôtels augmentent beaucoup pendant ces quelques jours. Certains Lyonnais préfèrent donc quitter la ville ou rester chez eux.\n\nIl y a aussi la question de l'énergie. Les organisateurs utilisent maintenant des lampes qui consomment peu, mais certains trouvent ce spectacle inutile alors que tout le monde doit faire des économies. D'autres répondent que la fête attire des touristes et fait vivre les commerces. Faut-il garder une fête aussi grande, ou revenir aux simples bougies sur les fenêtres ?",
+  "dictation": {
+    "form": "Message personnel",
+    "focus": "conditionnel présent de politesse ou d'hypothèse, et la différence entre futur et conditionnel",
+    "text": "Salut, je voudrais venir chez toi pour la fête des Lumières. Est-ce que tu pourrais m'héberger pendant deux nuits ? Je prendrais le train de huit heures et j'arriverais chez toi vers midi. Si tu travailles samedi, je passerai chercher les clés chez ta voisine. J'aimerais aussi voir les illuminations sur la grande place. Dis-moi vite si c'est possible, parce que les billets de train deviennent chers. Je t'appellerai demain pour en parler. Bises.",
+    "units": [
+      "Salut, je voudrais venir chez toi",
+      "pour la fête des Lumières.",
+      "Est-ce que tu pourrais m'héberger pendant deux nuits ?",
+      "Je prendrais le train de huit heures",
+      "et j'arriverais chez toi vers midi.",
+      "Si tu travailles samedi, je passerai chercher",
+      "les clés chez ta voisine.",
+      "J'aimerais aussi voir les illuminations sur la grande place.",
+      "Dis-moi vite si c'est possible,",
+      "parce que les billets de train deviennent chers.",
+      "Je t'appellerai demain pour en parler. Bises."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte la fête",
+      "prompt": "Comment expliquerais-tu la Fête des Lumières à quelqu'un qui ne connaît pas Lyon ?",
+      "relances": [
+        "D'où vient cette tradition, d'après l'article ?",
+        "Que font les habitants avec les lumignons ?",
+        "Quels problèmes cette fête pose-t-elle à la ville ?",
+        "Quel chiffre de l'article t'a le plus surprise, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Spectacle ou gaspillage",
+      "prompt": "Selon toi, une grande fête de lumière est-elle une bonne idée quand on doit économiser l'énergie ?",
+      "relances": [
+        "Quels arguments des organisateurs te semblent les plus forts ?",
+        "Comment rendrais-tu cette fête plus écologique ?",
+        "Que répondrais-tu à un Lyonnais qui fuit la ville ces jours-là ?",
+        "Qui gagne vraiment de l'argent avec ce genre d'événement ?"
+      ]
+    },
+    {
+      "title": "Tes fêtes de décembre",
+      "prompt": "Comment se passe le mois de décembre chez toi, à Saint-Domingue ?",
+      "relances": [
+        "Quelles décorations voit-on dans les rues et les maisons ?",
+        "Raconte-moi ton meilleur souvenir de Noël en famille.",
+        "Quels plats prépare-t-on chez toi pour les fêtes ?",
+        "Comment réagis-tu face à une très grande foule ?"
+      ]
+    },
+    {
+      "title": "Un hiver en Alsace",
+      "prompt": "Comment imagines-tu ton premier mois de décembre à Strasbourg, avec son célèbre marché de Noël ?",
+      "relances": [
+        "Qu'est-ce que tu aimerais visiter ou goûter en premier ?",
+        "Comment vas-tu t'habituer au froid et à la nuit tôt ?",
+        "Quelle tradition dominicaine voudrais-tu faire découvrir à tes amis français ?",
+        "Comment ferais-tu la promotion de la fête sur TikTok ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "LyonnaisDeLaCroixRousse",
+      "comment": "Franchement j'en peux PLUS. Quatre jours sans pouvoir sortir de chez moi, des trams bondés, des gens partout dans mon escalier… Et tout ça pour regarder des projections sur des façades ! La vraie fête, c'était les bougies aux fenêtres, pas ce parc d'attractions pour touristes !!!",
+      "likes": 387
+    },
+    {
+      "username": "Mamie_Lumignon69",
+      "comment": "Moi je pose mes lumignons sur le rebord de la fenêtre depuis 1971, comme ma mère avant moi. L'an dernier, le vent a tout éteint en dix minutes et le chat a renversé le dernier 😅 Cette année j'ai acheté ceux du Cœur, au moins ça sert à quelque chose !",
+      "likes": 54
+    }
+  ]
+}

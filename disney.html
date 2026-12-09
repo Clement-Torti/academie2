@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0a2e">
+<title>Nos classiques Disney ✨</title>
+<!-- PAGE TEMPORAIRE (voyage Disneyland) — à supprimer avec le lien dans index.html -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Great+Vibes&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{
+  --night:#0b0a2e; --night2:#1a1452; --violet:#3b2a8c; --rose:#e86fb4;
+  --gold:#f6d77a; --gold2:#e8b84a; --ink:#f4f1ff; --muted:#b9b2e6;
+  --glass:rgba(255,255,255,.07); --glass-b:rgba(255,255,255,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100%}
+body{
+  font-family:'Nunito',sans-serif;color:var(--ink);
+  background:radial-gradient(120% 80% at 50% 0%,#2d1f78 0%,#160f4a 40%,var(--night) 75%) fixed,var(--night);
+  overflow-x:hidden;padding-bottom:calc(40px + env(safe-area-inset-bottom));
+}
+/* ── Ciel étoilé ── */
+#sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;border-radius:50%;background:#fff;animation:twinkle var(--d) ease-in-out infinite;animation-delay:var(--dl)}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.shoot{position:absolute;width:120px;height:2px;background:linear-gradient(90deg,#fff,transparent);border-radius:2px;
+  top:12%;left:-150px;transform:rotate(-18deg);animation:shoot 9s linear infinite;opacity:0}
+@keyframes shoot{0%{left:-150px;opacity:0}3%{opacity:1}14%{left:110%;opacity:0}100%{left:110%;opacity:0}}
+
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* ── Barre haute ── */
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top)) 0 6px}
+.iconbtn{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;color:var(--ink);text-decoration:none;
+  background:var(--glass);border:1px solid var(--glass-b);backdrop-filter:blur(10px);cursor:pointer;font-size:15px}
+.iconbtn:active{transform:scale(.94)}
+
+/* ── Hero ── */
+.hero{text-align:center;padding:10px 0 4px;position:relative}
+.castle{width:min(250px,62vw);height:auto;display:block;margin:0 auto -6px;filter:drop-shadow(0 0 18px rgba(246,215,122,.35))}
+.hero .script{font-family:'Great Vibes',cursive;font-size:30px;color:var(--gold);line-height:1}
+.hero h1{font-family:'Cinzel Decorative',serif;font-size:clamp(24px,6.6vw,44px);overflow-wrap:break-word;line-height:1.1;margin-top:2px;
+  background:linear-gradient(180deg,#fff 0%,#f7e6b0 55%,var(--gold2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 0 30px rgba(246,215,122,.25)}
+.hero p{color:var(--muted);font-size:14px;margin-top:8px}
+
+/* ── Stats ── */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.stat{background:var(--glass);border:1px solid var(--glass-b);border-radius:18px;padding:12px 8px;text-align:center;backdrop-filter:blur(12px)}
+.stat b{display:block;font-size:24px;font-weight:900;line-height:1.1}
+.stat span{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stat.gold b{color:var(--gold)} .stat.rose b{color:#ff9ed2}
+.progress{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:10px 2px 0}
+.progress i{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,var(--rose),var(--gold));box-shadow:0 0 12px rgba(246,215,122,.6);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+
+/* ── Tirage ── */
+.magic-btn{width:100%;margin-top:16px;padding:14px 18px;border:0;border-radius:18px;cursor:pointer;
+  font:800 15px 'Nunito',sans-serif;color:#2a1a00;display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,#fff3c4,var(--gold) 45%,var(--gold2));box-shadow:0 8px 26px rgba(232,184,74,.35);position:relative;overflow:hidden}
+.magic-btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%{left:-60%}60%,100%{left:130%}}
+.magic-btn:active{transform:scale(.98)}
+
+/* ── Filtres ── */
+.filters{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:9px 15px;border-radius:99px;font:800 13px 'Nunito',sans-serif;color:var(--ink);cursor:pointer;
+  background:var(--glass);border:1px solid var(--glass-b);white-space:nowrap}
+.chip.on{background:linear-gradient(135deg,var(--rose),#9b5cf0);border-color:transparent;box-shadow:0 4px 16px rgba(232,111,180,.4)}
+.chip .n{opacity:.7;margin-left:4px;font-weight:700}
+
+/* ── Grille ── */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}}
+.card{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;background:var(--night2);
+  border:1px solid var(--glass-b);box-shadow:0 10px 30px rgba(0,0,0,.4);
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;animation:pop .5s both;animation-delay:var(--i)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 1px rgba(246,215,122,.35)}
+.card:active{transform:scale(.97)}
+.poster{position:relative;aspect-ratio:2/3;background:linear-gradient(160deg,#3b2a8c,#1a1452)}
+.poster img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s}
+.card .shade{z-index:2} .card .meta,.badges{z-index:3}
+.poster .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;
+  font-family:'Cinzel Decorative',serif;color:var(--gold);font-size:15px}
+.card.seen .poster img{filter:saturate(.55) brightness(.75)}
+.card .shade{position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,rgba(11,10,46,.97))}
+.card .meta{position:absolute;left:0;right:0;bottom:0;padding:10px 11px 11px}
+.card .meta h3{font-size:14px;font-weight:900;line-height:1.15;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.card .meta small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:3px}
+.badges{position:absolute;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;gap:6px;pointer-events:none}
+.badge{font-size:10.5px;font-weight:900;padding:4px 8px;border-radius:99px;backdrop-filter:blur(8px);white-space:nowrap}
+.b-park{background:rgba(11,10,46,.7);color:var(--gold);border:1px solid rgba(246,215,122,.45)}
+.b-list{background:linear-gradient(135deg,var(--rose),#9b5cf0);color:#fff;margin-left:auto;box-shadow:0 0 14px rgba(232,111,180,.7)}
+.b-seen{background:#2fbf8f;color:#fff;margin-left:auto}
+.card.listed{box-shadow:0 0 0 2px var(--rose),0 0 26px rgba(232,111,180,.45)}
+
+.empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--muted);font-weight:700}
+.empty i{font-size:34px;color:var(--gold);display:block;margin-bottom:10px}
+
+/* ── Fiche film (bottom sheet) ── */
+.backdrop{position:fixed;inset:0;z-index:50;background:rgba(5,4,25,.7);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .25s}
+.backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:51;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;
+  background:linear-gradient(180deg,#241a68,#120d3d 60%);border-radius:28px 28px 0 0;border-top:1px solid rgba(246,215,122,.35);
+  transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.9,.25,1);padding:0 16px calc(22px + env(safe-area-inset-bottom))}
+.sheet.open{transform:none}
+@media(min-width:700px){.sheet{left:50%;right:auto;width:560px;bottom:auto;top:50%;border-radius:28px;border:1px solid rgba(246,215,122,.35);
+  transform:translate(-50%,-40%) scale(.96);opacity:0;transition:transform .3s,opacity .3s;pointer-events:none}
+  .sheet.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}}
+.grab{width:44px;height:5px;border-radius:9px;background:rgba(255,255,255,.25);margin:10px auto 14px}
+.sheet-top{display:flex;gap:16px}
+.sheet-top img{width:120px;aspect-ratio:2/3;object-fit:cover;border-radius:16px;flex:0 0 auto;box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 1px rgba(246,215,122,.3)}
+.sheet h2{font-family:'Cinzel Decorative',serif;font-size:21px;line-height:1.2;color:#fff}
+.sheet .orig{color:var(--muted);font-size:12px;font-style:italic;margin-top:4px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-b)}
+.syn{margin-top:16px;font-size:15px;line-height:1.55;color:#e7e3ff}
+.park{margin-top:14px;padding:12px 14px;border-radius:16px;background:rgba(246,215,122,.1);border:1px solid rgba(246,215,122,.35);
+  font-size:13.5px;line-height:1.45;color:#fbeec4}
+.park b{color:var(--gold)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.act{padding:14px 10px;border-radius:16px;border:1px solid var(--glass-b);background:var(--glass);color:var(--ink);
+  font:900 14px 'Nunito',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.act:active{transform:scale(.97)}
+.act.list.on{background:linear-gradient(135deg,var(--rose),#9b5cf0);border-color:transparent;box-shadow:0 6px 20px rgba(232,111,180,.45)}
+.act.seen.on{background:#2fbf8f;border-color:transparent}
+.close{position:absolute;top:12px;right:14px}
+
+/* ── Paillettes ── */
+.spark{position:fixed;z-index:60;pointer-events:none;font-size:16px;animation:spark 900ms ease-out forwards}
+@keyframes spark{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--x),var(--y)) scale(.3) rotate(160deg)}}
+.toast{position:fixed;z-index:70;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,30px);opacity:0;
+  background:rgba(20,14,70,.92);border:1px solid rgba(246,215,122,.4);color:#fff;font-weight:800;font-size:14px;
+  padding:11px 18px;border-radius:99px;transition:all .3s;backdrop-filter:blur(10px);white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:var(--muted);font-size:11px;margin-top:30px;opacity:.7}
+</style>
+</head>
+<body>
+<div id="sky"><div class="shoot"></div></div>
+
+<div class="wrap">
+  <div class="topbar">
+    <a href="index.html" class="iconbtn" title="Retour à l'Académie"><i class="fa-solid fa-arrow-left"></i></a>
+    <button class="iconbtn" id="reset-btn" title="Tout réinitialiser"><i class="fa-solid fa-rotate-left"></i></button>
+  </div>
+
+  <header class="hero">
+    <svg class="castle" viewBox="0 0 260 150" aria-hidden="true">
+      <defs>
+        <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff7da"/><stop offset=".6" stop-color="#f6d77a"/><stop offset="1" stop-color="#c58f2c"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#cg)">
+        <!-- tours -->
+        <polygon points="130,4 121,46 139,46"/><rect x="122" y="46" width="16" height="60"/>
+        <polygon points="104,30 97,62 111,62"/><rect x="98" y="62" width="12" height="44"/>
+        <polygon points="156,30 149,62 163,62"/><rect x="150" y="62" width="12" height="44"/>
+        <polygon points="80,52 74,78 86,78"/><rect x="75" y="78" width="10" height="34"/>
+        <polygon points="180,52 174,78 186,78"/><rect x="175" y="78" width="10" height="34"/>
+        <polygon points="58,72 53,92 63,92"/><rect x="54" y="92" width="8" height="26"/>
+        <polygon points="202,72 197,92 207,92"/><rect x="198" y="92" width="8" height="26"/>
+        <!-- corps -->
+        <path d="M40 150 V114 h14 v-6 h8 v6 h13 v-10 h10 v10 h13 v-14 h12 v14 h12 v-8 h16 v8 h12 v-14 h12 v14 h13 v-10 h10 v10 h13 v-6 h8 v6 h14 V150 Z"/>
+      </g>
+      <path d="M118 150 v-22 a12 12 0 0 1 24 0 v22 Z" fill="#160f4a"/>
+      <g fill="#160f4a" opacity=".85">
+        <rect x="127" y="62" width="6" height="12" rx="3"/><rect x="101" y="74" width="5" height="10" rx="2.5"/><rect x="154" y="74" width="5" height="10" rx="2.5"/>
+      </g>
+      <circle cx="130" cy="3" r="2.5" fill="#fff"/>
+    </svg>
+    <div class="script">Il était une fois…</div>
+    <h1>Nos Classiques<br>Disney</h1>
+    <p>Choisissez les films à (re)voir avant le grand voyage à Disneyland&nbsp;✨</p>
+  </header>
+
+  <section class="stats">
+    <div class="stat rose"><b id="st-list">0</b><span>À regarder</span></div>
+    <div class="stat gold"><b id="st-seen">0</b><span>Déjà vus</span></div>
+    <div class="stat"><b id="st-left">30</b><span>Restants</span></div>
+  </section>
+  <div class="progress"><i id="prog"></i></div>
+
+  <button class="magic-btn" id="draw-btn"><i class="fa-solid fa-wand-magic-sparkles"></i> Tirage magique : quel film ce soir&nbsp;?</button>
+
+  <nav class="filters" id="filters"></nav>
+  <main class="grid" id="grid"></main>
+
+  <footer>Page temporaire · L'Académie 2 · Affiches : Wikipédia</footer>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true"></section>
+<div class="toast" id="toast"></div>
+
+<script>
+const FILMS = [
+  {id:'blanche-neige', t:'Blanche-Neige et les Sept Nains', o:'Snow White and the Seven Dwarfs', y:1937, d:83, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/commons/5/56/Snow_White_and_the_Seven_Dwarfs_%28Style_B%29_poster.jpg',
+   s:"Chassée par sa belle-mère jalouse, la princesse trouve refuge dans la forêt chez sept nains au grand cœur. Mais la Reine, transformée en vieille sorcière, n'a pas dit son dernier mot… Le tout premier long-métrage d'animation de Disney.",
+   park:"Blanche-Neige et les Sept Nains — une balade en wagonnet dans Fantasyland."},
+  {id:'pinocchio', t:'Pinocchio', o:'Pinocchio', y:1940, d:88, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/b/ba/Pinocchio-1940-poster.jpg',
+   s:"Le vieux Geppetto fait un vœu : que sa marionnette de bois devienne un vrai petit garçon. Guidé par Jiminy Cricket, Pinocchio devra prouver qu'il est brave, sincère et généreux.",
+   park:"Les Voyages de Pinocchio, dans Fantasyland."},
+  {id:'dumbo', t:'Dumbo', o:'Dumbo', y:1941, d:64, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/a/a7/Dumbo-1941-poster.jpg',
+   s:"Moqué pour ses oreilles immenses, un petit éléphant de cirque découvre avec son ami Timothée la souris qu'elles cachent un don extraordinaire : il sait voler !",
+   park:"Dumbo the Flying Elephant — on vole sur son dos dans Fantasyland."},
+  {id:'bambi', t:'Bambi', o:'Bambi', y:1942, d:70, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/8/88/Walt_Disney%27s_Bambi_poster.jpg',
+   s:"Au fil des saisons, un jeune faon grandit dans la forêt aux côtés de Panpan le lapin et de Fleur la mouffette, jusqu'à devenir le Prince de la forêt."},
+  {id:'cendrillon', t:'Cendrillon', o:'Cinderella', y:1950, d:74, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/commons/1/1d/1950_is_the_Cinderella_year.jpg',
+   s:"Maltraitée par sa marâtre et ses demi-sœurs, Cendrillon rêve d'aller au bal du Prince. Sa marraine la bonne fée exauce son souhait… jusqu'aux douze coups de minuit."},
+  {id:'alice', t:'Alice au pays des merveilles', o:'Alice in Wonderland', y:1951, d:75, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/commons/f/f6/Alice_in_Wonderland_Poster.png',
+   s:"En suivant un lapin blanc très pressé, Alice tombe dans un monde absurde peuplé du Chapelier fou, du Chat du Cheshire et d'une Reine de cœur qui veut couper toutes les têtes.",
+   park:"Alice's Curious Labyrinth et les tasses tournantes Mad Hatter's Tea Cups."},
+  {id:'peter-pan', t:'Peter Pan', o:'Peter Pan', y:1953, d:77, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/commons/d/dc/Peter_Pan_%281953_poster%29.jpg',
+   s:"Une nuit, Wendy et ses frères s'envolent avec Peter Pan et la fée Clochette vers le Pays imaginaire, où les attendent les Enfants perdus… et le terrible Capitaine Crochet.",
+   park:"Peter Pan's Flight — on survole Londres en bateau volant !"},
+  {id:'belle-bois-dormant', t:'La Belle au bois dormant', o:'Sleeping Beauty', y:1959, d:75, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/commons/6/6c/Sleeping_Beauty_%281959_poster_-_Style_A%29.jpg',
+   s:"Maudite à sa naissance par la redoutable Maléfique, la princesse Aurore est cachée par trois bonnes fées. Mais le jour de ses seize ans, la malédiction la rattrape…",
+   park:"Le Château de la Belle au Bois Dormant, cœur du parc — avec le dragon caché dans sa tanière !"},
+  {id:'101-dalmatiens', t:'Les 101 Dalmatiens', o:'One Hundred and One Dalmatians', y:1961, d:79, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/c/cd/One_Hundred_and_One_Dalmatians_movie_poster.jpg',
+   s:"Pongo et Perdita partent à travers l'Angleterre enneigée pour sauver leurs chiots, enlevés par l'effroyable Cruella d'Enfer qui rêve d'un manteau en fourrure de dalmatien."},
+  {id:'livre-jungle', t:'Le Livre de la jungle', o:'The Jungle Book', y:1967, d:78, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/1/1d/Thejunglebook_movieposter.jpg',
+   s:"Le petit Mowgli, élevé par les loups, doit rejoindre le village des hommes pour échapper au tigre Shere Khan. En chemin : Bagheera, Kaa et l'irrésistible Baloo."},
+  {id:'aristochats', t:'Les Aristochats', o:'The Aristocats', y:1970, d:78, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/8/8d/Aristoposter.jpg',
+   s:"À Paris, Duchesse et ses trois chatons sont abandonnés à la campagne par un majordome cupide. Le chat de gouttière Thomas O'Malley les aide à rentrer… en musique !"},
+  {id:'robin-des-bois', t:'Robin des Bois', o:'Robin Hood', y:1973, d:83, era:'or',
+   img:'https://upload.wikimedia.org/wikipedia/en/9/91/Robinhood_1973_poster.png',
+   s:"Dans la forêt de Sherwood, un renard rusé et son ami Petit Jean volent aux riches pour donner aux pauvres, au nez et à la barbe du Prince Jean, lion peureux et capricieux."},
+  {id:'petite-sirene', t:'La Petite Sirène', o:'The Little Mermaid', y:1989, d:83, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/c/c0/The_Little_Mermaid_%28Official_1989_Film_Poster%29.png',
+   s:"Ariel, fille du roi Triton, rêve du monde des humains. Pour rejoindre le prince Éric, elle conclut un pacte dangereux avec la sorcière Ursula : sa voix contre des jambes."},
+  {id:'belle-bete', t:'La Belle et la Bête', o:'Beauty and the Beast', y:1991, d:84, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/5/5e/Beauty_and_the_Beast_%281991_film%29_poster.jpg',
+   s:"Pour sauver son père, Belle prend sa place, prisonnière d'une Bête dans un château enchanté où les objets parlent. Et si l'amour pouvait briser le sortilège avant que la rose ne fane ?"},
+  {id:'aladdin', t:'Aladdin', o:'Aladdin', y:1992, d:90, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/b/bd/Aladdin_%281992_Disney_film%29_poster.jpg',
+   s:"Un jeune voleur d'Agrabah trouve une lampe magique… et un Génie déjanté qui lui accorde trois vœux. De quoi séduire la princesse Jasmine et déjouer le perfide Jafar.",
+   park:"Le Passage Enchanté d'Aladdin, dans Adventureland."},
+  {id:'roi-lion', t:'Le Roi lion', o:'The Lion King', y:1994, d:88, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg',
+   s:"Le lionceau Simba est chassé de la Terre des Lions par son oncle Scar. Avec Timon et Pumbaa, il vit « Hakuna Matata »… jusqu'au jour où il doit reprendre sa place dans le cycle de la vie.",
+   park:"Le spectacle musical du Roi Lion, avec acrobates et chanteurs."},
+  {id:'pocahontas', t:'Pocahontas', o:'Pocahontas', y:1995, d:81, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/5/57/Pocahontasposter.jpg',
+   s:"En Virginie, au XVIIᵉ siècle, la fille d'un chef amérindien rencontre le colon John Smith. Entre deux mondes prêts à s'affronter, elle choisit d'écouter les couleurs du vent."},
+  {id:'toy-story', t:'Toy Story', o:'Toy Story', y:1995, d:81, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg',
+   s:"Woody, le cow-boy préféré d'Andy, voit débarquer Buzz l'Éclair, un ranger de l'espace persuadé d'être un vrai héros. Rivaux, ils vont devoir s'unir pour rentrer à la maison. Le premier film entièrement en images de synthèse !",
+   park:"Toy Story Playland : RC Racer, Slinky Dog et Toy Soldiers Parachute Drop."},
+  {id:'mulan', t:'Mulan', o:'Mulan', y:1998, d:88, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/a/a3/Movie_poster_mulan.JPG',
+   s:"Pour éviter à son vieux père de partir à la guerre, Mulan se déguise en homme et s'engage dans l'armée impériale, accompagnée du petit dragon Mushu."},
+  {id:'tarzan', t:'Tarzan', o:'Tarzan', y:1999, d:88, era:'ren',
+   img:'https://upload.wikimedia.org/wikipedia/en/4/4f/Tarzan_%281999_film%29_-_theatrical_poster.jpg',
+   s:"Bébé naufragé recueilli par une famille de gorilles, Tarzan grandit dans la jungle. L'arrivée de Jane et d'une expédition humaine va bouleverser son monde."},
+  {id:'monstres-cie', t:'Monstres & Cie', o:'Monsters, Inc.', y:2001, d:92, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/6/63/Monsters_Inc.JPG',
+   s:"À Monstropolis, l'énergie vient des cris d'enfants. Quand une fillette, Bouh, débarque dans l'usine, Sulli et Bob se retrouvent dans une sacrée panique !"},
+  {id:'lilo-stitch', t:'Lilo & Stitch', o:'Lilo & Stitch', y:2002, d:85, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/c/c6/LiloandStitchmovieposter.jpg',
+   s:"À Hawaï, la petite Lilo adopte un « chien » très bizarre… qui est en réalité l'expérience 626, une créature extraterrestre destructrice. Ohana, ça veut dire famille !"},
+  {id:'nemo', t:'Le Monde de Nemo', o:'Finding Nemo', y:2003, d:100, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg',
+   s:"Marin, poisson-clown surprotecteur, traverse tout l'océan pour retrouver son fils Nemo, capturé par un plongeur. Avec Dory et sa mémoire de poisson rouge, rien n'est simple !",
+   park:"Crush's Coaster — des montagnes russes qui tournent sur elles-mêmes."},
+  {id:'ratatouille', t:'Ratatouille', o:'Ratatouille', y:2007, d:111, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/5/50/RatatouillePoster.jpg',
+   s:"Rémy, un rat au palais exceptionnel, rêve de devenir chef dans un grand restaurant parisien. Caché sous la toque du maladroit Linguini, il va révolutionner la cuisine.",
+   park:"Ratatouille : L'Aventure Totalement Toquée de Rémy — on est réduit à la taille d'un rat !"},
+  {id:'raiponce', t:'Raiponce', o:'Tangled', y:2010, d:100, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/a/a8/Tangled_poster.jpg',
+   s:"Enfermée dans une tour par la manipulatrice Mère Gothel, Raiponce et sa chevelure magique s'échappent avec Flynn Rider, un voleur charmeur, pour voir enfin les lanternes flottantes.",
+   park:"Raiponce Tangled Spin — des barques qui tournoient sous les lanternes."},
+  {id:'reine-neiges', t:'La Reine des neiges', o:'Frozen', y:2013, d:102, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg',
+   s:"Incapable de maîtriser ses pouvoirs glacés, Elsa plonge le royaume d'Arendelle dans un hiver éternel. Sa sœur Anna part à sa recherche avec Kristoff, Sven et le bonhomme de neige Olaf.",
+   park:"World of Frozen : le royaume d'Arendelle, dans le parc Disney Adventure World."},
+  {id:'zootopie', t:'Zootopie', o:'Zootopia', y:2016, d:108, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/9/96/Zootopia_%28movie_poster%29.jpg',
+   s:"Judy Hopps, première lapine policière de Zootopie, fait équipe malgré elle avec Nick Wilde, un renard arnaqueur, pour résoudre une mystérieuse affaire de disparitions."},
+  {id:'vaiana', t:'Vaiana', o:'Moana', y:2016, d:107, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg',
+   s:"Choisie par l'océan, Vaiana prend la mer pour sauver son île. Elle doit convaincre le demi-dieu Maui de rendre le cœur de Te Fiti… Une aventure polynésienne pleine de chansons."},
+  {id:'coco', t:'Coco', o:'Coco', y:2017, d:105, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg',
+   s:"Miguel rêve de musique, interdite dans sa famille. Le jour des Morts, il se retrouve au Pays des morts, coloré et magique, et part à la découverte de l'histoire de ses ancêtres."},
+  {id:'encanto', t:'Encanto', o:'Encanto', y:2021, d:102, era:'mod',
+   img:'https://upload.wikimedia.org/wikipedia/en/8/83/Encanto_poster.jpg',
+   s:"Dans une maison magique en Colombie, chaque membre de la famille Madrigal a reçu un don… sauf Mirabel. Pourtant, c'est peut-être elle qui sauvera la magie de la Casita."}
+];
+
+const ERAS = {or:"L'âge d'or", ren:'La Renaissance', mod:'Les modernes'};
+const STORE = 'acad2_disney';
+let state = load();
+let filter = 'all';
+let current = null;
+
+function load(){
+  try { const d = JSON.parse(localStorage.getItem(STORE) || 'null'); if (d && d.list && d.seen) return d; } catch {}
+  return {list:[], seen:[]};
+}
+function save(){ try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} }
+const isListed = id => state.list.includes(id);
+const isSeen   = id => state.seen.includes(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ── Ciel ── */
+(function sky(){
+  const sky = document.getElementById('sky');
+  for (let i = 0; i < 90; i++) {
+    const s = document.createElement('div'); s.className = 'star';
+    const z = Math.random() * 2.2 + .6;
+    s.style.cssText = `width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;--d:${2+Math.random()*4}s;--dl:${-Math.random()*5}s`;
+    sky.appendChild(s);
+  }
+})();
+
+/* ── Rendu ── */
+function counts(){
+  return {
+    all: FILMS.length,
+    list: state.list.length,
+    seen: state.seen.length,
+    park: FILMS.filter(f => f.park).length,
+    or: FILMS.filter(f => f.era==='or').length,
+    ren: FILMS.filter(f => f.era==='ren').length,
+    mod: FILMS.filter(f => f.era==='mod').length,
+  };
+}
+function renderFilters(){
+  const c = counts();
+  const defs = [
+    ['all','Tous'], ['list','✨ Notre liste'], ['seen','✓ Déjà vus'], ['park','🏰 Au parc'],
+    ['or',ERAS.or], ['ren',ERAS.ren], ['mod',ERAS.mod]
+  ];
+  document.getElementById('filters').innerHTML = defs.map(([k,l]) =>
+    `<button class="chip ${filter===k?'on':''}" data-f="${k}">${l}<span class="n">${c[k]}</span></button>`).join('');
+}
+function visible(){
+  return FILMS.filter(f =>
+    filter==='all'  ? true :
+    filter==='list' ? isListed(f.id) :
+    filter==='seen' ? isSeen(f.id) :
+    filter==='park' ? !!f.park : f.era===filter);
+}
+function renderGrid(){
+  const list = visible();
+  const g = document.getElementById('grid');
+  if (!list.length) {
+    g.innerHTML = `<div class="empty"><i class="fa-solid fa-star"></i>${
+      filter==='list' ? "Aucun film dans votre liste pour l'instant.<br>Touchez une affiche pour l'ajouter !" :
+      filter==='seen' ? "Aucun film vu pour l'instant… la magie vous attend !" : 'Rien ici.'}</div>`;
+    return;
+  }
+  g.innerHTML = list.map((f,i) => {
+    const L = isListed(f.id), S = isSeen(f.id);
+    return `<article class="card ${L?'listed':''} ${S?'seen':''}" data-id="${f.id}" style="--i:${i*35}ms">
+      <div class="poster">
+        <div class="fallback">${esc(f.t)}</div>
+        <img src="${f.img}" alt="Affiche : ${esc(f.t)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">
+        <div class="shade"></div>
+      </div>
+      <div class="badges">
+        ${f.park ? '<span class="badge b-park">🏰 Au parc</span>' : '<span></span>'}
+        ${S ? '<span class="badge b-seen">✓ Vu</span>' : L ? '<span class="badge b-list">✨ À voir</span>' : ''}
+      </div>
+      <div class="meta"><h3>${esc(f.t)}</h3><small>${f.y} · ${fmtD(f.d)}</small></div>
+    </article>`;
+  }).join('');
+}
+function renderStats(){
+  const seen = state.seen.length;
+  document.getElementById('st-list').textContent = state.list.filter(id => !isSeen(id)).length;
+  document.getElementById('st-seen').textContent = seen;
+  document.getElementById('st-left').textContent = FILMS.length - seen;
+  document.getElementById('prog').style.width = (seen / FILMS.length * 100) + '%';
+}
+function render(){ renderFilters(); renderGrid(); renderStats(); }
+const fmtD = m => `${Math.floor(m/60)}h${String(m%60).padStart(2,'0')}`;
+
+/* ── Fiche ── */
+function openSheet(id){
+  const f = FILMS.find(x => x.id === id); if (!f) return;
+  current = id;
+  const L = isListed(id), S = isSeen(id);
+  document.getElementById('sheet').innerHTML = `
+    <div class="grab"></div>
+    <button class="iconbtn close" data-close><i class="fa-solid fa-xmark"></i></button>
+    <div class="sheet-top">
+      <img src="${f.img}" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">
+      <div>
+        <h2>${esc(f.t)}</h2>
+        ${f.o !== f.t ? `<div class="orig">${esc(f.o)}</div>` : ''}
+        <div class="pills">
+          <span class="pill">📅 ${f.y}</span><span class="pill">⏱ ${fmtD(f.d)}</span><span class="pill">${ERAS[f.era]}</span>
+        </div>
+      </div>
+    </div>
+    <p class="syn">${esc(f.s)}</p>
+    ${f.park ? `<div class="park">🏰 <b>À retrouver au parc :</b> ${esc(f.park)}</div>` : ''}
+    <div class="actions">
+      <button class="act list ${L?'on':''}" data-act="list">${L ? '<i class="fa-solid fa-check"></i> Dans notre liste' : '<i class="fa-solid fa-wand-magic-sparkles"></i> On va le voir !'}</button>
+      <button class="act seen ${S?'on':''}" data-act="seen">${S ? '<i class="fa-solid fa-check-double"></i> Vu !' : '<i class="fa-regular fa-eye"></i> Déjà vu'}</button>
+    </div>`;
+  document.getElementById('sheet').classList.add('open');
+  document.getElementById('backdrop').classList.add('open');
+}
+function closeSheet(){
+  current = null;
+  document.getElementById('sheet').classList.remove('open');
+  document.getElementById('backdrop').classList.remove('open');
+}
+function toggle(arr, id){ const i = arr.indexOf(id); i >= 0 ? arr.splice(i,1) : arr.push(id); return i < 0; }
+
+/* ── Effets ── */
+function sparkle(x, y, n = 14){
+  const icons = ['✨','⭐','💫','✦'];
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('div'); s.className = 'spark';
+    s.textContent = icons[i % icons.length];
+    const a = Math.random() * Math.PI * 2, r = 50 + Math.random() * 70;
+    s.style.cssText = `left:${x-8}px;top:${y-8}px;--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r}px`;
+    document.body.appendChild(s); setTimeout(() => s.remove(), 950);
+  }
+}
+let toastT;
+function toast(msg){
+  const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+/* ── Événements ── */
+document.getElementById('filters').addEventListener('click', e => {
+  const b = e.target.closest('[data-f]'); if (!b) return;
+  filter = b.dataset.f; render();
+});
+document.getElementById('grid').addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (c) openSheet(c.dataset.id);
+});
+document.getElementById('backdrop').addEventListener('click', closeSheet);
+document.getElementById('sheet').addEventListener('click', e => {
+  if (e.target.closest('[data-close]')) return closeSheet();
+  const b = e.target.closest('[data-act]'); if (!b || !current) return;
+  const f = FILMS.find(x => x.id === current);
+  const r = b.getBoundingClientRect();
+  if (b.dataset.act === 'list') {
+    const added = toggle(state.list, current);
+    if (added) { sparkle(r.left + r.width/2, r.top + r.height/2); toast(`✨ ${f.t} ajouté à votre liste`); }
+  } else {
+    const added = toggle(state.seen, current);
+    if (added) { sparkle(r.left + r.width/2, r.top + r.height/2, 20); toast(`🎬 ${f.t} : vu !`); }
+  }
+  save(); render(); openSheet(current);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+
+document.getElementById('draw-btn').addEventListener('click', e => {
+  // Priorité : films de la liste pas encore vus, sinon tous les non vus
+  let pool = FILMS.filter(f => isListed(f.id) && !isSeen(f.id));
+  if (!pool.length) pool = FILMS.filter(f => !isSeen(f.id));
+  if (!pool.length) return toast('🎉 Vous avez tout vu ! Bravo !');
+  const f = pool[Math.floor(Math.random() * pool.length)];
+  sparkle(e.clientX || innerWidth/2, e.clientY || 200, 22);
+  setTimeout(() => openSheet(f.id), 250);
+});
+document.getElementById('reset-btn').addEventListener('click', () => {
+  if (!confirm('Effacer votre liste et les films vus ?')) return;
+  state = {list:[], seen:[]}; save(); render(); toast('Liste remise à zéro');
+});
+
+render();
+</script>
+</body>
+</html>

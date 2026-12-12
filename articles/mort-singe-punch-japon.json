@@ -1,0 +1,93 @@
+{
+  "id": "mort-singe-punch-japon",
+  "title": "Punch, le petit singe star d'Internet, est mort au Japon",
+  "date": "2026-12-12",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_9.png",
+    "alt": "Punch, le bébé macaque du zoo d'Ichikawa, serré contre sa peluche d'orang-outan"
+  },
+  "vocabulary": [
+    { "fr": "abandonner", "es": "abandonar" },
+    { "fr": "un soigneur", "es": "un cuidador (de animales)" },
+    { "fr": "une peluche", "es": "un peluche" },
+    { "fr": "nourrir au biberon", "es": "alimentar con biberón" },
+    { "fr": "faire le tour des réseaux sociaux", "es": "volverse viral en las redes sociales" },
+    { "fr": "se faire accepter", "es": "hacerse aceptar, ser aceptado" },
+    { "fr": "un parc animalier", "es": "un parque de animales, un zoológico" },
+    { "fr": "déposer des fleurs", "es": "dejar flores" }
+  ],
+  "article": "Punch, le bébé macaque qui a ému le monde entier, est mort le 11 décembre au zoo d'Ichikawa, près de Tokyo. Il avait seize mois. Deux jours plus tôt, il ne mangeait plus et semblait très fatigué. Les vétérinaires ont découvert une infection intestinale causée par un parasite. Malgré les soins, son cœur s'est arrêté à l'hôpital du zoo.\n\nPunch est né en juillet 2025. Sa mère l'a abandonné dès sa naissance, sans doute à cause de la chaleur et du stress. Les soigneurs l'ont donc nourri au biberon. Ils lui ont aussi donné une peluche d'orang-outan vendue par IKEA. Le petit singe ne la quittait jamais : elle remplaçait sa maman.\n\nEn février 2026, une vidéo de Punch avec sa peluche a fait le tour des réseaux sociaux. Le public a suivi ses efforts pour se faire accepter par les autres singes. Les visiteurs sont arrivés en masse et la peluche s'est vendue partout dans le monde. Cependant, l'association PETA a critiqué le zoo. Selon elle, Punch montrait des signes de stress et de solitude.\n\nAujourd'hui, des milliers d'internautes pleurent un animal qu'ils n'ont jamais rencontré. Le zoo va installer un espace où les visiteurs pourront déposer des fleurs. Pourtant, cette émotion pose une question. Faut-il transformer un animal de zoo en star d'Internet ? Et les zoos doivent-ils protéger leurs animaux des caméras du public ?",
+  "dictation": {
+    "form": "Annonce (offre d'emploi)",
+    "focus": "futur simple et impératif (je serai, nous enverrons, n'oubliez pas, envoyez-moi)",
+    "text": "Notre parc animalier recrute un soigneur pour la nouvelle maison des singes. Vous préparerez les repas des animaux et vous nettoierez les espaces chaque jour. Vous surveillerez aussi les bébés qui grandissent sans leur mère. Le poste commencera en janvier, du mardi au samedi. Nous cherchons une personne calme, patiente et attentive. Envoyez votre lettre de motivation avant la fin du mois. N'oubliez pas d'indiquer vos disponibilités et appelez-nous pour toute question.",
+    "units": [
+      "Notre parc animalier recrute un soigneur",
+      "pour la nouvelle maison des singes.",
+      "Vous préparerez les repas des animaux",
+      "et vous nettoierez les espaces chaque jour.",
+      "Vous surveillerez aussi les bébés",
+      "qui grandissent sans leur mère.",
+      "Le poste commencera en janvier, du mardi au samedi.",
+      "Nous cherchons une personne calme, patiente et attentive.",
+      "Envoyez votre lettre de motivation avant la fin du mois.",
+      "N'oubliez pas d'indiquer vos disponibilités",
+      "et appelez-nous pour toute question."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "L'histoire de Punch",
+      "prompt": "Peux-tu me raconter avec tes mots l'histoire de Punch, de sa naissance jusqu'à sa mort ?",
+      "relances": [
+        "Pourquoi sa mère l'a-t-elle abandonné, selon l'article ?",
+        "Quel rôle la peluche a-t-elle joué dans sa vie ?",
+        "Comment Punch est-il devenu célèbre dans le monde entier ?",
+        "Que reproche l'association PETA au zoo ?"
+      ]
+    },
+    {
+      "title": "Les animaux stars d'Internet",
+      "prompt": "Que penses-tu des zoos qui transforment leurs animaux en stars des réseaux sociaux ?",
+      "relances": [
+        "Qui gagne le plus avec ces vidéos : le zoo, le public ou l'animal ?",
+        "Comment expliques-tu qu'on pleure un singe qu'on n'a jamais vu ?",
+        "Quelles règles imposerais-tu aux visiteurs qui filment les animaux ?",
+        "À ton avis, à quoi sert un zoo aujourd'hui ?"
+      ]
+    },
+    {
+      "title": "Mes animaux et moi",
+      "prompt": "Raconte-moi un animal qui a compté dans ta vie, chez toi ou dans ta famille.",
+      "relances": [
+        "Comment s'appelait-il et à quoi ressemblait-il ?",
+        "Quel souvenir précis gardes-tu de lui ?",
+        "Quelles vidéos d'animaux regardes-tu sur TikTok, et pourquoi ?",
+        "Quelle place ont les animaux dans les familles dominicaines ?"
+      ]
+    },
+    {
+      "title": "Les animaux à Strasbourg",
+      "prompt": "Comment imagines-tu ta relation avec les animaux et la nature une fois installée à Strasbourg ?",
+      "relances": [
+        "Quel animal aimerais-tu adopter dans ton appartement, et pourquoi ?",
+        "Quelles différences imagines-tu entre la France et Saint-Domingue sur ce sujet ?",
+        "Quel parc ou quel zoo aimerais-tu visiter en Alsace ?",
+        "Comment ton diplôme de mercadeo pourrait-il servir à un parc animalier ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "ZooFermezTout_75",
+      "comment": "Pardon mais tout le monde pleure maintenant alors que ce pauvre singe a passé sa courte vie derrière une vitre, filmé par des milliers de téléphones !!! Le zoo a rempli ses caisses avec les visiteurs et les peluches. Punch, lui, il n'a rien gagné. FERMEZ ces zoos.",
+      "likes": 487
+    },
+    {
+      "username": "MamieDjungelskog",
+      "comment": "J'ai acheté l'orang-outan IKEA en février pour mon petit-fils, sans savoir pourquoi il était en rupture partout. Ce matin il m'a demandé si sa peluche était triste aussi. Je lui ai dit qu'elle était fière d'avoir été une bonne maman 🧡",
+      "likes": 63
+    }
+  ]
+}

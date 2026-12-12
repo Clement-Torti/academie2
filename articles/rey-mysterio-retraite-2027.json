@@ -1,0 +1,92 @@
+{
+  "id": "rey-mysterio-retraite-2027",
+  "title": "Rey Mysterio annonce sa retraite : dernier combat à Mexico en 2027",
+  "date": "2026-12-12",
+  "category": "Sport",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rey_Mysterio_2010.jpg",
+    "alt": "Le catcheur mexicain Rey Mysterio avec son masque, en 2010"
+  },
+  "vocabulary": [
+    { "fr": "annoncer sa retraite", "es": "anunciar su retiro" },
+    { "fr": "un lutteur", "es": "un luchador" },
+    { "fr": "disputer un combat", "es": "disputar una pelea" },
+    { "fr": "un adversaire", "es": "un rival, un adversario" },
+    { "fr": "une tournée d'adieu", "es": "una gira de despedida" },
+    { "fr": "remporter un titre", "es": "ganar un título" },
+    { "fr": "truqué", "es": "amañado, arreglado" }
+  ],
+  "article": "Le lutteur mexicain Rey Mysterio a annoncé sa retraite à la fin du mois de novembre. À 51 ans, la star du catch disputera son dernier combat le 12 juin 2027. Ce match aura lieu à Mexico, dans l'ancien stade Aztèque, qui s'appelle aujourd'hui Estadio Banorte. L'annonce est arrivée juste après une victoire de l'équipe du Mexique contre l'équipe des États-Unis, à Houston.\n\nRey Mysterio est une légende de la lucha libre, le catch mexicain. Il est monté sur un ring pour la première fois à 14 ans, en 1989. Son oncle, qui portait déjà le nom de Rey Misterio, l'a formé. Petit mais très rapide, il a rendu célèbres les sauts spectaculaires et le masque coloré. Avec la WWE, la grande fédération américaine, il a remporté plusieurs titres de champion du monde.\n\nAvant le grand adieu, une tournée d'adieu commencera en janvier. Les fans pourront ainsi le voir une dernière fois dans plusieurs villes. Le 26 décembre, il combattra déjà au Madison Square Garden de New York. En revanche, personne ne connaît encore son dernier adversaire. Beaucoup de fans imaginent un combat contre son fils Dominik, qui est aussi catcheur.\n\nCe départ relance un vieux débat. Pour certains, le catch est un spectacle truqué, où le vainqueur est connu à l'avance. Pour d'autres, c'est un vrai sport, car les sauts et les chutes abîment le corps. Rey Mysterio a d'ailleurs subi de nombreuses blessures pendant sa carrière. Alors, le catch est-il un sport ou un théâtre ?",
+  "dictation": {
+    "form": "Consignes : affiche d'un club de sport de quartier",
+    "focus": "conditionnel présent de politesse ou d'hypothèse, et la différence entre futur et conditionnel",
+    "text": "Depuis l'annonce de la retraite du célèbre lutteur, beaucoup d'enfants veulent essayer la lutte. Nous serions heureux de les accueillir au club. Les parents qui voudraient inscrire leur enfant doivent remplir une fiche à l'accueil. Il faut que chaque enfant apporte un certificat médical avant la première séance. N'essayez jamais les sauts des champions à la maison, ce serait trop dangereux. Si vous avez une question, nous pourrions vous recevoir le mardi soir.",
+    "units": [
+      "Depuis l'annonce de la retraite du célèbre lutteur,",
+      "beaucoup d'enfants veulent essayer la lutte.",
+      "Nous serions heureux de les accueillir au club.",
+      "Les parents qui voudraient inscrire leur enfant",
+      "doivent remplir une fiche à l'accueil.",
+      "Il faut que chaque enfant apporte",
+      "un certificat médical avant la première séance.",
+      "N'essayez jamais les sauts des champions",
+      "à la maison, ce serait trop dangereux.",
+      "Si vous avez une question,",
+      "nous pourrions vous recevoir le mardi soir."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Le départ d'une légende",
+      "prompt": "Comment raconterais-tu à une amie la carrière de Rey Mysterio et l'annonce de sa retraite ?",
+      "relances": [
+        "Qu'est-ce qui rend ce lutteur différent des autres ?",
+        "Pourquoi a-t-il choisi Mexico pour son dernier combat, à ton avis ?",
+        "Que va-t-il se passer pendant les mois avant ce dernier match ?",
+        "Quel adversaire choisirais-tu pour son dernier combat, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Sport ou spectacle",
+      "prompt": "Selon toi, qu'est-ce qui fait du catch un sport, un spectacle, ou un peu des deux ?",
+      "relances": [
+        "Que réponds-tu aux gens qui disent que tout est truqué ?",
+        "Quel autre sport ressemble aussi à un spectacle, d'après toi ?",
+        "Pourquoi le public aime-t-il autant les histoires entre lutteurs ?",
+        "Comment expliquer qu'un sportif continue encore à cinquante ans ?"
+      ]
+    },
+    {
+      "title": "Les héros de ton enfance",
+      "prompt": "Quels souvenirs gardes-tu du catch ou des émissions sportives que tu regardais à Saint-Domingue ?",
+      "relances": [
+        "Que représente Jack Veneno pour les Dominicains de ta famille ?",
+        "Quel sportif admirais-tu quand tu étais enfant, et pourquoi ?",
+        "Comment ta famille regardait-elle les grands événements sportifs ?",
+        "Quelle star a annoncé un départ qui t'a vraiment marquée ?"
+      ]
+    },
+    {
+      "title": "Le sport à Strasbourg",
+      "prompt": "Quel sport aimerais-tu pratiquer ou regarder quand tu seras installée à Strasbourg ?",
+      "relances": [
+        "Comment ferais-tu pour trouver un club près de chez toi ?",
+        "En quoi un club de sport aide-t-il à se faire des amis ?",
+        "Quelles différences imagines-tu entre le sport en France et chez toi ?",
+        "Quel sport dominicain aimerais-tu faire découvrir à tes futurs collègues ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "CatchOuPasCatch_75",
+      "comment": "Une \"tournée d'adieu\" de SIX MOIS, sérieusement ?? C'est surtout une tournée pour vendre des billets et des masques à 40 balles !!! S'il voulait vraiment partir, il partirait demain. Le catch, c'est du business et du théâtre, rien d'autre. Arrêtez de nous prendre pour des pigeons.",
+      "likes": 312
+    },
+    {
+      "username": "Masque_En_Chaussette",
+      "comment": "J'avais 9 ans quand il a gagné à WrestleMania en 2006. Le lendemain, j'ai sauté du canapé avec un masque fabriqué dans une chaussette de mon père... deux points de suture au menton 😅 Ma mère lui en veut encore. Merci pour tout, Rey !",
+      "likes": 47
+    }
+  ]
+}

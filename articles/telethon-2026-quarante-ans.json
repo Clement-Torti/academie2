@@ -1,0 +1,116 @@
+{
+  "id": "telethon-2026-quarante-ans",
+  "title": "Téléthon 2026 : 83,8 millions d'euros promis pour les 40 ans",
+  "date": "2026-12-12",
+  "category": "Santé",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noyal-sur-Vilaine_Téléthon_2007_vélo.jpg",
+    "alt": "Un grand vélo décoré de ballons pour une animation du Téléthon à Noyal-sur-Vilaine"
+  },
+  "vocabulary": [
+    {
+      "fr": "une promesse de don",
+      "es": "una promesa de donación"
+    },
+    {
+      "fr": "un bénévole",
+      "es": "un voluntario"
+    },
+    {
+      "fr": "le parrain (d'un événement)",
+      "es": "el padrino, el embajador (de un evento)"
+    },
+    {
+      "fr": "une maladie rare",
+      "es": "una enfermedad rara"
+    },
+    {
+      "fr": "tenir sa promesse",
+      "es": "cumplir su promesa"
+    },
+    {
+      "fr": "financer",
+      "es": "financiar"
+    },
+    {
+      "fr": "la générosité",
+      "es": "la generosidad"
+    },
+    {
+      "fr": "faire le bilan",
+      "es": "hacer el balance"
+    }
+  ],
+  "article": "Le quarantième Téléthon a eu lieu les 4 et 5 décembre 2026 sur France 2 et France 3. Pendant trente heures de direct, le chanteur Patrick Fiori a joué le rôle de parrain. À la fin de la nuit, le compteur affichait 83,8 millions d'euros de promesses de dons. C'est un peu plus qu'en 2025, malgré un contexte économique difficile.\n\nLe premier Téléthon français date de 1987. Des parents d'enfants malades l'ont lancé avec l'AFM, l'Association française contre les myopathies. Ces maladies génétiques rares détruisent peu à peu les muscles. À l'époque, presque aucun laboratoire ne travaillait sur elles. Grâce aux dons, les chercheurs ont pu développer des thérapies géniques. Aujourd'hui, plusieurs maladies rares, autrefois sans espoir, ont enfin un traitement.\n\nLe Téléthon ne se passe pas seulement à la télévision. Dans toute la France, des milliers de bénévoles organisent des courses, des repas ou des ventes de crêpes. Pourtant, certaines promesses ne sont jamais tenues. Il faut donc attendre plusieurs semaines pour connaître la somme vraiment reçue. En 2025, elle avait finalement dépassé les 100 millions d'euros.\n\nCertains critiquent cependant ce modèle. Selon eux, c'est à l'État de financer la recherche médicale, pas à la générosité du public. D'autres trouvent gênant de montrer des enfants malades pour toucher les téléspectateurs. La solidarité doit-elle vraiment passer par un grand spectacle à la télévision ?",
+  "dictation": {
+    "form": "Compte rendu de réunion (association de quartier)",
+    "focus": "homophones ce/se, ces/ses, c'est/s'est, on/ont, son/sont, leur/leurs",
+    "text": "Les membres de l'association ont fixé le programme du Téléthon dans notre quartier. C'est la boulangère qui s'est proposée pour vendre ses crêpes. Ses deux fils sont responsables des boissons et de la caisse. On a aussi parlé de la course des enfants. Les parents ont promis leur aide pour l'accueil. Pour ce projet, la mairie nous prête ses tables et ses chaises. Nous ferons le bilan des dons à la prochaine réunion.",
+    "units": [
+      "Les membres de l'association ont fixé le programme",
+      "du Téléthon dans notre quartier.",
+      "C'est la boulangère qui s'est proposée pour vendre ses crêpes.",
+      "Ses deux fils sont responsables",
+      "des boissons et de la caisse.",
+      "On a aussi parlé de la course des enfants.",
+      "Les parents ont promis leur aide pour l'accueil.",
+      "Pour ce projet, la mairie nous prête",
+      "ses tables et ses chaises.",
+      "Nous ferons le bilan des dons à la prochaine réunion."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconter le Téléthon",
+      "prompt": "Peux-tu m'expliquer avec tes mots ce qu'est le Téléthon et à quoi sert l'argent ?",
+      "relances": [
+        "Qui a créé le Téléthon, et pourquoi à ton avis ?",
+        "Quelle est la différence entre une promesse de don et un don ?",
+        "Comment les villages participent-ils au Téléthon, concrètement ?",
+        "Quel chiffre de l'article t'a le plus surprise, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "L'État ou les citoyens ?",
+      "prompt": "À ton avis, qui devrait financer la recherche sur les maladies rares : l'État ou le public ?",
+      "relances": [
+        "Quels sont les avantages d'un grand événement télévisé comme celui-ci ?",
+        "Que réponds-tu aux gens qui trouvent gênant de montrer des enfants malades ?",
+        "Comment choisirais-tu une association si tu voulais faire un don ?",
+        "Que se passerait-il si le Téléthon disparaissait demain, selon toi ?"
+      ]
+    },
+    {
+      "title": "Mes souvenirs de solidarité",
+      "prompt": "Raconte-moi une action de solidarité à laquelle tu as participé ou que tu as vue de près.",
+      "relances": [
+        "Qui l'avait organisée, et comment as-tu aidé ?",
+        "Qu'est-ce qui t'a donné envie d'y participer ?",
+        "Quel moment de cette journée te reste en mémoire ?",
+        "Comment les gens autour de toi ont-ils réagi ?"
+      ]
+    },
+    {
+      "title": "Bénévole à Strasbourg",
+      "prompt": "Comment imagines-tu ta vie associative à Strasbourg, et quel rôle aimerais-tu y jouer ?",
+      "relances": [
+        "Comment tes compétences en mercadeo pourraient-elles aider une association ?",
+        "Quelles grandes collectes existent en République dominicaine ?",
+        "En quoi le bénévolat peut-il t'aider à trouver du travail en France ?",
+        "Quel événement solidaire aimerais-tu organiser avec tes futurs voisins ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "ContribuableEnColere67",
+      "comment": "83 millions en promesses et des milliers de bénévoles qui vendent des crêpes dans le froid... pendant que l'État se lave les mains !!! La recherche médicale, c'est SON travail, pas celui de mamie qui donne 10 euros au 3637. Ce spectacle larmoyant m'énerve chaque année.",
+      "likes": 412
+    },
+    {
+      "username": "LaCrepiereDuMorbihan",
+      "comment": "Ça fait 22 ans que je tiens le stand crêpes du Téléthon dans ma commune. Cette année, on a fait 600 crêpes et j'ai encore mal au poignet 😅 Mais le petit Lucas, qui ne marchait pas il y a dix ans, est venu courir avec nous. Ça vaut toutes les critiques.",
+      "likes": 87
+    }
+  ]
+}

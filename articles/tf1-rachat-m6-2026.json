@@ -1,0 +1,116 @@
+{
+  "id": "tf1-rachat-m6-2026",
+  "title": "TF1 veut racheter M6 : la télévision française se réorganise",
+  "date": "2026-12-12",
+  "category": "Économie",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ImmeubleTF1-Boulogne.jpg",
+    "alt": "Le siège du groupe TF1 à Boulogne-Billancourt, près de Paris"
+  },
+  "vocabulary": [
+    {
+      "fr": "racheter une entreprise",
+      "es": "comprar una empresa, adquirirla"
+    },
+    {
+      "fr": "un concurrent",
+      "es": "un competidor"
+    },
+    {
+      "fr": "une fusion",
+      "es": "una fusión"
+    },
+    {
+      "fr": "unir ses forces",
+      "es": "unir fuerzas"
+    },
+    {
+      "fr": "les revenus publicitaires",
+      "es": "los ingresos por publicidad"
+    },
+    {
+      "fr": "un téléspectateur",
+      "es": "un televidente, un espectador"
+    },
+    {
+      "fr": "rentable",
+      "es": "rentable"
+    },
+    {
+      "fr": "trancher",
+      "es": "decidir, zanjar"
+    }
+  ],
+  "article": "Le groupe TF1 veut racheter M6, son principal concurrent. Le 9 décembre, Bouygues, TF1 et RTL Group ont signé un accord pour ouvrir des négociations exclusives. L'opération valorise M6 à 1,9 milliard d'euros. RTL Group possède aujourd'hui presque la moitié de M6. Après la vente, il détiendrait environ 15 % de TF1.\n\nCe n'est pas la première tentative. En 2022, les deux groupes ont déjà essayé de fusionner. Mais l'Autorité de la concurrence exigeait la vente de TF1 ou de M6. Selon elle, le nouveau groupe allait contrôler une trop grande part de la publicité à la télévision. Les deux groupes ont donc abandonné le projet.\n\nDepuis, le paysage a beaucoup changé. Les Français regardent de plus en plus Netflix, Disney+ ou YouTube. Les chaînes traditionnelles perdent des téléspectateurs et des revenus publicitaires. C'est pourquoi TF1 et M6 veulent unir leurs forces face aux plateformes américaines. Ils espèrent économiser 300 millions d'euros par an. Ils veulent aussi créer une seule application de streaming gratuite.\n\nCependant, rien n'est encore fait. La loi limite à sept le nombre de chaînes gratuites pour un même groupe. W9, Gulli, 6ter et Paris Première pourraient donc être vendues ou disparaître de la TNT. L'Arcom, le régulateur de l'audiovisuel, devra trancher. Pour les téléspectateurs, rien ne changera avant la fin de 2028. Une question reste ouverte : un géant unique de la télévision privée, est-ce une bonne nouvelle pour le public ?",
+  "dictation": {
+    "form": "compte rendu de réunion",
+    "focus": "homophones ce/se, ces/ses, c'est/s'est, on/ont, son/sont, leur/leurs",
+    "text": "Nous avons tenu la réunion du service marketing. Notre directrice a présenté le projet de fusion des deux grandes chaînes privées. Selon elle, c'est un vrai changement pour nos clients. Ces chaînes vont vendre leurs espaces publicitaires ensemble, donc les prix peuvent monter. Plusieurs collègues ont posé des questions sur leurs budgets. Chaque client se demande si son annonce reste rentable à la télévision. On a donc décidé d'envoyer une note à ces clients.",
+    "units": [
+      "Nous avons tenu la réunion du service marketing.",
+      "Notre directrice a présenté le projet de fusion",
+      "des deux grandes chaînes privées.",
+      "Selon elle, c'est un vrai changement pour nos clients.",
+      "Ces chaînes vont vendre leurs espaces publicitaires ensemble,",
+      "donc les prix peuvent monter.",
+      "Plusieurs collègues ont posé des questions sur leurs budgets.",
+      "Chaque client se demande si son annonce",
+      "reste rentable à la télévision.",
+      "On a donc décidé d'envoyer une note à ces clients."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte le rachat",
+      "prompt": "Peux-tu m'expliquer avec tes mots ce que TF1 veut faire avec M6, et pourquoi maintenant ?",
+      "relances": [
+        "Pourquoi le premier projet a-t-il échoué en 2022 ?",
+        "Qu'est-ce qui a changé depuis pour les chaînes de télévision ?",
+        "Quelles chaînes risquent de disparaître, et pour quelle raison ?",
+        "Qui doit encore donner son accord avant la fin de l'opération ?"
+      ]
+    },
+    {
+      "title": "Un géant de la télé",
+      "prompt": "À ton avis, un seul grand groupe de télévision privée, c'est une bonne ou une mauvaise idée ?",
+      "relances": [
+        "Qu'est-ce que le public peut gagner ou perdre avec cette fusion ?",
+        "Comment les chaînes peuvent-elles résister à Netflix et à TikTok ?",
+        "Que penses-tu du commentaire qui parle de monopole ?",
+        "Si tu dirigeais l'Arcom, quelle décision prendrais-tu, et pourquoi ?"
+      ]
+    },
+    {
+      "title": "Ta télé, tes écrans",
+      "prompt": "Comment regardes-tu des programmes aujourd'hui, et comment ça a changé depuis ton enfance ?",
+      "relances": [
+        "Quelles émissions regardait ta famille à Saint-Domingue quand tu étais petite ?",
+        "Quelle place prennent les séries et TikTok dans ta semaine ?",
+        "Raconte une publicité télé qui t'a marquée, et explique pourquoi.",
+        "Avec ton diplôme de mercadeo, comment juges-tu la publicité à la télévision ?"
+      ]
+    },
+    {
+      "title": "La télé en France",
+      "prompt": "Comment penses-tu utiliser la télévision française à Strasbourg pour progresser en français ?",
+      "relances": [
+        "Quels types de programmes français aimerais-tu découvrir en arrivant ?",
+        "Quelles différences imagines-tu entre la télé dominicaine et la télé française ?",
+        "Comment la publicité pourrait-elle t'aider dans ta recherche d'emploi en marketing ?",
+        "Quelle émission dominicaine aimerais-tu faire découvrir à tes futurs amis français ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "TeleLibre_Pas_Bouygues",
+      "comment": "Génial, encore moins de choix pour nous !!! Un seul groupe va décider de ce qu'on regarde ET du prix de la pub. En 2022 l'Autorité avait dit NON, je ne vois pas ce qui a changé. Netflix a bon dos, franchement.",
+      "likes": 412
+    },
+    {
+      "username": "PapaDeTroisLoulous",
+      "comment": "Moi je m'en fiche de qui achète qui, mais si Gulli disparaît de la TNT, je ne sais pas comment je vais occuper mes trois enfants le mercredi matin. Quelqu'un a pensé aux parents ?? 😅",
+      "likes": 57
+    }
+  ]
+}

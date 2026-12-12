@@ -1,0 +1,112 @@
+{
+  "id": "mrbeast-colisee-rome-2026",
+  "title": "MrBeast filme ses Beast Games dans le Colisée de Rome",
+  "date": "2026-12-12",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg",
+    "alt": "Le Colisée de Rome, amphithéâtre antique en pierre, sous un ciel bleu"
+  },
+  "vocabulary": [
+    {
+      "fr": "un tournage",
+      "es": "un rodaje, una grabación"
+    },
+    {
+      "fr": "une épreuve",
+      "es": "una prueba"
+    },
+    {
+      "fr": "le patrimoine",
+      "es": "el patrimonio"
+    },
+    {
+      "fr": "donner son accord",
+      "es": "dar su aprobación"
+    },
+    {
+      "fr": "une polémique",
+      "es": "una polémica"
+    },
+    {
+      "fr": "entretenir un monument",
+      "es": "mantener un monumento"
+    },
+    {
+      "fr": "un dégât",
+      "es": "un daño, un desperfecto"
+    }
+  ],
+  "article": "Le YouTubeur américain MrBeast a choisi un décor unique pour sa nouvelle émission : le Colisée de Rome. La troisième saison de Beast Games, appelée World Champions, arrive le 16 décembre sur Prime Video. Des candidats venus de 196 pays s'affrontent pour gagner cinq millions de dollars. Une partie des épreuves a été tournée la nuit, l'été dernier, dans l'amphithéâtre vieux de presque deux mille ans.\n\nLe ministère italien de la Culture, qui gère le monument, a donné son accord. En échange, la production a versé deux millions d'euros. Cet argent doit financer un nouveau musée sur le site. Le directeur du parc archéologique assure que des contrôles stricts ont protégé les vieilles pierres. Selon lui, le tournage n'a causé aucun dégât.\n\nPourtant, la mairie de Rome est en colère. Elle affirme qu'on ne l'a jamais consultée. Pour son adjoint à la culture, ce choix est « franchement discutable ». Il demande au ministre de s'expliquer devant le Parlement. De son côté, MrBeast s'amuse de la polémique sur les réseaux sociaux : « Personne n'a joué ici depuis 1 500 ans ! » Mais pour beaucoup d'Italiens, le Colisée n'est pas un plateau de jeu télévisé.\n\nCe débat dépasse l'Italie. Les grands monuments coûtent très cher à entretenir, alors que les stars d'Internet ont des budgets énormes. Faut-il leur louer le patrimoine pour mieux le protéger ? Ou risque-t-on de transformer l'histoire en simple décor publicitaire ?",
+  "dictation": {
+    "form": "Annonce : offre d'emploi, logement, recherche de bénévoles, invitation à un événement",
+    "focus": "terminaisons -é / -er / -ez / -ais / -ait",
+    "text": "Notre société de production cherche des assistants de tournage pour une émission à Rome. Vous allez travailler la nuit, dans un monument fragile. Il faudra porter le matériel, installer les lumières et aider les candidats. Vous parlez anglais et vous aimez le travail en équipe ? Si vous avez déjà travaillé sur un plateau, précisez-le bien dans votre message. Nous offrons un bon salaire et le logement. Envoyez votre candidature avant la fin du mois.",
+    "units": [
+      "Notre société de production cherche des assistants de tournage",
+      "pour une émission à Rome.",
+      "Vous allez travailler la nuit, dans un monument fragile.",
+      "Il faudra porter le matériel,",
+      "installer les lumières et aider les candidats.",
+      "Vous parlez anglais et vous aimez le travail en équipe ?",
+      "Si vous avez déjà travaillé sur un plateau,",
+      "précisez-le bien dans votre message.",
+      "Nous offrons un bon salaire et le logement.",
+      "Envoyez votre candidature avant la fin du mois."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "MrBeast au Colisée",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui s'est passé au Colisée de Rome ?",
+      "relances": [
+        "Qui a donné l'autorisation de filmer, et pourquoi ?",
+        "Pourquoi la mairie de Rome est-elle en colère ?",
+        "Comment le directeur du site défend-il le tournage ?",
+        "Que gagne exactement le vainqueur de l'émission ?"
+      ]
+    },
+    {
+      "title": "Louer un monument historique",
+      "prompt": "Que penses-tu de l'idée de louer un monument historique à une star d'Internet ?",
+      "relances": [
+        "Où places-tu la limite entre culture et publicité ?",
+        "Quel monument ne devrait jamais accueillir ce genre de tournage ?",
+        "Que réponds-tu à ceux qui disent que l'argent protège le site ?",
+        "Comment réagirais-tu si c'était la tour Eiffel ?"
+      ]
+    },
+    {
+      "title": "Monuments et souvenirs",
+      "prompt": "Raconte-moi la visite d'un lieu historique qui t'a vraiment marquée.",
+      "relances": [
+        "Qu'est-ce qui t'a le plus impressionnée sur place ?",
+        "Avec qui étais-tu, et comment s'est passée la journée ?",
+        "Comment ce lieu était-il entretenu, d'après toi ?",
+        "Quel lieu de la Zona Colonial conseillerais-tu à un touriste ?"
+      ]
+    },
+    {
+      "title": "Le patrimoine à Strasbourg",
+      "prompt": "Quels monuments ou lieux historiques aimerais-tu découvrir une fois installée à Strasbourg ?",
+      "relances": [
+        "Comment imagines-tu ta première visite de la cathédrale ?",
+        "Comment la France et la République dominicaine protègent-elles leur patrimoine ?",
+        "Quelle campagne de mercadeo inventerais-tu pour un monument ?",
+        "Que ferais-tu découvrir à ta famille quand elle viendra te voir ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "GladiateurDuDimanche",
+      "comment": "Franchement c'est une HONTE. Deux millions pour transformer le Colisée en plateau de télé-réalité ?! Ce lieu a deux mille ans d'histoire, des gens y sont morts, et nous on en fait un décor pour vendre des abonnements Prime. Le ministère devrait avoir honte, la mairie a totalement raison !!!",
+      "likes": 487
+    },
+    {
+      "username": "Mamie_Rome_1958",
+      "comment": "J'ai visité le Colisée en 1982 avec mon mari, on avait payé trois fois rien et un chat errant nous a suivis pendant toute la visite. Aujourd'hui MrBeast y fait courir des candidats la nuit... Je me demande ce que le chat en aurait pensé 😄",
+      "likes": 63
+    }
+  ]
+}

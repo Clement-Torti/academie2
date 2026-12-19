@@ -1,5 +1,54 @@
 [
   {
+    "id": "toulouse-depasse-lyon",
+    "title": "Toulouse dépasse Lyon et devient la troisième ville de France",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La_place_du_Capitole_-_panoramio.jpg",
+    "category": "Société"
+  },
+  {
+    "id": "billets-euro-cigogne-strasbourg",
+    "title": "Nouveaux billets en euros : la cigogne et le Parlement de Strasbourg",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/December_2007,_flags_in_front_of_Louise_Weiss_building_2.jpg",
+    "category": "Économie"
+  },
+  {
+    "id": "narnia-aslan-voix-streep",
+    "title": "Narnia : la voix de Meryl Streep et le nouvel Aslan font polémique",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Belfast_-_CS_Lewis_Square_-_Aslan_the_lion_20230227.jpg",
+    "category": "Culture"
+  },
+  {
+    "id": "robert-downey-jr-etoile-hollywood",
+    "title": "Robert Downey Jr. reçoit enfin son étoile sur le Walk of Fame d'Hollywood",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg",
+    "category": "Culture"
+  },
+  {
+    "id": "tesla-aide-conduite-europe",
+    "title": "L'Europe autorise l'aide à la conduite de Tesla dans les 27 pays",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla_Autopilot_Engaged_in_Model_X.jpg",
+    "category": "Technologie"
+  },
+  {
+    "id": "vasseur-demission-ferrari",
+    "title": "Ferrari : Frédéric Vasseur démissionne avec effet immédiat",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_(cropped).jpg",
+    "category": "Sport"
+  },
+  {
+    "id": "pape-cardinaux-consistoire-2027",
+    "title": "Léon XIV annonce sept nouveaux cardinaux, dont l'archevêque de Paris",
+    "date": "2026-12-19",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pope_Leo_XIV_(May_2025).jpg",
+    "category": "Société"
+  },
+  {
     "id": "rey-mysterio-retraite-2027",
     "title": "Rey Mysterio annonce sa retraite : dernier combat à Mexico en 2027",
     "date": "2026-12-12",

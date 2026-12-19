@@ -1,0 +1,116 @@
+{
+  "id": "robert-downey-jr-etoile-hollywood",
+  "title": "Robert Downey Jr. reçoit enfin son étoile sur le Walk of Fame d'Hollywood",
+  "date": "2026-12-19",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg",
+    "alt": "Robert Downey Jr. souriant au Comic-Con de San Diego en 2014"
+  },
+  "vocabulary": [
+    {
+      "fr": "une étoile",
+      "es": "una estrella"
+    },
+    {
+      "fr": "un clin d'œil",
+      "es": "un guiño"
+    },
+    {
+      "fr": "faire des pompes",
+      "es": "hacer flexiones"
+    },
+    {
+      "fr": "un parcours",
+      "es": "una trayectoria"
+    },
+    {
+      "fr": "relancer sa carrière",
+      "es": "relanzar su carrera"
+    },
+    {
+      "fr": "une récompense",
+      "es": "un reconocimiento, un premio"
+    },
+    {
+      "fr": "se plaindre",
+      "es": "quejarse"
+    },
+    {
+      "fr": "ce n'est pas un hasard",
+      "es": "no es casualidad"
+    }
+  ],
+  "article": "Le 15 décembre, Robert Downey Jr. a reçu son étoile sur le Walk of Fame d'Hollywood. C'est la 2 866e étoile de cette célèbre promenade de Los Angeles. Elle se trouve sur Hollywood Boulevard, juste devant le cinéma El Capitan. Plusieurs amis sont venus le soutenir, comme l'actrice Jodie Foster et le réalisateur Jon Favreau. Ses partenaires de Marvel, Chris Evans et Chris Hemsworth, étaient aussi présents.\n\nL'acteur a fait le spectacle. Il s'est allongé sur son étoile pour faire des pompes devant les photographes. Ensuite, il a laissé un chewing-gum sur la plaque. C'est un clin d'œil à Jon Favreau : en 2023, il avait fait la même blague sur l'étoile de son ami.\n\nCette récompense arrive après un parcours étonnant. Dans les années 1990, Robert Downey Jr. a connu la drogue et même la prison. Beaucoup de studios ne voulaient plus travailler avec lui. Pourtant, le rôle d'Iron Man, en 2008, a relancé sa carrière. En 2024, il a enfin gagné un Oscar pour le film Oppenheimer.\n\nCependant, la date de la cérémonie n'est pas un hasard. Trois jours plus tard, le film Avengers : Doomsday sortait au cinéma. L'acteur y joue le méchant Docteur Fatalis. En effet, les studios paient souvent l'étoile pour faire la promotion d'un nouveau film. Alors, le Walk of Fame récompense-t-il vraiment le talent, ou est-ce surtout un outil de marketing ?",
+  "dictation": {
+    "form": "Consignes : règlement, mode d'emploi, affiche, recommandations",
+    "focus": "accord du participe passé avec être et avec les verbes pronominaux",
+    "text": "Chers visiteurs, beaucoup de personnes sont venues voir la nouvelle étoile devant le cinéma. Certaines se sont assises sur le trottoir et elles sont restées des heures. Les commerçants du quartier se sont plaints, parce que leurs clients ne pouvaient plus entrer. Il faut que chacun respecte ces règles. Ne bloquez pas l'entrée des magasins. Prenez vos photos rapidement, puis laissez la place aux autres. Jetez vos papiers dans les poubelles. Merci de votre compréhension.",
+    "units": [
+      "Chers visiteurs, beaucoup de personnes sont venues",
+      "voir la nouvelle étoile devant le cinéma.",
+      "Certaines se sont assises sur le trottoir",
+      "et elles sont restées des heures.",
+      "Les commerçants du quartier se sont plaints,",
+      "parce que leurs clients ne pouvaient plus entrer.",
+      "Il faut que chacun respecte ces règles.",
+      "Ne bloquez pas l'entrée des magasins.",
+      "Prenez vos photos rapidement, puis laissez la place aux autres.",
+      "Jetez vos papiers dans les poubelles. Merci de votre compréhension."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Une étoile pour Iron Man",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui s'est passé pendant la cérémonie de Robert Downey Jr. ?",
+      "relances": [
+        "Qui est venu le soutenir, et pourquoi à ton avis ?",
+        "Comment expliques-tu la blague du chewing-gum ?",
+        "Qu'est-ce qui rend son parcours si étonnant ?",
+        "Pourquoi la date de la cérémonie pose-t-elle question ?"
+      ]
+    },
+    {
+      "title": "Talent ou marketing",
+      "prompt": "Selon toi, le Walk of Fame récompense-t-il le talent ou sert-il surtout à vendre des films ?",
+      "relances": [
+        "Quelle célébrité mérite vraiment une étoile, d'après toi ?",
+        "Que penses-tu du fait que les studios paient l'étoile ?",
+        "Comment choisirais-tu les personnes à honorer ?",
+        "Quelle récompense a encore de la valeur aujourd'hui, selon toi ?"
+      ]
+    },
+    {
+      "title": "Mes héros de cinéma",
+      "prompt": "Quel film ou quelle série t'a vraiment marquée, et quel acteur y jouait ?",
+      "relances": [
+        "Raconte-moi une scène dont tu te souviens bien.",
+        "Avec qui regardes-tu tes films et tes séries ?",
+        "Quels films de Marvel as-tu vus, et lesquels préfères-tu ?",
+        "Quelle célébrité aimerais-tu rencontrer, et que lui dirais-tu ?"
+      ]
+    },
+    {
+      "title": "Célébrités et deuxième chance",
+      "prompt": "Comment la République dominicaine et la France traitent-elles les célébrités qui ont fait des erreurs ?",
+      "relances": [
+        "Quel artiste dominicain a connu un retour réussi ?",
+        "Pourquoi le public pardonne-t-il plus facilement à certaines stars ?",
+        "Comment imagines-tu le cinéma en France, à Strasbourg ?",
+        "Quels acteurs français aimerais-tu découvrir après ton arrivée ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "CinephileRaleur_75",
+      "comment": "Franchement, ce Walk of Fame, c'est devenu une pub géante. Comme par hasard, l'étoile tombe TROIS jours avant la sortie d'Avengers !!! Les studios paient, la star fait des pompes, et tout le monde applaudit. Le talent n'a rien à voir là-dedans, c'est du marketing pur et simple.",
+      "likes": 318
+    },
+    {
+      "username": "TouristeDuBoulevard",
+      "comment": "J'ai marché sur Hollywood Boulevard il y a deux ans et j'ai cherché l'étoile de mon acteur préféré pendant une heure… Elle était devant un magasin de souvenirs, à côté d'une poubelle 😅 Alors le chewing-gum de Robert Downey Jr., honnêtement, ça reste dans l'ambiance du quartier !",
+      "likes": 47
+    }
+  ]
+}

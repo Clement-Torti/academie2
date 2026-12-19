@@ -1,0 +1,112 @@
+{
+  "id": "tesla-aide-conduite-europe",
+  "title": "L'Europe autorise l'aide à la conduite de Tesla dans les 27 pays",
+  "date": "2026-12-19",
+  "category": "Technologie",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla_Autopilot_Engaged_in_Model_X.jpg",
+    "alt": "Le tableau de bord d'une Tesla Model X avec l'aide à la conduite activée"
+  },
+  "vocabulary": [
+    {
+      "fr": "l'aide à la conduite",
+      "es": "la asistencia a la conducción"
+    },
+    {
+      "fr": "reprendre le volant",
+      "es": "retomar el volante"
+    },
+    {
+      "fr": "changer de voie",
+      "es": "cambiar de carril"
+    },
+    {
+      "fr": "une mise à jour",
+      "es": "una actualización"
+    },
+    {
+      "fr": "à huis clos",
+      "es": "a puerta cerrada"
+    },
+    {
+      "fr": "le constructeur",
+      "es": "el fabricante (de coches)"
+    },
+    {
+      "fr": "faire confiance à",
+      "es": "confiar en"
+    }
+  ],
+  "article": "Le 15 décembre, les pays de l'Union européenne ont voté en faveur du système d'aide à la conduite de Tesla. Aux États-Unis, ce logiciel s'appelle « FSD Supervised ». En Europe, il porte un nouveau nom : « Tesla Assisted Driving ». La voiture peut tourner, freiner et changer de voie toute seule. Pourtant, le conducteur doit garder les yeux sur la route et reprendre le volant à tout moment.\n\nLes Pays-Bas ont été les premiers à autoriser ce système, au printemps 2026. Leur agence des véhicules, la RDW, a ensuite demandé une autorisation pour toute l'Europe. Certains pays ont posé des conditions. L'Allemagne a notamment exigé un nouveau nom et une limite de vitesse. La Commission européenne doit encore publier sa décision, probablement en janvier. Ensuite, Tesla enverra une mise à jour à distance aux voitures concernées.\n\nCependant, tout le monde n'est pas d'accord. Le Conseil européen de la sécurité des transports critique une décision prise à huis clos. Selon cette association, les preuves de sécurité sont trop faibles. En effet, aux États-Unis, plusieurs accidents ont donné lieu à des enquêtes. Pour elle, les piétons et les cyclistes vont participer à une expérience qu'ils n'ont pas choisie.\n\nPour les conducteurs, ce service sera payant : environ 99 euros par mois, selon la presse spécialisée. Une question reste donc ouverte. Faut-il faire confiance à une machine pour conduire à notre place ? Et en cas d'accident, qui sera responsable : le conducteur ou le constructeur ?",
+  "dictation": {
+    "form": "Compte rendu de réunion",
+    "focus": "homophones a/à, ou/où, et/est",
+    "text": "Le service commercial a tenu sa réunion dans la grande salle de l'entreprise. Le directeur a présenté les nouvelles voitures. Elles ont une aide à la conduite et elles freinent seules dans les bouchons. Chaque commercial peut choisir une voiture à essence ou une voiture électrique. Qui est responsable quand il y a un accident ? Le directeur a répondu que le conducteur reste responsable. Il propose une formation à l'agence où nous travaillons.",
+    "units": [
+      "Le service commercial a tenu sa réunion",
+      "dans la grande salle de l'entreprise.",
+      "Le directeur a présenté les nouvelles voitures.",
+      "Elles ont une aide à la conduite",
+      "et elles freinent seules dans les bouchons.",
+      "Chaque commercial peut choisir une voiture",
+      "à essence ou une voiture électrique.",
+      "Qui est responsable quand il y a un accident ?",
+      "Le directeur a répondu que le conducteur reste responsable.",
+      "Il propose une formation à l'agence où nous travaillons."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Raconte la décision européenne",
+      "prompt": "Avec tes mots, explique-moi ce que l'Europe a décidé pour les voitures Tesla.",
+      "relances": [
+        "Qu'est-ce que la voiture sait faire toute seule ?",
+        "Quel rôle garde le conducteur, d'après l'article ?",
+        "Pourquoi certains pays ont-ils posé des conditions ?",
+        "Que doit-il encore se passer avant l'arrivée du système ?"
+      ]
+    },
+    {
+      "title": "Confiance dans la machine",
+      "prompt": "Que penses-tu d'une voiture qui conduit presque seule ? Défends ton avis.",
+      "relances": [
+        "Qui devrait être responsable en cas d'accident, selon toi ?",
+        "Comment réponds-tu aux critiques de l'association de sécurité routière ?",
+        "Quels avantages vois-tu pour les personnes âgées ou fatiguées ?",
+        "Que changerais-tu dans les règles si tu étais ministre ?"
+      ]
+    },
+    {
+      "title": "Toi et la route",
+      "prompt": "Raconte-moi comment tu te déplaces à Saint-Domingue et ce que tu aimes ou détestes sur la route.",
+      "relances": [
+        "Peux-tu me décrire un trajet typique de ta journée ?",
+        "Quelle a été ta pire expérience dans les embouteillages ?",
+        "Comment as-tu appris à conduire, ou pourquoi pas encore ?",
+        "Quelle technologie utilises-tu déjà pour te déplacer ?"
+      ]
+    },
+    {
+      "title": "Se déplacer à Strasbourg",
+      "prompt": "Comment imagines-tu tes déplacements quotidiens à Strasbourg quand tu seras installée ?",
+      "relances": [
+        "Préférerais-tu le tram, le vélo ou une voiture ? Pourquoi ?",
+        "Quelles différences attends-tu par rapport à la circulation dominicaine ?",
+        "Comment ferais-tu pour obtenir un permis de conduire français ?",
+        "Dans quel type de travail une voiture serait-elle utile pour toi ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "MotardDuVercors_74",
+      "comment": "Donc on va laisser un logiciel américain conduire sur NOS routes parce qu'un comité a voté à huis clos ?! Aux États-Unis il y a déjà des enquêtes sur des accidents. Moi je ne veux PAS servir de cobaye quand je roule à moto. Scandaleux.",
+      "likes": 384
+    },
+    {
+      "username": "LaurenceEnCovoit",
+      "comment": "J'ai testé une Tesla avec ce système chez un ami en Californie. Sur l'autoroute, franchement bluffant. Mais dans un rond-point, la voiture a hésité trois secondes et tout le monde klaxonnait derrière nous 😅 Alors à la place de l'Étoile à Paris… bon courage !",
+      "likes": 57
+    }
+  ]
+}

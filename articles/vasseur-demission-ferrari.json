@@ -1,0 +1,91 @@
+{
+  "id": "vasseur-demission-ferrari",
+  "title": "Ferrari : Frédéric Vasseur démissionne avec effet immédiat",
+  "date": "2026-12-19",
+  "category": "Sport",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_(cropped).jpg",
+    "alt": "Frédéric Vasseur, directeur de l'équipe Ferrari de Formule 1, en tenue rouge de la Scuderia"
+  },
+  "vocabulary": [
+    { "fr": "la démission", "es": "la dimisión, la renuncia" },
+    { "fr": "avec effet immédiat", "es": "con efecto inmediato" },
+    { "fr": "par intérim", "es": "de forma interina" },
+    { "fr": "le bilan", "es": "el balance" },
+    { "fr": "s'accrocher (en course)", "es": "chocar, tener un roce" },
+    { "fr": "le successeur", "es": "el sucesor" },
+    { "fr": "se disputer", "es": "pelearse, discutir" }
+  ],
+  "article": "Coup de tonnerre à Maranello. Le lundi 14 décembre, Ferrari a annoncé la démission de Frédéric Vasseur, son directeur d'équipe. Le Français quitte la Scuderia avec effet immédiat, pour des « raisons personnelles ». Pourtant, il lui restait encore deux ans de contrat. En attendant un successeur, c'est le PDG de Ferrari, Benedetto Vigna, qui dirige l'équipe par intérim.\n\nVasseur est arrivé chez Ferrari au début de l'année 2023. Sa mission était claire : ramener l'écurie italienne au sommet de la Formule 1. En quatre saisons, il a obtenu huit victoires en Grand Prix. En 2026, Ferrari a terminé deuxième du championnat des constructeurs. C'est un bon bilan, mais ce n'est pas un titre. Or, à Maranello, seul le titre compte.\n\nSelon plusieurs médias, la vraie raison de ce départ est ailleurs. Cette saison, ses deux pilotes, Charles Leclerc et Lewis Hamilton, se sont accrochés plusieurs fois en course. C'est arrivé notamment à Monza, à Mexico et à Las Vegas. Vasseur a demandé le calme à chaque fois, mais sans succès. L'équipe a perdu des points précieux, et son directeur a peut-être perdu son autorité.\n\nFerrari veut nommer un nouveau patron avant le début du championnat 2027. Le nom de Christian Horner, ancien directeur de Red Bull, circule déjà dans le paddock. Mais le problème vient-il vraiment du chef ? Ou faut-il plutôt changer la façon de travailler de toute l'équipe ?",
+  "dictation": {
+    "form": "Avis argumenté : message sur un forum",
+    "focus": "accord du participe passé avec être et avec les verbes pronominaux",
+    "text": "Je pense que ce directeur a eu raison de partir. Dans mon ancienne entreprise, deux collègues se sont disputées pendant des mois. Notre responsable s'est fatiguée et elle est partie au printemps. Nous nous sommes sentis seuls, mais nous sommes restés pour nos clients. Quand une équipe ne s'entend plus, il faut que le chef réagisse vite. Sinon, ce sont les meilleurs employés qui quittent l'entreprise. Bonne soirée à tous, Laura",
+    "units": [
+      "Je pense que ce directeur a eu raison de partir.",
+      "Dans mon ancienne entreprise, deux collègues",
+      "se sont disputées pendant des mois.",
+      "Notre responsable s'est fatiguée et elle est partie au printemps.",
+      "Nous nous sommes sentis seuls,",
+      "mais nous sommes restés pour nos clients.",
+      "Quand une équipe ne s'entend plus,",
+      "il faut que le chef réagisse vite.",
+      "Sinon, ce sont les meilleurs employés qui quittent l'entreprise.",
+      "Bonne soirée à tous, Laura"
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Le départ de Vasseur",
+      "prompt": "Peux-tu me raconter avec tes mots ce qui s'est passé chez Ferrari cette semaine ?",
+      "relances": [
+        "Qui est Frédéric Vasseur et quel était son rôle ?",
+        "Quelle raison officielle Ferrari a-t-elle donnée ?",
+        "Que s'est-il passé entre Leclerc et Hamilton cette saison ?",
+        "Qui va diriger l'équipe en attendant un successeur ?"
+      ]
+    },
+    {
+      "title": "La faute au chef",
+      "prompt": "À ton avis, quand une équipe ne gagne pas, qui est responsable : le chef ou les joueurs ?",
+      "relances": [
+        "Qu'est-ce qu'un bon chef doit faire quand deux personnes se disputent ?",
+        "Pourquoi deux stars dans la même équipe, c'est parfois un problème ?",
+        "Qu'aurais-tu fait à la place de Vasseur avec ses deux pilotes ?",
+        "Une deuxième place, pour toi, c'est un échec ou une réussite ?"
+      ]
+    },
+    {
+      "title": "Quitter une équipe",
+      "prompt": "Raconte-moi un moment où tu as quitté un travail, un groupe ou une équipe.",
+      "relances": [
+        "Comment as-tu pris cette décision ?",
+        "Comment les autres ont-ils réagi à ton départ ?",
+        "Qu'est-ce que ce départ t'a appris sur toi ?",
+        "Que dirais-tu à une amie qui hésite à démissionner ?"
+      ]
+    },
+    {
+      "title": "Travailler en France",
+      "prompt": "Quel genre de chef aimerais-tu avoir dans ton futur travail à Strasbourg ?",
+      "relances": [
+        "Comment imagines-tu les relations entre collègues en France ?",
+        "Quelles différences vois-tu avec le monde du travail dominicain ?",
+        "Comment réagirais-tu si deux collègues se disputaient devant toi ?",
+        "Avec ton diplôme de mercadeo, dans quelle équipe voudrais-tu travailler ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "TifosiDepuis1998",
+      "comment": "Raisons personnelles ?! Arrêtez de nous prendre pour des idiots !!! Vasseur n'a JAMAIS su gérer Leclerc et Hamilton, ils se rentraient dedans tous les quinze jours. Quatre ans, zéro titre. Bon débarras. Et Horner à la place ? Non merci, ce serait encore pire.",
+      "likes": 487
+    },
+    {
+      "username": "MecaDuDimanche_71",
+      "comment": "Moi j'ai démissionné de mon garage l'an dernier parce que mes deux apprentis se battaient pour la même clé de 12. Pas de micro, pas de caméras, mais franchement, même ambiance que chez Ferrari 😅 Courage Fred, je te comprends.",
+      "likes": 63
+    }
+  ]
+}

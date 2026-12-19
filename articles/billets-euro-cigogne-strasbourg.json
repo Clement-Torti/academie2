@@ -1,0 +1,86 @@
+{
+  "id": "billets-euro-cigogne-strasbourg",
+  "title": "Nouveaux billets en euros : la cigogne et le Parlement de Strasbourg",
+  "date": "2026-12-19",
+  "category": "Économie",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/December_2007,_flags_in_front_of_Louise_Weiss_building_2.jpg",
+    "alt": "Le Parlement européen de Strasbourg et les drapeaux des pays de l'Union européenne"
+  },
+  "vocabulary": [
+    { "fr": "être à l'honneur", "es": "ser homenajeado, estar en primer plano" },
+    { "fr": "une coupure", "es": "un billete (de banco)" },
+    { "fr": "la contrefaçon", "es": "la falsificación" },
+    { "fr": "l'argent liquide", "es": "el dinero en efectivo" },
+    { "fr": "le portefeuille", "es": "la billetera, la cartera" },
+    { "fr": "garder sa valeur", "es": "conservar su valor" },
+    { "fr": "rendre la monnaie", "es": "dar el cambio, dar el vuelto" },
+    { "fr": "la fierté", "es": "el orgullo" }
+  ],
+  "article": "Les futurs billets en euros ont enfin un visage. Le 14 décembre, la Banque centrale européenne a choisi leur nouveau design parmi dix projets. Il s'appelle « Fleuves et oiseaux ». D'un côté, chaque billet montrera un paysage d'eau et un oiseau. De l'autre, on verra une institution européenne. Strasbourg est doublement à l'honneur. Le Parlement européen apparaît sur le billet de 5 euros, et la cigogne blanche, symbole de l'Alsace, s'envole sur celui de 50 euros.\n\nCe choix n'est pas seulement celui des experts. Cet été, près de dix millions de personnes ont voté en ligne. Une seconde enquête auprès de 21 000 habitants de la zone euro a donné le même gagnant. Depuis 2002, nos billets montrent des ponts et des fenêtres imaginaires. Les nouveaux montreront des lieux réels. Pour Christine Lagarde, la présidente de la BCE, les fleuves et les oiseaux représentent « la liberté et notre lien avec la nature ».\n\nPourquoi changer des billets qui fonctionnent ? La BCE veut des coupures mieux protégées contre la contrefaçon et plus respectueuses de l'environnement. Cependant, il faudra être patient. Le dessin doit encore être amélioré avant la fabrication. Les premiers billets arriveront dans nos portefeuilles au début des années 2030. En attendant, les anciens garderont toute leur valeur.\n\nReste une question. Aujourd'hui, on paie de plus en plus par carte ou avec son téléphone. Dans dix ans, aura-t-on encore besoin de billets ? Pour beaucoup d'Européens, l'argent liquide reste pourtant une liberté. Et pour les Alsaciens, ce sera aussi une petite fierté.",
+  "dictation": {
+    "form": "Récit",
+    "focus": "homophones a/à, ou/où, et/est",
+    "text": "Je travaillais à la caisse d'une petite boulangerie près de la gare. Un client a payé son café avec un billet de cinquante euros. Le papier était trop lisse et la couleur me semblait bizarre. J'ai appelé ma responsable, qui est venue à la caisse tout de suite. Elle m'a montré où chercher les signes de sécurité, à la lumière ou au toucher. Depuis, je vérifie chaque grand billet avant de rendre la monnaie.",
+    "units": [
+      "Je travaillais à la caisse",
+      "d'une petite boulangerie près de la gare.",
+      "Un client a payé son café",
+      "avec un billet de cinquante euros.",
+      "Le papier était trop lisse",
+      "et la couleur me semblait bizarre.",
+      "J'ai appelé ma responsable, qui est venue",
+      "à la caisse tout de suite.",
+      "Elle m'a montré où chercher les signes de sécurité,",
+      "à la lumière ou au toucher.",
+      "Depuis, je vérifie chaque grand billet",
+      "avant de rendre la monnaie."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Les nouveaux billets en euros",
+      "prompt": "Comment expliquerais-tu à une amie ce que la Banque centrale européenne a décidé cette semaine ?",
+      "relances": [
+        "Qu'est-ce qu'on verra sur chaque côté des nouveaux billets ?",
+        "Pourquoi Strasbourg est-elle doublement à l'honneur ?",
+        "Comment les citoyens ont-ils participé au choix du design ?",
+        "Pourquoi faudra-t-il attendre plusieurs années avant de les utiliser ?"
+      ]
+    },
+    {
+      "title": "Billets ou téléphone",
+      "prompt": "Quel avenir imagines-tu pour l'argent liquide dans dix ou vingt ans, et pourquoi ?",
+      "relances": [
+        "Quels sont les avantages des billets par rapport au paiement par téléphone ?",
+        "Que répondrais-tu à quelqu'un qui veut supprimer les billets ?",
+        "Qui serait le plus en difficulté si l'argent liquide disparaissait ?",
+        "Comment la BCE devrait-elle dépenser son argent, selon toi ?"
+      ]
+    },
+    {
+      "title": "Ton rapport à l'argent",
+      "prompt": "Comment payais-tu tes achats de tous les jours à Saint-Domingue : en espèces, par carte ou par téléphone ?",
+      "relances": [
+        "Raconte-moi un souvenir lié à un billet ou à une pièce.",
+        "Que montrent les billets de pesos dominicains, et qu'en penses-tu ?",
+        "Comment ta famille t'a-t-elle appris à gérer ton argent ?",
+        "Quelle a été ta première grosse dépense avec ton propre argent ?"
+      ]
+    },
+    {
+      "title": "Vendre Strasbourg",
+      "prompt": "Si tu devais créer une campagne de publicité pour Strasbourg, quels symboles choisirais-tu ?",
+      "relances": [
+        "Pourquoi la cigogne est-elle un bon symbole, à ton avis ?",
+        "Quel oiseau ou quel paysage dominicain mettrais-tu sur un billet ?",
+        "Comment présenterais-tu le Parlement européen à ta famille ?",
+        "Qu'est-ce que tu as envie de visiter en premier à Strasbourg ?"
+      ]
+    }
+  ],
+  "comments": [
+    { "username": "PasDeCashMerci_57", "comment": "Dix millions de votants pour choisir... des OISEAUX ?! Franchement, la BCE a d'autres problèmes à régler, comme les prix qui explosent au supermarché. Et en 2030 plus personne ne paiera en liquide, tout le monde a son téléphone. Des millions dépensés pour des billets que personne ne verra !!!", "likes": 318 },
+    { "username": "AlsacienneDuWacken", "comment": "Ma grand-mère à Colmar compte encore en francs, alors bon courage pour lui expliquer qu'il y aura une cigogne sur le billet de 50 😂 Je la connais : elle va le ranger dans son tiroir comme porte-bonheur au lieu de le dépenser. Elle fait déjà ça avec les vieilles pièces de 2 euros alsaciennes...", "likes": 87 }
+  ]
+}

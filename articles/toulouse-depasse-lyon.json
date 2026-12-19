@@ -1,0 +1,92 @@
+{
+  "id": "toulouse-depasse-lyon",
+  "title": "Toulouse dépasse Lyon et devient la troisième ville de France",
+  "date": "2026-12-19",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_place_du_Capitole_-_panoramio.jpg",
+    "alt": "La place du Capitole à Toulouse, avec ses façades en brique rose et des passants sous un ciel bleu"
+  },
+  "vocabulary": [
+    { "fr": "dépasser", "es": "superar, adelantar" },
+    { "fr": "la plus peuplée", "es": "la más poblada" },
+    { "fr": "la croissance", "es": "el crecimiento" },
+    { "fr": "gagner / perdre des habitants", "es": "ganar / perder habitantes" },
+    { "fr": "le logement", "es": "la vivienda" },
+    { "fr": "s'installer", "es": "instalarse, establecerse" },
+    { "fr": "la banlieue", "es": "las afueras, los alrededores de la ciudad" },
+    { "fr": "tout dépend de", "es": "todo depende de" }
+  ],
+  "article": "C'est une première depuis 1901. Selon les chiffres publiés par l'Insee le 17 décembre, Toulouse a dépassé Lyon. Elle devient donc la troisième ville la plus peuplée de France. Au 1er janvier 2025, la Ville rose comptait 523 875 habitants, contre 518 921 pour Lyon. Paris et Marseille restent loin devant.\n\nLa différence vient de la croissance. Entre 2019 et 2025, Toulouse a gagné plus de 30 000 habitants, soit environ 1 % par an. Dans le même temps, Lyon en a perdu 4 000. La ville compte même moins d'habitants aujourd'hui qu'en 1962. Pour expliquer le succès de Toulouse, on cite souvent l'aéronautique. Airbus et ses nombreuses entreprises partenaires attirent chaque année des ingénieurs, des techniciens et des étudiants.\n\nPourtant, les Lyonnais ont des arguments. Leur commune est petite, alors que celle de Toulouse est plus de deux fois plus grande. Par ailleurs, beaucoup de familles quittent le centre de Lyon, où le logement coûte cher. Elles préfèrent s'installer en banlieue. C'est pourquoi la Métropole de Lyon continue de grandir : elle a gagné près de 32 000 habitants en six ans. Son aire urbaine reste aussi bien plus grande que celle de Toulouse, avec 1,7 million d'habitants contre 1,1 million.\n\nAlors, quelle ville est vraiment la troisième de France ? Tout dépend de la manière de compter. Mais une autre question reste ouverte : une ville qui grandit vite est-elle forcément une ville où l'on vit mieux ?",
+  "dictation": {
+    "form": "Compte rendu : réunion d'accueil des nouveaux habitants",
+    "focus": "accord du participe passé avec être et avec les verbes pronominaux",
+    "text": "Voici le compte rendu de la réunion des nouveaux habitants. Une centaine de personnes sont venues à la mairie de Toulouse. Deux jeunes ingénieures se sont présentées au groupe. Elles sont arrivées en septembre pour travailler dans l'aéronautique. Nous nous sommes inscrits à l'association du quartier. Les habitants se sont plaints du prix des loyers et du manque de crèches. La mairie a promis une réponse avant la fin de l'année.",
+    "units": [
+      "Voici le compte rendu de la réunion des nouveaux habitants.",
+      "Une centaine de personnes sont venues",
+      "à la mairie de Toulouse.",
+      "Deux jeunes ingénieures se sont présentées au groupe.",
+      "Elles sont arrivées en septembre pour travailler dans l'aéronautique.",
+      "Nous nous sommes inscrits à l'association du quartier.",
+      "Les habitants se sont plaints du prix des loyers",
+      "et du manque de crèches.",
+      "La mairie a promis une réponse",
+      "avant la fin de l'année."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Toulouse, troisième ville",
+      "prompt": "Peux-tu m'expliquer avec tes mots comment Toulouse a réussi à dépasser Lyon cette année ?",
+      "relances": [
+        "Quels chiffres de l'article t'ont le plus surprise ?",
+        "Pourquoi le centre de Lyon perd-il des habitants ?",
+        "Quel rôle joue l'aéronautique dans la croissance de Toulouse ?",
+        "Quels arguments les Lyonnais peuvent-ils donner pour se défendre ?"
+      ]
+    },
+    {
+      "title": "Grandir vite, vivre mieux ?",
+      "prompt": "À ton avis, quels sont les avantages et les inconvénients d'une ville qui grandit très vite ?",
+      "relances": [
+        "Que se passe-t-il pour les loyers quand une ville attire beaucoup de monde ?",
+        "Quelle taille de ville te paraît idéale pour vivre, et pourquoi ?",
+        "Comment une mairie devrait-elle accueillir tous ces nouveaux habitants ?",
+        "Que réponds-tu à quelqu'un qui dit que les grandes villes sont invivables ?"
+      ]
+    },
+    {
+      "title": "Mon quartier qui change",
+      "prompt": "Comment ton quartier de Saint-Domingue a-t-il changé depuis ton enfance ?",
+      "relances": [
+        "Quels nouveaux bâtiments ou commerces sont apparus près de chez toi ?",
+        "Qui sont les nouveaux habitants arrivés dans ton quartier ?",
+        "Qu'est-ce que tu préfères aujourd'hui, et qu'est-ce qui te manque d'avant ?",
+        "Comment se passent les transports à Saint-Domingue aux heures de pointe ?"
+      ]
+    },
+    {
+      "title": "Choisir sa ville en France",
+      "prompt": "Bientôt à Strasbourg : qu'est-ce qui compte le plus pour toi dans une ville française ?",
+      "relances": [
+        "Comment compares-tu Strasbourg à des villes comme Toulouse ou Lyon ?",
+        "Dans quel genre de quartier aimerais-tu vivre, et pourquoi ?",
+        "Où trouve-t-on le plus d'offres d'emploi en mercadeo en France ?",
+        "Qu'est-ce qui pourrait te rappeler Saint-Domingue dans une ville française ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "LyonnaisPurJus69",
+      "comment": "Toulouse troisième ville de France ?? Arrêtez de rêver 😂 La métropole de Lyon, c'est 1,4 million d'habitants ! Toulouse a juste une commune ÉNORME avec des champs dedans. Comparer deux communes qui n'ont pas du tout la même taille, c'est n'importe quoi. Encore un classement qui ne veut RIEN dire !!!",
+      "likes": 387
+    },
+    {
+      "username": "Ingenieure_VilleRose",
+      "comment": "Je suis arrivée à Toulouse en 2021 pour bosser chez un sous-traitant d'Airbus. Donc je fais partie des 30 000 nouveaux habitants, c'est un peu ma faute 😅 Par contre, la rocade à 8h du matin, je vous la déconseille. Troisième ville de France, d'accord, mais aussi championne des bouchons !",
+      "likes": 64
+    }
+  ]
+}

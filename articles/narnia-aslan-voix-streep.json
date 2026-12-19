@@ -1,0 +1,115 @@
+{
+  "id": "narnia-aslan-voix-streep",
+  "title": "Narnia : la voix de Meryl Streep et le nouvel Aslan font polémique",
+  "date": "2026-12-19",
+  "category": "Culture",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belfast_-_CS_Lewis_Square_-_Aslan_the_lion_20230227.jpg",
+    "alt": "Statue du lion Aslan sur la place C. S. Lewis à Belfast, en Irlande du Nord"
+  },
+  "vocabulary": [
+    {
+      "fr": "la bande-annonce",
+      "es": "el tráiler, el avance"
+    },
+    {
+      "fr": "prêter sa voix à",
+      "es": "prestar su voz a, dar voz a"
+    },
+    {
+      "fr": "rauque",
+      "es": "ronco, rasposo"
+    },
+    {
+      "fr": "la crinière",
+      "es": "la melena (del león)"
+    },
+    {
+      "fr": "faire polémique",
+      "es": "generar polémica"
+    },
+    {
+      "fr": "la trahison",
+      "es": "la traición"
+    },
+    {
+      "fr": "être fidèle à",
+      "es": "ser fiel a"
+    },
+    {
+      "fr": "le doublage",
+      "es": "el doblaje"
+    }
+  ],
+  "article": "Le lion le plus célèbre de la littérature fait polémique. À la mi-décembre, Netflix a dévoilé une nouvelle bande-annonce de Narnia : le Neveu du magicien, réalisé par Greta Gerwig. Pour la première fois, le public a vu et entendu Aslan. C'est Meryl Streep qui lui prête sa voix. Le film sortira au cinéma le 12 février 2027, puis sur Netflix en avril.\n\nSur les réseaux sociaux, les critiques sont arrivées très vite. Pour beaucoup de fans, la voix d'Aslan est trop rauque. Certains disent qu'il parle comme un gros fumeur ou comme quelqu'un d'enrhumé. D'autres trouvent qu'il ressemble plutôt à un méchant. Le look du lion divise aussi. Il a des yeux de deux couleurs différentes, des marques rouges sur le visage et une crinière multicolore. La réalisatrice explique qu'elle s'est inspirée de David Bowie.\n\nLe débat est aussi religieux. Dans les livres de C. S. Lewis, Aslan est un personnage masculin, et il représente le Christ. C'est pourquoi des chrétiens conservateurs parlent de trahison. Treize pétitions, signées par plus de 25 000 personnes, demandent de remplacer l'actrice. Pourtant, Aslan reste un lion mâle dans le film, et Greta Gerwig parle toujours de lui au masculin.\n\nLa réalisatrice défend son choix. Selon elle, Aslan avait besoin d'une voix « immense et intime à la fois ». Elle précise aussi que l'ordinateur n'a pas transformé la voix de l'actrice. Reste une question : une adaptation doit-elle être fidèle au livre, ou a-t-elle le droit de surprendre ?",
+  "dictation": {
+    "form": "Consignes",
+    "focus": "homophones a/à, ou/où, et/est",
+    "text": "Le studio cherche une voix pour le doublage d'un film fantastique. Présentez-vous à l'accueil à neuf heures. On vous montrera la salle où vous allez enregistrer. Le rôle est celui d'un vieux lion, sage et puissant. Il faut que votre voix soit grave et douce. Avant l'essai, ne buvez pas de café ou d'alcool. Chaque candidat a dix minutes pour lire son texte. Vous recevrez une réponse à la fin du mois.",
+    "units": [
+      "Le studio cherche une voix",
+      "pour le doublage d'un film fantastique.",
+      "Présentez-vous à l'accueil à neuf heures.",
+      "On vous montrera la salle où vous allez enregistrer.",
+      "Le rôle est celui d'un vieux lion, sage et puissant.",
+      "Il faut que votre voix soit grave et douce.",
+      "Avant l'essai, ne buvez pas de café ou d'alcool.",
+      "Chaque candidat a dix minutes pour lire son texte.",
+      "Vous recevrez une réponse à la fin du mois."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Le nouvel Aslan",
+      "prompt": "Comment expliquerais-tu à une amie pourquoi le nouvel Aslan de Greta Gerwig provoque autant de colère ?",
+      "relances": [
+        "Qui critique le film, et avec quels arguments ?",
+        "Comment la réalisatrice répond-elle à ces critiques ?",
+        "Quels détails du nouveau look d'Aslan as-tu retenus ?",
+        "Que représente Aslan dans les livres de C. S. Lewis ?"
+      ]
+    },
+    {
+      "title": "Fidélité ou liberté",
+      "prompt": "Jusqu'où une adaptation a-t-elle le droit de s'éloigner du livre original, selon toi ?",
+      "relances": [
+        "Quelle adaptation t'a déçue, et pourquoi ?",
+        "Pourquoi une voix de femme dérange-t-elle autant certains fans ?",
+        "Que penses-tu des pétitions pour remplacer une actrice ?",
+        "Quel personnage célèbre aimerais-tu voir réinventé, et comment ?"
+      ]
+    },
+    {
+      "title": "Les films de ton enfance",
+      "prompt": "Quel film ou quelle série de ton enfance t'a le plus marquée, et pourquoi ?",
+      "relances": [
+        "Avec qui le regardais-tu, et dans quelles circonstances ?",
+        "Quel personnage aimais-tu imiter, et comment ?",
+        "Qu'as-tu ressenti en le revoyant adulte ?",
+        "Quelle voix de dessin animé reconnaîtrais-tu entre mille ?"
+      ]
+    },
+    {
+      "title": "Version originale ou doublage",
+      "prompt": "En France, presque tous les films sont doublés : comment comptes-tu les regarder à Strasbourg ?",
+      "relances": [
+        "Comment ça se passe en République dominicaine : sous-titres ou doublage ?",
+        "En quoi la version française peut-elle t'aider à progresser ?",
+        "Quel film aimerais-tu découvrir dans un cinéma français ?",
+        "Comment choisirais-tu entre version originale et version française ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "FideleALewis_1950",
+      "comment": "Désolé mais NON. Aslan, c'est une voix grave, chaude, rassurante. Là on dirait un vieux lion qui fume deux paquets par jour !!! Et la crinière arc-en-ciel façon Bowie... Gerwig n'a rien compris au livre. Ce n'est plus Narnia, c'est un défilé de mode. Je n'irai pas le voir en février.",
+      "likes": 487
+    },
+    {
+      "username": "MamieCroquette_62",
+      "comment": "J'ai montré la bande-annonce à mon chat. Il a feulé, il a filé sous le lit et il n'en est pas ressorti de la soirée. Donc soit la voix est vraiment terrifiante, soit Meryl Streep parle couramment le chat. J'attends le doublage français pour trancher 😂",
+      "likes": 63
+    }
+  ]
+}

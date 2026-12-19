@@ -1,0 +1,92 @@
+{
+  "id": "pape-cardinaux-consistoire-2027",
+  "title": "Léon XIV annonce sept nouveaux cardinaux, dont l'archevêque de Paris",
+  "date": "2026-12-19",
+  "category": "Société",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pope_Leo_XIV_(May_2025).jpg",
+    "alt": "Le pape Léon XIV en mai 2025, peu après son élection"
+  },
+  "vocabulary": [
+    { "fr": "nommer quelqu'un", "es": "nombrar a alguien" },
+    { "fr": "un archevêque", "es": "un arzobispo" },
+    { "fr": "un conseiller", "es": "un consejero, un asesor" },
+    { "fr": "élire", "es": "elegir (por votación)" },
+    { "fr": "le conclave", "es": "el cónclave" },
+    { "fr": "observer de près", "es": "seguir de cerca" },
+    { "fr": "donner la priorité à", "es": "dar prioridad a" },
+    { "fr": "le trésorier", "es": "el tesorero" }
+  ],
+  "article": "Le pape Léon XIV va nommer sept nouveaux cardinaux. Il a donné leurs noms le dimanche 13 décembre, pendant la prière de l'Angélus, place Saint-Pierre. Ce sont les premiers cardinaux de son pontificat. Ils recevront leur titre le 22 février 2027, lors d'une cérémonie au Vatican appelée consistoire.\n\nParmi eux, il y a un Français : Laurent Ulrich, l'archevêque de Paris. C'est une nouvelle importante pour l'Église de France. En effet, la capitale n'avait plus de cardinal en activité depuis plusieurs années. La liste comprend aussi deux Africains, les archevêques de Saurimo, en Angola, et d'Addis-Abeba, en Éthiopie. On trouve enfin les archevêques de New York, de Westminster et de Zagreb, ainsi qu'un Italien qui travaille au Vatican.\n\nLes cardinaux sont les plus proches conseillers du pape. Surtout, ceux qui ont moins de 80 ans élisent le prochain pape pendant le conclave. Aujourd'hui, ils sont 116 dans ce cas. Après le consistoire, ils seront 122. C'est pourquoi le choix des noms est toujours observé de près. Le pape François nommait souvent des cardinaux dans des pays lointains et peu connus. Selon certains observateurs, Léon XIV revient plutôt vers les grandes villes historiques, mais il garde une place pour l'Afrique.\n\nCe choix pose une question. Faut-il donner la priorité aux grandes villes ou aux Églises qui grandissent le plus vite, en Afrique et en Amérique latine ? La réponse dira beaucoup sur l'Église que Léon XIV veut construire.",
+  "dictation": {
+    "form": "Compte rendu",
+    "focus": "terminaisons -é / -er / -ez / -ais / -ait",
+    "text": "Le conseil de quartier s'est réuni pour préparer le voyage à Rome. Nous voulons assister à la cérémonie des nouveaux cardinaux en février. Trente habitants souhaitent participer. Le prix était trop élevé pour certaines familles. Le trésorier a donc demandé une aide à la mairie. Chaque personne pourrait payer en trois fois. Si vous voulez venir, envoyez votre inscription avant la fin du mois. Pensez à vérifier votre carte d'identité.",
+    "units": [
+      "Le conseil de quartier s'est réuni",
+      "pour préparer le voyage à Rome.",
+      "Nous voulons assister à la cérémonie",
+      "des nouveaux cardinaux en février. Trente habitants souhaitent participer.",
+      "Le prix était trop élevé pour certaines familles.",
+      "Le trésorier a donc demandé une aide à la mairie.",
+      "Chaque personne pourrait payer en trois fois.",
+      "Si vous voulez venir, envoyez votre inscription",
+      "avant la fin du mois.",
+      "Pensez à vérifier votre carte d'identité."
+    ]
+  },
+  "oralTopics": [
+    {
+      "title": "Les sept nouveaux cardinaux",
+      "prompt": "Comment expliquerais-tu à une amie ce que le pape a annoncé cette semaine ?",
+      "relances": [
+        "Qui sont les nouveaux cardinaux et d'où viennent-ils ?",
+        "À quoi sert un cardinal, d'après ce que tu as compris ?",
+        "Pourquoi l'archevêque de Paris est-il important pour la France ?",
+        "Quelle information de l'article t'a le plus surprise ?"
+      ]
+    },
+    {
+      "title": "Grandes villes ou périphéries",
+      "prompt": "Selon toi, dans quels pays le pape devrait-il choisir ses cardinaux, et pourquoi ?",
+      "relances": [
+        "Que répondrais-tu à quelqu'un qui pense le contraire ?",
+        "Quelle place l'Amérique latine devrait-elle avoir au Vatican ?",
+        "Comment imagines-tu l'Église catholique dans vingt ans ?",
+        "Qu'est-ce qui fait un bon chef religieux, à ton avis ?"
+      ]
+    },
+    {
+      "title": "La religion dans ta famille",
+      "prompt": "Quelle place la religion avait-elle dans ta famille quand tu étais enfant à Saint-Domingue ?",
+      "relances": [
+        "Raconte-moi une fête religieuse dont tu te souviens bien.",
+        "Comment ta famille fête-t-elle Noël aujourd'hui ?",
+        "Quelle différence vois-tu entre ta génération et celle de tes grands-parents ?",
+        "Quel souvenir d'une église ou d'une cérémonie te reste en tête ?"
+      ]
+    },
+    {
+      "title": "Noël et laïcité à Strasbourg",
+      "prompt": "Comment imagines-tu les fêtes de fin d'année à Strasbourg, entre marché de Noël et laïcité ?",
+      "relances": [
+        "Quelles traditions dominicaines voudrais-tu garder en France ?",
+        "Que sais-tu de la laïcité française, et qu'en penses-tu ?",
+        "Comment présenterais-tu un Noël dominicain à des collègues français ?",
+        "Quelle différence attends-tu entre Noël à Saint-Domingue et en Alsace ?"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "username": "LaiqueEtFierDeLetre",
+      "comment": "Sept cardinaux, sept hommes, ZÉRO femme évidemment, et on nous présente ça comme une révolution ?? Franchement, qu'est-ce que ça change pour les fidèles dans nos églises à moitié vides ? Le Vatican parle à lui-même, comme d'habitude.",
+      "likes": 318
+    },
+    {
+      "username": "MamieDeRoubaix_59",
+      "comment": "Ma grand-mère a croisé Mgr Ulrich à Lille il y a quinze ans, il l'a aidée à porter ses courses jusqu'au bus sans rien dire 😄 Ce matin elle a appelé TOUTE la famille pour annoncer qu'elle connaît personnellement un cardinal !!!",
+      "likes": 47
+    }
+  ]
+}
